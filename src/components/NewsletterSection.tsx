@@ -131,6 +131,8 @@ export default function NewsletterSection() {
   const [consented, setConsented] = useState(false)
   const [status, setStatus] = useState<'idle' | 'loading' | 'success' | 'error'>('idle')
   const [error, setError] = useState('')
+  const [website, setWebsite] = useState('') // honeypot, humans leave blank
+  const openedAt = useRef(Date.now())
 
   // Locale from the URL prefix (useLocale) — NOT i18n.resolvedLanguage: on a
   // direct non-EN load the locale bundle is registered without a
@@ -169,6 +171,14 @@ export default function NewsletterSection() {
     e.preventDefault()
     if (!email || !email.includes('@') || !consented) {
       track('nl_blocked', { ...funnelData, reason: !email || !email.includes('@') ? 'email' : 'consent' });
+      return
+    }
+    // Honeypot + time gate: a bot fills the hidden field or submits in a blink.
+    // Show success without calling the backend so the bot does not learn it failed.
+    if (website.trim() || Date.now() - openedAt.current < 1200) {
+      setStatus('success')
+      setEmail('')
+      setConsented(false)
       return
     }
     setStatus('loading')
@@ -289,6 +299,11 @@ export default function NewsletterSection() {
                 </a>
               </span>
             </label>
+            <input
+              type="text" value={website} onChange={(e) => setWebsite(e.target.value)}
+              name="website" tabIndex={-1} autoComplete="off" aria-hidden="true"
+              style={{ position: 'absolute', left: '-9999px', width: 1, height: 1, opacity: 0 }}
+            />
           </form></>
         )}
         {status === 'error' && (
