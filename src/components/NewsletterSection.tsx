@@ -197,6 +197,7 @@ export default function NewsletterSection() {
           consent: true,
           ageConfirmed: true,
           consentText: consentCopy.consent,
+          website,
         }),
       })
       if (!res.ok) throw new Error(`HTTP ${res.status}`)
