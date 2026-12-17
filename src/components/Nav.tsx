@@ -74,7 +74,7 @@ export default function Nav() {
   // Työpöytänavin sivutila 1280–1439 px kielittäin: standardinavissa (reunat 32 px)
   // de/es ylittivät rivin 9/13 px ja pt-BR 64 px, kielivalitsin ruudun ulkopuolella
   // (mitattu 2.10.2026). Muut kielet ennallaan.
-  const navPad = locale === 'pt-BR' ? 'px-1.5 min-[90rem]:px-3' : locale === 'de' || locale === 'es' ? 'px-2 min-[90rem]:px-3' : 'px-3'
+  const navPad = locale === 'pt-BR' ? 'px-1 min-[90rem]:px-3' : locale === 'de' || locale === 'es' ? 'px-2 min-[90rem]:px-3' : 'px-3'
 
   useEffect(() => {
     setOpen(false)
