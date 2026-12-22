@@ -1,3 +1,6 @@
+import { SuomikauppaLumiKortti } from '../shared/ads/SuomikauppaLumiKortti'
+import type { RailLang } from '../shared/ads/ProductRail'
+import { SUOMIKAUPPA_COPY_BY_LANG } from '../data/suomikauppaAd'
 import { ArrowUpRight, Globe } from 'lucide-react'
 import { useLocale } from '../i18n/useLocale'
 import type { Locale } from '../i18n/config'
@@ -755,6 +758,22 @@ export default function SuomikauppaPicks({
   className?: string
 }) {
   const { locale } = useLocale()
+  // Strategia 20.12.2026: Suomikauppa näytetään ulkomaisille, ei suomeksi.
+  if (locale === 'fi') return null
+  // Marjasivut (Berries, BerryPage, Cloudberry, ForagingGuide): uusi yhteinen mainosrunko.
+  if (variant === 'berries' || variant === 'cloudberry') {
+    return (
+      <SuomikauppaLumiKortti
+        lang={locale as RailLang}
+        sid={variant === 'cloudberry' ? 'cloudberry_guide_suomikauppa' : 'food_guide_berries_suomikauppa'}
+        copyByLang={SUOMIKAUPPA_COPY_BY_LANG}
+        logoSrc="/images/partners/suomikauppa.png"
+        unmodifiedTiles
+        onCtaClick={(k, sid) => trackAffiliateClick(sid, k)}
+        className={className}
+      />
+    )
+  }
   const c = SECTION_COPY[variant][locale] ?? SECTION_COPY[variant].en
   const chrome = CHROME[locale] ?? CHROME.en
   const products = PRODUCTS[variant]

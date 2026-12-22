@@ -1,0 +1,482 @@
+/* LaplandVibes: kumppanimainosten yhteinen runko (toteutus 21.12.2026). Yksi runko, kolme sommittelua.
+ * Ei ulkoisia animaatiokirjastoja; kaikki liike CSS transform/opacity ja prefers-reduced-motion. */
+
+.lvm, .lvm * { box-sizing: border-box; }
+
+.lvm {
+  --muste: #0F172A;
+  --sivu: #334155;
+  --nappi: #002F6C;
+  position: relative;
+  overflow: hidden;
+  border-radius: 24px;
+  container-type: inline-size;
+  color: var(--muste);
+  font-family: var(--font-body, 'Schibsted Grotesk', 'DM Sans', system-ui, sans-serif);
+  font-weight: 450;
+  text-align: left;
+  box-shadow: 0 1px 2px rgb(15 23 42 / 0.08), 0 24px 48px -32px rgb(0 47 108 / 0.55);
+  line-height: 1.5;
+}
+
+.lvm :is(h2, h3, p, ul, li, figure) { margin: 0; padding: 0; list-style: none; }
+.lvm a { color: inherit; text-decoration: none; }
+.lvm img { display: block; max-width: 100%; border-radius: 0; }
+
+.lvm-yla { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.lvm-logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 52px;
+  padding: 0 16px;
+  border-radius: 12px;
+  background: #FFFFFF;
+}
+.lvm-merkki {
+  font-size: 13px;
+  font-weight: 650;
+  color: var(--muste);
+  letter-spacing: 0;
+}
+
+.lvm-otsikko {
+  font-family: var(--font-body, 'Schibsted Grotesk', 'DM Sans', system-ui, sans-serif);
+  font-weight: 780;
+  letter-spacing: -0.035em;
+  line-height: 1.04;
+  font-size: clamp(30px, 8.8cqi, 42px);
+  color: var(--muste);
+  text-transform: none;
+  text-shadow: none;
+  text-wrap: balance;
+}
+
+.lvm-teksti {
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--muste);
+  text-wrap: pretty;
+}
+
+.lvm-nappi {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  padding: 0 28px;
+  border-radius: 999px;
+  background: var(--nappi);
+  color: #FFFFFF !important;
+  font-weight: 700;
+  font-size: 16px;
+  white-space: nowrap;
+  transition: background-color 0.18s ease-out, transform 0.18s ease-out;
+}
+.lvm-nappi:hover { background: #00408F; transform: translateY(-1px); }
+.lvm a:focus-visible { outline: 3px solid #DB2777; outline-offset: 3px; }
+
+.lvm-pieni {
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--sivu);
+  text-wrap: pretty;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lvm, .lvm * { transition: none !important; }
+}
+
+/* ── 1. Suomikauppa: yksi asetelma, ei vieritysriviä ─────────────────────────── */
+.lvm--sk {
+  background: radial-gradient(70% 90% at 68% 30%, #FFF3E8 0, transparent 70%),
+              linear-gradient(180deg, #FBE4D0 0, #F8D5B8 100%);
+}
+.lvm--sk .lvm-copy { padding: 20px 20px 0; display: grid; gap: 14px; }
+.lvm--sk .lvm-yla { margin-bottom: 6px; }
+.lvm--sk .lvm-asetelma {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px 12px;
+  padding: 20px;
+}
+
+.lvm-tuote {
+  position: relative;
+  display: grid;
+  grid-template-rows: 1fr auto;
+  gap: 10px;
+}
+.lvm-tuote .k {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 156px;
+}
+/* Daisycon 2.6 -turvallinen tila: alkuperäinen kuva muokkaamatta valkoisella laatalla */
+.lvm-tuote--laatta .k {
+  background: #FFFFFF;
+  border-radius: 16px;
+  padding: 12px;
+  box-shadow: 0 10px 24px -18px rgb(15 23 42 / 0.35);
+}
+.lvm-tuote .k img {
+  max-height: 100%;
+  max-width: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  transition: transform 0.22s ease-out;
+}
+.lvm-tuote:hover .k img { transform: translateY(-3px); }
+.lvm-tuote strong { display: block; font-size: 15px; line-height: 1.25; font-weight: 700; color: var(--muste); }
+.lvm-tuote span.m { display: block; font-size: 13.5px; line-height: 1.35; color: var(--sivu); }
+.lvm-tuote .t { border-top: 1.5px solid rgb(15 23 42 / 0.2); padding-top: 9px; }
+
+.lvm--sk .lvm-teko { padding: 0 20px 22px; display: grid; gap: 12px; }
+
+@container (min-width: 820px) {
+  .lvm-otsikko { font-size: clamp(38px, 4.4cqi, 54px); }
+  .lvm--sk .lvm-rivi {
+    display: grid;
+    grid-template-columns: minmax(320px, 36%) 1fr;
+    grid-template-rows: 1fr auto;
+    min-height: 440px;
+  }
+  .lvm--sk .lvm-copy { padding: 32px 0 0 36px; align-content: start; gap: 16px; }
+  .lvm--sk .lvm-yla { margin-bottom: 14px; }
+  .lvm--sk .lvm-teko { grid-column: 1; grid-row: 2; padding: 20px 0 32px 36px; justify-items: start; gap: 12px; }
+  .lvm--sk .lvm-asetelma {
+    grid-column: 2;
+    grid-row: 1 / 3;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    padding: 32px 36px 28px 32px;
+    align-items: stretch;
+  }
+  .lvm--sk .lvm-tuote .k { height: 220px; }
+}
+
+/* ── 2. Scandinavian Outdoor: talvikerrasto ja kolme syötetuotetta ───────────── */
+.lvm--so { background: linear-gradient(180deg, #E6EEF6 0, #D3E0ED 100%); }
+.lvm--so .lvm-copy { padding: 20px 20px 0; display: grid; gap: 14px; position: relative; z-index: 1; }
+.lvm--so .lvm-yla { margin-bottom: 6px; }
+.lvm--so .lvm-nainen {
+  height: 270px;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 8px;
+}
+.lvm--so .lvm-nainen img { width: 214px; max-width: none; height: auto; }
+
+.lvm-lista { position: relative; display: grid; background: #FFFFFF; }
+.lvm-lista a {
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr) auto;
+  gap: 14px;
+  align-items: center;
+  min-height: 78px;
+  padding: 10px 20px;
+  border-bottom: 1px solid #C9D7E6;
+  transition: background-color 0.16s ease-out;
+}
+.lvm-lista a:hover { background: #F5F8FC; }
+.lvm-lista .p {
+  width: 64px;
+  height: 64px;
+  border-radius: 12px;
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+}
+.lvm-lista .p img { max-width: 100%; max-height: 100%; object-fit: contain; }
+.lvm-lista strong { display: block; font-size: 16px; line-height: 1.25; font-weight: 700; color: var(--muste); }
+.lvm-lista span.m { display: block; font-size: 13.5px; line-height: 1.35; color: var(--sivu); }
+.lvm-lista b { font-size: 18px; font-weight: 760; letter-spacing: -0.02em; white-space: nowrap; color: var(--muste); }
+.lvm--so .lvm-teko { background: #FFFFFF; padding: 18px 20px 20px; display: grid; gap: 12px; }
+
+@container (min-width: 820px) {
+  .lvm--so .lvm-rivi {
+    display: grid;
+    grid-template-columns: 1fr 240px minmax(340px, 38%);
+    grid-template-rows: 1fr auto;
+    min-height: 468px;
+  }
+  .lvm--so .lvm-copy { grid-column: 1; grid-row: 1 / 3; padding: 32px 0 32px 36px; align-content: start; gap: 16px; }
+  .lvm--so .lvm-yla { margin-bottom: 14px; }
+  .lvm--so .lvm-nainen { grid-column: 2; grid-row: 1 / 3; height: auto; padding: 0; align-items: flex-end; position: relative; }
+  .lvm--so .lvm-nainen img { position: absolute; top: 24px; left: 50%; transform: translateX(-50%); width: 216px; }
+  .lvm--so .lvm-lista { grid-column: 3; grid-row: 1; grid-auto-rows: 1fr; }
+  .lvm--so .lvm-lista a { grid-template-columns: 68px minmax(0, 1fr) auto; gap: 12px; padding: 12px 24px; }
+  .lvm-lista .p { width: 68px; height: 68px; }
+  .lvm--so .lvm-teko { grid-column: 3; grid-row: 2; padding: 20px 24px 24px; }
+}
+
+/* ── 3. Hahmomainos: Kaamos ja Fortum (merkintä ja logo ennen hahmoa) ────────── */
+.lvm--ka { background: #9FC4D6; }
+.lvm--ka .lvm-yla { position: relative; z-index: 2; padding: 16px 16px 0; }
+.lvm--ka .lvm-merkki { background: #FFFFFF; border-radius: 8px; padding: 5px 11px; }
+.lvm--ka .lvm-hahmo { position: relative; height: 340px; margin-top: -56px; overflow: hidden; }
+.lvm--ka .lvm-hahmo img {
+  position: absolute;
+  height: 340px;
+  max-width: none;
+  width: auto;
+  top: 0;
+  left: auto;
+  right: -40px;
+  transform: none;
+}
+.lvm--ka .lvm-copy { position: relative; background: #FFFFFF; padding: 22px 20px; display: grid; gap: 14px; }
+.lvm--ka .lvm-faktat { display: grid; border-top: 1.5px solid #C9D7E6; }
+.lvm--ka .lvm-faktat li {
+  font-size: 16px;
+  line-height: 1.35;
+  padding: 11px 0;
+  border-bottom: 1.5px solid #C9D7E6;
+  font-weight: 600;
+  color: var(--muste);
+}
+
+@container (min-width: 820px) {
+  .lvm--ka .lvm-rivi { position: relative; min-height: 492px; }
+  .lvm--ka .lvm-hahmo { position: absolute; inset: 0; height: auto; margin: 0; }
+  .lvm--ka .lvm-hahmo img { height: 616px; top: -64px; left: auto; right: 0; transform: none; }
+  .lvm--ka .lvm-yla { width: 560px; padding: 32px 0 0 36px; }
+  .lvm--ka .lvm-copy { width: 590px; background: none; padding: 30px 0 30px 36px; gap: 16px; }
+  .lvm--ka .lvm-faktat { grid-template-columns: auto auto; justify-content: start; border: 0; }
+  .lvm--ka .lvm-faktat li { border: 0; padding: 0 18px; border-left: 1.5px solid rgb(15 23 42 / 0.35); white-space: nowrap; }
+  .lvm--ka .lvm-faktat li:first-child { padding-left: 0; border: 0; }
+  .lvm--ka .lvm-nappi { justify-self: start; }
+  .lvm--ka .lvm-pieni { color: var(--muste); }
+}
+
+/* ── Tabletti (560–819 px) ───────────────────────────────────────────────────── */
+@container (min-width: 560px) and (max-width: 819.98px) {
+  .lvm-otsikko { font-size: 42px; }
+  .lvm--sk .lvm-copy { padding: 26px 26px 0; }
+  .lvm--sk .lvm-asetelma { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; padding: 24px 26px; }
+  .lvm--sk .lvm-tuote .k { height: 152px; }
+  .lvm--sk .lvm-teko { padding: 0 26px 26px; }
+
+  .lvm--so .lvm-rivi { display: grid; grid-template-columns: 250px 1fr; }
+  .lvm--so .lvm-copy { grid-column: 1 / -1; padding: 26px 26px 0; }
+  .lvm--so .lvm-nainen { grid-row: 2 / 4; height: auto; position: relative; padding: 0; }
+  .lvm--so .lvm-nainen img { position: absolute; top: 24px; width: 224px; }
+  .lvm--so .lvm-lista { margin-top: 22px; border-top-left-radius: 20px; }
+  .lvm--so .lvm-teko { padding: 18px 20px 24px; }
+
+  .lvm--ka .lvm-rivi { position: relative; min-height: 486px; }
+  .lvm--ka .lvm-hahmo { position: absolute; inset: 0; height: auto; margin: 0; }
+  .lvm--ka .lvm-hahmo img { height: 580px; top: -50px; left: auto; right: -72px; transform: none; }
+  .lvm--ka .lvm-yla { width: 380px; padding: 28px 0 0 28px; }
+  .lvm--ka .lvm-copy { width: 400px; background: none; padding: 26px 0 26px 28px; gap: 15px; }
+  .lvm--ka .lvm-otsikko { font-size: 38px; }
+  .lvm--ka .lvm-faktat { border: 0; gap: 4px; }
+  .lvm--ka .lvm-faktat li { border: 0; padding: 0; }
+  .lvm--ka .lvm-nappi { justify-self: start; }
+  .lvm--ka .lvm-pieni { max-width: 340px; color: var(--muste); }
+}
+
+@container (max-width: 345px) {
+  .lvm-tuote span.m { font-size: 12.5px; }
+}
+
+
+/* ── 1b. Suomikauppa + Lumi: hahmo omassa osiossaan, EI tuotekuvien päällä (Daisycon 2.6) ── */
+.lvm--sk-lumi {
+  background: #FBE4D0;
+}
+.lvm--sk-lumi .lvm-lumi-hero {
+  position: relative;
+  background: #8EB9D3;
+  overflow: hidden;
+}
+.lvm--sk-lumi .lvm-lumi-kuva {
+  position: relative;
+  height: 290px;
+  overflow: hidden;
+  background: #8EB9D3;
+}
+.lvm--sk-lumi .lvm-lumi-kuva img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+.lvm--sk-lumi .lvm-lumi-copy {
+  position: relative;
+  z-index: 2;
+  background: #FFFFFF;
+  padding: 20px;
+  display: grid;
+  gap: 13px;
+}
+.lvm--sk-lumi .lvm-lumi-yla {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 16px 0;
+  background: #8EB9D3;
+}
+.lvm--sk-lumi .lvm-lumi-yla .lvm-merkki {
+  background: #FFFFFF;
+  border-radius: 8px;
+  padding: 5px 11px;
+}
+.lvm--sk-lumi .lvm-lumi-tuotteet {
+  background: radial-gradient(70% 90% at 68% 30%, #FFF3E8 0, transparent 70%),
+              linear-gradient(180deg, #FBE4D0 0, #F8D5B8 100%);
+  padding: 20px;
+  display: grid;
+  gap: 16px;
+}
+.lvm--sk-lumi .lvm-asetelma {
+  grid-column: 1 / -1;
+  grid-row: auto;
+  padding: 0;
+  align-items: start;
+}
+.lvm--sk-lumi .lvm-tuote {
+  grid-template-rows: 156px auto;
+  align-content: start;
+}
+.lvm--sk-lumi .lvm-lumi-ala {
+  display: grid;
+  gap: 12px;
+}
+
+@container (min-width: 560px) and (max-width: 819.98px) {
+  .lvm--sk-lumi .lvm-lumi-hero {
+    min-height: 360px;
+  }
+  .lvm--sk-lumi .lvm-lumi-kuva {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+    padding: 12px 12px 8px 0;
+  }
+  .lvm--sk-lumi .lvm-lumi-kuva img {
+    object-fit: contain;
+    object-position: right center;
+  }
+  .lvm--sk-lumi .lvm-lumi-yla {
+    background: none;
+    width: 60%;
+    padding: 24px 0 0 26px;
+  }
+  .lvm--sk-lumi .lvm-lumi-copy {
+    background: none;
+    width: 60%;
+    padding: 16px 0 26px 26px;
+  }
+  .lvm--sk-lumi .lvm-lumi-copy .lvm-otsikko {
+    font-size: 32px;
+  }
+  .lvm--sk-lumi .lvm-lumi-tuotteet {
+    padding: 24px 26px;
+  }
+  .lvm--sk-lumi .lvm-asetelma {
+    grid-column: 1 / -1;
+    grid-row: auto;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+    padding: 0;
+    align-items: start;
+  }
+  .lvm--sk-lumi .lvm-tuote {
+    grid-template-rows: 152px auto;
+  }
+  .lvm--sk-lumi .lvm-tuote .k {
+    height: 152px;
+  }
+  .lvm--sk-lumi .lvm-lumi-ala {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px 24px;
+  }
+  .lvm--sk-lumi .lvm-lumi-ala .lvm-pieni {
+    flex: 1 1 320px;
+  }
+}
+
+@container (min-width: 820px) {
+  .lvm--sk-lumi .lvm-lumi-hero {
+    min-height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  /* Hahmo lakista jalkoihin, kuvan vasen reuna häivytetään taustan samaan liukuun (22.12.2026). */
+  .lvm--sk-lumi .lvm-lumi-kuva {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+    padding: 0;
+    background: linear-gradient(180deg, #81B0C4 0, #8CBAD1 33%, #94C1D6 67%, #9EC7D9 100%);
+  }
+  .lvm--sk-lumi .lvm-lumi-kuva img {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: auto;
+    max-width: none;
+    height: 100%;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 45%);
+    mask-image: linear-gradient(90deg, transparent 0, #000 45%);
+  }
+  .lvm--sk-lumi .lvm-lumi-yla {
+    background: none;
+    width: 58%;
+    padding: 28px 0 0 36px;
+  }
+  .lvm--sk-lumi .lvm-lumi-copy {
+    background: none;
+    width: 58%;
+    padding: 16px 0 30px 36px;
+    gap: 14px;
+  }
+  .lvm--sk-lumi .lvm-lumi-copy .lvm-otsikko {
+    font-size: clamp(32px, 3.6cqi, 44px);
+  }
+  .lvm--sk-lumi .lvm-lumi-tuotteet {
+    padding: 26px 36px 28px;
+    gap: 18px;
+  }
+  .lvm--sk-lumi .lvm-asetelma {
+    grid-column: 1 / -1;
+    grid-row: auto;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    padding: 0;
+    align-items: start;
+  }
+  .lvm--sk-lumi .lvm-tuote {
+    grid-template-rows: 184px auto;
+    align-content: start;
+  }
+  .lvm--sk-lumi .lvm-tuote .k {
+    height: 184px;
+  }
+  .lvm--sk-lumi .lvm-lumi-ala {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+  }
+  .lvm--sk-lumi .lvm-lumi-ala .lvm-pieni {
+    max-width: 680px;
+  }
+}

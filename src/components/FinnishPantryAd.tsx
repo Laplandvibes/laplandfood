@@ -217,6 +217,7 @@ const COPY: Record<Locale, Copy> = {
 
 export default function FinnishPantryAd({ className = '' }: { className?: string }) {
   const { locale } = useLocale()
+  if (locale === 'fi') return null
   const c = COPY[locale] ?? COPY.en
 
   const facts: { icon: typeof Globe; label: string }[] = [

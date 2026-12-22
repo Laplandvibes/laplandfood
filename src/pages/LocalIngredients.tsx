@@ -12,7 +12,6 @@ import { creditFor } from '../data/photoCredits';
 import Footer from '../components/Footer';
 import NewsletterSection from '../components/NewsletterSection';
 import AffiliateCTA from '../components/AffiliateCTA';
-import FinnishPantryAd from '../components/FinnishPantryAd';
 import SuomikauppaPicks from '../components/SuomikauppaPicks';
 import { useLocale } from '../i18n/useLocale';
 import { Erotinrivi, erotinOsat, Pinorivi } from '../shared/Erotin';
@@ -410,11 +409,7 @@ export default function LocalIngredients() {
             kertoo mita Lapissa syodaan ja jattaa lukijan kysymyksen kanssa jota
             se ei ratkaise: mista naita saa kotoa kasin. Kortti on vastaus sivun
             omaan aukkoon, ei keskeytys kesken lukemisen. */}
-        <div className="bg-[#F8FAFC] px-4 py-12 sm:py-16">
-          <div className="mx-auto max-w-5xl">
-            <FinnishPantryAd />
-          </div>
-        </div>
+        {/* Kaksoiskappale FinnishPantryAd poistettu 22.12.2026: sivulla on jo yksi Suomikauppa-nosto. */}
 
         <NewsletterSection />
         <Footer />
