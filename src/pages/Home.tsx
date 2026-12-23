@@ -273,10 +273,11 @@ export default function Home() {
             </div>
             <div className="grid md:grid-cols-2 gap-6">
               {culturePoints.map(c => (
-                <div key={c.n} className="rounded-2xl bg-white/5 border border-white/15 p-7">
-                  <p className="font-heading tracking-wide text-3xl text-vibe-pink mb-3">{c.n}</p>
+                // Tummennus vain kortin taustaan, ei kuvaan (Vesa 20.9.). Pinkki #EC4899 jäi kuvan päällä alle rajan, #F9A8D4 ≥ 6,6:1 (laskettu 23.12.2026).
+                <div key={c.n} className="rounded-2xl bg-[#001F4A]/60 border border-white/15 p-7">
+                  <p className="font-heading tracking-wide text-3xl text-[#F9A8D4] mb-3">{c.n}</p>
                   <h3 className="font-heading tracking-wide text-2xl mb-3">{c.title}</h3>
-                  <p className="text-white/75 leading-relaxed">{c.body}</p>
+                  <p className="text-white/90 leading-relaxed">{c.body}</p>
                 </div>
               ))}
             </div>
@@ -303,7 +304,9 @@ export default function Home() {
             {/* 4.10.2026: aito keskiyön aurinko Keminmaasta (CC BY-SA 4.0) — tekijä kaistan kulmaan. */}
             <PhotoCredit credit={creditFor('/images/midnight-sun-band.webp')} label={tc('photo.label')} modifiedLabel={tc('photo.modified')} />
             <div className="relative max-w-5xl mx-auto px-5 sm:px-6 lg:px-8 text-center">
-              <p className="text-white/90 text-xs sm:text-sm font-semibold tracking-[0.22em] uppercase mb-3">
+              {/* Tumma pohja vain tekstin takana: auringon kohdalla valkoinen teksti oli 1,7:1, nyt ≥ 5:1 (laskettu 23.12.2026). Kuva pysyy kirkkaana. */}
+              <div className="mx-auto max-w-3xl rounded-3xl bg-[#3B1A05]/60 px-5 py-8 sm:px-10 sm:py-10">
+              <p className="text-white text-xs sm:text-sm font-semibold tracking-[0.22em] uppercase mb-3">
                 <Pinorivi text={t('home.summer.kicker')} />
               </p>
               <h2 className="font-heading tracking-wide text-4xl sm:text-5xl md:text-6xl text-white mb-5 drop-shadow-[0_2px_12px_rgba(146,64,14,0.45)]">
@@ -315,6 +318,7 @@ export default function Home() {
               <Link to={to('/foraging-guide')} className="inline-flex items-center justify-center bg-white hover:bg-white/95 text-[#92400E] font-semibold px-7 py-3.5 rounded-full transition-colors text-base shadow-[0_4px_24px_rgba(0,0,0,0.25)]">
                 {t('home.summer.cta')}
               </Link>
+              </div>
             </div>
           </div>
         </section>
