@@ -1,0 +1,47 @@
+[
+ {
+  "nimi": "aineet",
+  "osoite": "/fi/local-ingredients/",
+  "leveydet": [
+   390,
+   1280,
+   2560
+  ],
+  "taysi": true
+ },
+ {
+  "nimi": "marjastus",
+  "osoite": "/fi/foraging-guide/",
+  "leveydet": [
+   390,
+   1280,
+   2560
+  ],
+  "taysi": true
+ },
+ {
+  "nimi": "karistys",
+  "osoite": "/fi/poronkaristys/",
+  "leveydet": [
+   390,
+   1280
+  ],
+  "taysi": true
+ },
+ {
+  "nimi": "aineet-en",
+  "osoite": "/local-ingredients/",
+  "leveydet": [
+   390
+  ],
+  "taysi": true
+ },
+ {
+  "nimi": "aineet-de",
+  "osoite": "/de/local-ingredients/",
+  "leveydet": [
+   390
+  ],
+  "taysi": true
+ }
+]
