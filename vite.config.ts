@@ -9,8 +9,10 @@ import compression from 'vite-plugin-compression2'
 // useContext returns null and the prod page renders blank.
 import { trailingSlashLinks } from "./src/shared/router/trailingSlashPlugin";
 import { cjkOtsikot } from "./src/shared/cjk/cjkOtsikotPlugin";
+import { evasteet } from './src/shared/evasteet/evasteetPlugin'
+import { EVASTEET } from './src/evasteasetukset'
 export default defineConfig({
-  plugins: [cjkOtsikot(), trailingSlashLinks(), react(), tailwindcss(), compression({ algorithms: ['brotliCompress'], threshold: 1024 })],
+  plugins: [evasteet(EVASTEET), cjkOtsikot(), trailingSlashLinks(), react(), tailwindcss(), compression({ algorithms: ['brotliCompress'], threshold: 1024 })],
   resolve: {
     dedupe: ['react', 'react-dom', 'react-router', 'react-router-dom'],
   },

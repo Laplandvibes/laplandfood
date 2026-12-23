@@ -1,7 +1,8 @@
 import { lazy, Suspense } from 'react'
 import { AppPromoNudge } from './components/AppPromo'
 import { Routes, Route } from 'react-router-dom'
-import CookieBanner from './components/CookieBanner'
+import Evastelippu from './shared/evasteet/Evastelippu';
+import { EVASTEET } from './evasteasetukset';
 import NewsletterPopup from './components/NewsletterPopup'
 import ScrollToTop from './components/ScrollToTop'
 const Home = lazy(() => import('./pages/Home'))
@@ -26,14 +27,8 @@ const CookiePolicy = lazy(() => import('./pages/CookiePolicy'))
 const NotFound = lazy(() => import('./pages/NotFound'))
 import { useLocale } from './i18n/useLocale'
 import LocaleAutoRedirect from './i18n/LocaleAutoRedirect'
-import { useTranslation } from 'react-i18next'
 
 function LocaleSync() { useLocale(); return null; }
-
-function LocalisedCookieBanner() {
-  const { i18n } = useTranslation()
-  return <CookieBanner lang={i18n.language} />
-}
 
 const PREFIXES = ['', '/fi', '/de', '/ja', '/es', '/br', '/cn', '/kr', '/fr', '/it', '/nl', '/sv'];
 const PAGES: { path: string; element: React.ReactNode }[] = [
@@ -80,7 +75,7 @@ export default function App() {
         <Route path="*" element={<NotFound />} />
       </Routes>
       </Suspense>
-      <LocalisedCookieBanner />
+      <Evastelippu asetukset={EVASTEET} />
       <NewsletterPopup />
       <AppPromoNudge />
     </>
