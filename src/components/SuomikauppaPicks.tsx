@@ -40,6 +40,8 @@ import AffiliateDisclosure from './AffiliateDisclosure'
  * Tuotteet valittu katalogista 2026-08-15 varianttitason available=true
  * -ehdolla + kuvallisina. Jos tuote poistuu valikoimasta, Worker ohjaa dest-
  * URL:iin joka 404:aa kaupassa — vaihda silloin handle tähän tiedostoon.
+ *
+ * Loppunut tuote (Vesa 23.12.2026, sääntö 115) saa kentän `outOfStockSince` eikä näy: katso visibleProducts.
  */
 
 const FIN_BLUE = '#002F6C'
@@ -53,6 +55,13 @@ interface Product {
   /** Tuotenimi kaupan mukaan (erisnimi — ei käännetä). */
   name: string
   desc: Record<Locale, string>
+  /**
+   * Päivä, jona kaupan tuotesivu kertoi tuotteen loppuneen tai poistuneen. Loppunutta ei näytetä missään (Vesa
+   * 23.12.2026, sääntö 115): rivinTuotteet jättää sen pois, ja tuote palaa, kun kenttä poistetaan.
+   */
+  outOfStockSince?: string
+  /** Kohta, jolla osion teksti mainitsee tämän tuotteen. Poistuu tekstistä samalla, kun tuote poistuu rivistä. */
+  mentionInBody?: Record<Locale, string>
 }
 
 function hrefFor(sid: string, handle: string): string {
@@ -92,6 +101,21 @@ const PRODUCTS: Record<SuomikauppaPicksVariant, Product[]> = {
         it: 'Paté di renna a cottura lenta',
         nl: 'Langzaam gegaarde rendierpaté',
         sv: 'Långlagad renpaté',
+      },
+      outOfStockSince: '2026-12-23',
+      mentionInBody: {
+        en: 'slow-cooked reindeer pâté, ',
+        fi: 'hitaasti kypsennetty poropatee, ',
+        de: 'langsam gegarte Rentierpastete, ',
+        ja: 'じっくり調理したトナカイのパテ、',
+        es: 'paté de reno cocinado despacio, ',
+        'pt-BR': 'patê de rena de cozimento lento, ',
+        'zh-CN': '慢制驯鹿肉酱、',
+        ko: '천천히 익힌 순록 파테, ',
+        fr: 'pâté de renne cuit doucement, ',
+        it: 'paté di renna a cottura lenta, ',
+        nl: 'langzaam gegaarde rendierpaté, ',
+        sv: 'långlagad renpaté, ',
       },
     },
     {
@@ -196,6 +220,7 @@ const PRODUCTS: Record<SuomikauppaPicksVariant, Product[]> = {
         nl: 'Koninginnenjam van bosbes, framboos en aardbei',
         sv: 'Drottningsylt på blåbär, hallon och jordgubb',
       },
+      outOfStockSince: '2026-12-23',
     },
   ],
   berries: [
@@ -258,6 +283,7 @@ const PRODUCTS: Record<SuomikauppaPicksVariant, Product[]> = {
         nl: 'Gevriesdroogde hele bosbessen',
         sv: 'Frystorkade hela blåbär',
       },
+      outOfStockSince: '2026-12-17',
     },
   ],
   rye: [
@@ -388,6 +414,37 @@ const PRODUCTS: Record<SuomikauppaPicksVariant, Product[]> = {
       },
     },
   ],
+}
+
+/** Kortteja rivillä (sm:grid-cols-3). */
+const ROW = 3
+
+/**
+ * Saman aiheen tuotteet, joilla vajaa rivi täydennetään, kun jokin rivin tuotteista on loppu. Tuote tulee tämän
+ * tiedoston omista tiedoista, mutta sillä on oma sid, jotta klikit erottuvat. Puolukkahillo on poron tavallinen lisuke.
+ */
+const FILLERS: Partial<Record<SuomikauppaPicksVariant, { sid: string; handle: string }[]>> = {
+  reindeer: [{ sid: 'food_guide_reindeer_lingonberry_jam', handle: 'finnish-flavours-suomalainen-puolukkahillo-400g' }],
+}
+
+/** Rivin tuotteet: vain ne, joita kaupassa on, ja vajaa rivi täydennettynä. Sivu lukee tuotteet vain tästä. */
+function visibleProducts(variant: SuomikauppaPicksVariant): Product[] {
+  const inStock = PRODUCTS[variant].filter((p) => !p.outOfStockSince)
+  if (!inStock.length || inStock.length >= ROW) return inStock
+  const all = Object.values(PRODUCTS).flat()
+  const fillers = (FILLERS[variant] ?? []).flatMap(({ sid, handle }) => {
+    const p = all.find((x) => x.handle === handle && !x.outOfStockSince)
+    return p && !inStock.some((x) => x.handle === handle) ? [{ ...p, sid }] : []
+  })
+  return [...inStock, ...fillers].slice(0, ROW)
+}
+
+/** Osion teksti ilman mainintaa tuotteesta, joka on loppu. */
+function bodyFor(variant: SuomikauppaPicksVariant, locale: Locale, body: string): string {
+  return PRODUCTS[variant].reduce(
+    (text, p) => (p.outOfStockSince && p.mentionInBody ? text.replace(p.mentionInBody[locale], '') : text),
+    body,
+  )
 }
 
 interface SectionCopy {
@@ -776,7 +833,9 @@ export default function SuomikauppaPicks({
   }
   const c = SECTION_COPY[variant][locale] ?? SECTION_COPY[variant].en
   const chrome = CHROME[locale] ?? CHROME.en
-  const products = PRODUCTS[variant]
+  const products = visibleProducts(variant)
+  // Kaikki rivin tuotteet loppu: mainosta ei näytetä ilman tuotteita.
+  if (!products.length) return null
 
   return (
     <section
@@ -822,7 +881,7 @@ export default function SuomikauppaPicks({
       </p>
 
       <h2 className="mb-3 max-w-2xl text-2xl font-bold leading-tight sm:text-3xl">{c.headline}</h2>
-      <p className="max-w-2xl text-sm leading-relaxed text-slate-600 sm:text-base">{c.body}</p>
+      <p className="max-w-2xl text-sm leading-relaxed text-slate-600 sm:text-base">{bodyFor(variant, locale, c.body)}</p>
 
       <div className="mt-6 grid gap-3 sm:grid-cols-3">
         {products.map((p) => (

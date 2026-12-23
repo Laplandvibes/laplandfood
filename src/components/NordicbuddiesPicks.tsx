@@ -49,6 +49,8 @@ interface Product {
   handle: string
   name: string
   desc: Record<Locale, string>
+  /** Päivä, jona kaupan tuotesivu kertoi tuotteen loppuneen. Loppunutta ei näytetä (Vesa 23.12.2026, sääntö 115). */
+  outOfStockSince?: string
 }
 
 const PRODUCTS: Product[] = [
@@ -72,6 +74,7 @@ const PRODUCTS: Product[] = [
       nl: 'Dubbelwandig roestvrij staal, 550 ml',
       sv: 'Dubbelväggigt rostfritt stål, 550 ml',
     },
+    outOfStockSince: '2026-12-23',
   },
   {
     sid: 'foraging_flask_mug',
@@ -94,6 +97,12 @@ const PRODUCTS: Product[] = [
     },
   },
 ]
+
+/**
+ * Kortti näytetään vain, kun sen molemmat tuotteet ovat kaupassa: teksti kertoo juuri pullosta ja mukista, eikä samassa
+ * datassa ole kolmatta tuotetta, jolla rivin voisi täydentää. Kortti palaa, kun loppuneen `outOfStockSince` poistetaan.
+ */
+const ALL_IN_STOCK = PRODUCTS.every((p) => !p.outOfStockSince)
 
 interface Copy {
   adLabel: string
@@ -219,6 +228,7 @@ const COPY: Record<Locale, Copy> = {
 export default function NordicbuddiesPicks({ className = '' }: { className?: string }) {
   const { locale } = useLocale()
   const c = COPY[locale] ?? COPY.en
+  if (!ALL_IN_STOCK) return null
 
   return (
     <section

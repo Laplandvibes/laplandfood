@@ -309,11 +309,10 @@ export default function ForagingGuide() {
             lukenut olevansa suolla tuntikausia. Sivun lopun Suomikauppa-kortti
             vastaa eri kysymykseen (marjat hillona jos et pääse suolle), joten
             kortit eivät ole päällekkäisiä eivätkä vierekkäin.
-            🔴 Peppi, ei Muumeja: moomin_note, _affiliate/creatives.json. */}
-        <div className="bg-white px-4 py-12 sm:py-16">
-          <div className="mx-auto max-w-5xl">
-            <NordicbuddiesPicks />
-          </div>
+            🔴 Peppi, ei Muumeja: moomin_note, _affiliate/creatives.json.
+            Kun pullo tai muki on kaupasta loppu (sääntö 115), kortti ei piirry ja empty:hidden poistaa sen tilankin. */}
+        <div className="bg-white px-4 py-12 empty:hidden sm:py-16">
+          <NordicbuddiesPicks className="mx-auto max-w-5xl" />
         </div>
 
         {/* Guide CTA */}
