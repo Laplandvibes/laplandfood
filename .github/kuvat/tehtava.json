@@ -1,0 +1,40 @@
+[
+ {
+  "nimi": "u-modern-lapland",
+  "osoite": "/fi/modern-lapland/",
+  "leveydet": [
+   390,
+   1280
+  ],
+  "css": ".lvuk"
+ },
+ {
+  "nimi": "u-etusivu",
+  "osoite": "/fi/",
+  "leveydet": [
+   390,
+   1280
+  ],
+  "css": ".lvuk"
+ },
+ {
+  "nimi": "m-modern-lapland",
+  "osoite": "/fi/modern-lapland/",
+  "leveydet": [
+   390,
+   1280
+  ],
+  "vainMittari": true,
+  "oma": true
+ },
+ {
+  "nimi": "m-etusivu",
+  "osoite": "/fi/",
+  "leveydet": [
+   390,
+   1280
+  ],
+  "vainMittari": true,
+  "oma": true
+ }
+]
