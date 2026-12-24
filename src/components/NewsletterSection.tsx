@@ -23,7 +23,8 @@ const JOHDANTO = {
   sv: 'Brödost, hjortron, rieska och renskav. Jag tipsar om vad du ska smaka uppe i norr, var du får tag på råvarorna och hur du lyckas med rätterna hemma.',
 };
 
-export default function NewsletterSection() {
+/** `topColor` annetaan vain sivuilla, joiden viimeinen osio on tumma. Vaalean osion alla kortin tausta alkaa vaaleansinisestä. */
+export default function NewsletterSection({ topColor }: { topColor?: string }) {
   const { locale: lang } = useLocale();
   return (
     <UutiskirjeKortti
@@ -31,6 +32,7 @@ export default function NewsletterSection() {
       source="laplandfood-inline"
       lang={lang}
       intro={JOHDANTO}
+      topColor={topColor}
       supabaseUrl={SUPABASE_URL}
       supabaseAnonKey={SUPABASE_ANON_KEY}
       onSubscribed={trackNewsletterSignup}

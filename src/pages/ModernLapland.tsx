@@ -175,7 +175,7 @@ export default function ModernLapland() {
           </div>
         </section>
 
-        <NewsletterSection />
+        <NewsletterSection topColor="#002F6C" />
         <Footer />
       </div>
     </>
