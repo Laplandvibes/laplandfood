@@ -232,6 +232,11 @@ h1 > span, h2 > span, h3 > span, h4 > span, button > span, summary > span {
 @media (min-width: 1280px) and (max-width: 1719.98px) { .lv-wm.lv-wm { --lv-wm-k: calc(var(--lv-wm-s) * .62); } }
 /* LV-LOGO:loppu */
 
+/* LV-KIRJE:alku  Uutiskirjekortin yläreuna: yllä oleva vaalea osio liukuu kortin siniseen #DCE9F7, ei kovaa rajaa (24.12.2026).
+   Kortti itse on yhteinen (src/shared/uutiskirje), eikä sitä muuteta täällä. */
+.lvuk::before { content: ""; position: absolute; left: 0; right: 0; bottom: 100%; height: 72px; background: linear-gradient(180deg, rgb(220 233 247 / 0), #DCE9F7); pointer-events: none; }
+/* LV-KIRJE:loppu */
+
 /* LV-ALAOSA:alku  Alaosan liukuma alkaa yllä olevan osion väristä (Hero 23.12.2026: valkoinen raita kahden tumman osion välissä).
    Sivun pohja on vaalea, joten liukuma nostetaan yllä olevan osion viimeisen 48 px:n päälle. Toimii tumman ja vaalean osion alla. */
 footer[data-fv] > div[aria-hidden]:first-child { position: relative; margin-top: -48px; pointer-events: none; }
