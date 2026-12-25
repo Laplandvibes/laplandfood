@@ -16,7 +16,7 @@ export interface Retki { name: string; description: string; highlights: string[]
 export const RETKET: readonly { sid: string; polku: string; kuva: KuvaNimi; kohta?: string; kuvateksti: string }[] = [
   { sid: 'tour_sami_culture', polku: 'inari-l245909/inari-sami-reindeer-herding-family-workshop-visitlunch-t1303463', kuva: 'tour-reindeer-inari', kuvateksti: 'foodTours.imageLabels.reindeerInari' },
   { sid: 'tour_arctic_fine_dining', polku: 'rovaniemi-l2653/rovaniemi-insider-guided-food-tour-with-5-tastings-t1101825', kuva: 'tour-fine-dining', kuvateksti: 'foodTours.imageLabels.fineDining' },
-  { sid: 'tour_foraging', polku: 'luosto-l209112/luosto-guided-berry-picking-tour-with-local-expert-t1247324', kuva: 'card-foraging', kohta: '30% 24%', kuvateksti: 'foodTours.imageLabels.foraging' },
+  { sid: 'tour_foraging', polku: 'luosto-l209112/luosto-guided-berry-picking-tour-with-local-expert-t1247324', kuva: 'mustikan-poiminta', kuvateksti: 'foodTours.imageLabels.foraging' },
 ];
 
 export default function Retkikortti({ i, tunnus, kohdat = false }: { i: number; tunnus?: string; kohdat?: boolean }) {

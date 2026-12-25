@@ -68,6 +68,7 @@ export const KUVAT = {
   'lingonberry-vispipuuro': { w: [480, 800, 1000], s: [1000, 677] },
   'lohikeitto-kermainen-1600': { w: [480, 800, 1200, 1600], s: [1600, 1200] },
   'lohikeitto-tenojoki-1600': { w: [480, 800, 1200, 1600], s: [1600, 1200] },
+  'mustikan-poiminta': { w: [480, 800, 1200, 1470], s: [1470, 980] },
   'poronkaristys-plate': { w: [480, 800, 1000], s: [1000, 800] },
   'poronkaristys-reindeer-snow': { w: [480, 800, 1200], s: [1200, 800] },
   'recipe-bidos': { w: [480, 800, 1200, 1400], s: [1400, 1051] },

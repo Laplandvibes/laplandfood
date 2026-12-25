@@ -980,6 +980,17 @@ export const STOCK_RECEIPTS: Record<string, { source: string; url: string; asset
     checks: 'Graavilohiannos New Nordic -tyyliin (ravintola FIKA, paikka ei tiedossa); ei ihmisiä. Linkkikortti + /modern-lapland-jakokortti.',
     changes: 'Rajattu 4:3 (y 880–3148) ja pienennetty 1000 px:ään.',
   },
+  '/images/mustikan-poiminta.jpg': {
+    source: 'Wikimedia Commons',
+    url: 'https://commons.wikimedia.org/wiki/File:Picking_bilberries.jpg',
+    assetId: 'File:Picking bilberries.jpg',
+    author: 'Ypsilon',
+    published: '2023-09-11 (kuvattu)',
+    retrieved: '2026-12-25',
+    license: 'CC0',
+    checks: 'Mustikanpoimintaa metsässä, Suomi: käsi ja kaksi ämpäriä mustikoita. Marjaretken kortti (etusivu, /food-tours).',
+    changes: 'Rajattu 3:2 (0,1010–1470,1990) samasta kuvasta kuin card-foraging, jotta ämpärit ja poimijan käsi näkyvät.',
+  },
   '/images/card-foraging.jpg': {
     source: 'Wikimedia Commons',
     url: 'https://commons.wikimedia.org/wiki/File:Picking_bilberries.jpg',

@@ -18,7 +18,8 @@
         "ja": "フィンランドの食べ物と料理\nラップランドの食文化",
         "ko": "핀란드 음식과 전통음식\n라플란드의 식문화",
         "zh-CN": "芬兰美食与拉普兰传统食物"
-      }
+      },
+      "focus": "50% 42%"
     }
   },
   {
@@ -105,9 +106,9 @@
         "sv": "Finska bär\nHjortron, blåbär, lingon och havtorn",
         "de": "Finnische Beeren\nMoltebeere, Heidelbeere, Preiselbeere",
         "fr": "Baies finlandaises\nMûre arctique, myrtille et airelle",
-        "it": "Bacche finlandesi\nMora artica, mirtilli e olivello spinoso",
+        "it": "Bacche finlandesi\nCamemoro, mirtilli, olivello",
         "nl": "Finse bessen",
-        "es": "Bayas de Finlandia\nMora ártica, arándanos y espino amarillo",
+        "es": "Bayas de Finlandia\nMora ártica, arándanos y más",
         "pt-BR": "Frutas silvestres da Finlândia\nGuia das quatro principais",
         "ja": "フィンランドのベリー\nクラウドベリー、ビルベリーほか",
         "ko": "핀란드의 베리\n클라우드베리, 빌베리, 링곤베리, 씨벅톤",
@@ -140,11 +141,11 @@
       "lines": {
         "sv": "Lingon. Finlands vilda vardagsbär",
         "de": "Preiselbeere\nFinnlands Alltagsbeere aus dem Wald",
-        "fr": "Airelle rouge\nLa baie sauvage du quotidien finlandais",
-        "it": "Mirtillo rosso\nLa bacca selvatica quotidiana in Finlandia",
+        "fr": "Airelle rouge\nLa baie de tous les jours",
+        "it": "Mirtillo rosso\nLa bacca di tutti i giorni",
         "nl": "Vossenbes\nDe alledaagse wilde bes van Finland",
-        "es": "Arándano rojo\nLa baya silvestre cotidiana de Finlandia",
-        "pt-BR": "Lingonberry\nA fruta silvestre do dia a dia na Finlândia",
+        "es": "Arándano rojo\nLa baya silvestre de cada día",
+        "pt-BR": "Lingonberry\nA fruta silvestre do dia a dia",
         "ja": "リンゴンベリー\nフィンランドで身近な野生のベリー",
         "ko": "링곤베리, 핀란드의 일상적인 야생 베리",
         "zh-CN": "越橘，芬兰的日常野生浆果"
@@ -179,7 +180,7 @@
         "fr": "Myrtille sauvage\nLa myrtille des forêts de Finlande",
         "it": "Mirtillo nero\nIl mirtillo selvatico della Finlandia",
         "nl": "Blauwe bosbes\nDe wilde blauwe bes van Finland",
-        "es": "Arándano silvestre\nEl arándano de los bosques de Finlandia",
+        "es": "Arándano silvestre\nEl arándano de los bosques",
         "pt-BR": "Mirtilo silvestre\nO mirtilo das florestas da Finlândia",
         "ja": "ビルベリー\nフィンランドの野生ブルーベリー",
         "ko": "빌베리, 핀란드의 야생 블루베리",
@@ -266,16 +267,16 @@
     "ogCard": {
       "hero": "/images/hero-lohikeitto-1920.webp",
       "line": "Lohikeitto (Finnish salmon soup)",
-      "lineFi": "Lohikeitto\nKermainen ohje, kirkas versio ja kalaliemi",
+      "lineFi": "Lohikeitto\nKolme reseptiä ja ravintolat",
       "lines": {
         "sv": "Finsk laxsoppa (lohikeitto)\nRecept och var du äter den",
         "de": "Finnische Lachssuppe (Lohikeitto)\nRezept und Lokale",
-        "fr": "Soupe de saumon finlandaise (lohikeitto)\nRecette et adresses",
-        "it": "Zuppa di salmone finlandese (lohikeitto)\nRicetta e ristoranti",
+        "fr": "Soupe de saumon finlandaise\nRecette et adresses",
+        "it": "Zuppa di salmone finlandese\nRicetta e ristoranti",
         "nl": "Finse zalmsoep (lohikeitto)\nRecept en adressen in Lapland",
-        "es": "Sopa de salmón finlandesa (lohikeitto)\nReceta y dónde comerla",
-        "pt-BR": "Sopa de salmão finlandesa (lohikeitto)\nReceita e onde comer",
-        "ja": "ロヒケイット\nフィンランドのサーモンスープのレシピと店",
+        "es": "Sopa de salmón finlandesa\nReceta y dónde comerla",
+        "pt-BR": "Sopa de salmão finlandesa\nReceita e onde comer",
+        "ja": "ロヒケイット\nフィンランドのサーモンスープ",
         "ko": "핀란드 연어 수프 로히케이토\n레시피와 라플란드에서 먹을 곳",
         "zh-CN": "芬兰三文鱼汤（Lohikeitto）\n做法与拉普兰哪里吃"
       }
@@ -305,12 +306,12 @@
       "lineFi": "Poronkäristys uunissa ja pannulla\nPerinteinen ohje",
       "lines": {
         "sv": "Renskav på finskt vis\nRecept på poronkäristys, även i ugn",
-        "de": "Poronkäristys\nRezept für Rentiergeschnetzeltes aus Lappland",
-        "fr": "Poronkäristys\nL'émincé de renne de Laponie. La recette",
-        "it": "Poronkäristys\nCarne di renna della Lapponia. La ricetta",
-        "nl": "Poronkäristys\nRecept voor gebakken rendiervlees uit Lapland",
-        "es": "Poronkäristys\nCarne de reno salteada, receta de Laponia",
-        "pt-BR": "Poronkäristys\nCarne de rena salteada, receita e onde comer",
+        "de": "Poronkäristys\nRentiergeschnetzeltes, Rezept",
+        "fr": "Poronkäristys\nÉmincé de renne, la recette",
+        "it": "Poronkäristys\nCarne di renna, la ricetta",
+        "nl": "Poronkäristys\nGebakken rendiervlees, recept",
+        "es": "Poronkäristys\nReno salteado, la receta",
+        "pt-BR": "Poronkäristys\nRena salteada, a receita",
         "ja": "ポロンカリストゥス\nトナカイ肉のソテー、レシピと店",
         "ko": "순록고기 요리 포론캐리스튀스\n레시피와 라플란드에서 먹을 곳",
         "zh-CN": "芬兰炒驯鹿肉 Poronkäristys\n做法与拉普兰哪里吃"
@@ -337,17 +338,17 @@
     "ogImage": "/og/leipajuusto.jpg",
     "ogCard": {
       "hero": "/images/hero-leipajuusto-cloudberry.webp",
-      "line": "Leipäjuusto\nFinnish Squeaky Cheese, How to Eat and Make It",
+      "line": "Leipäjuusto\nFinnish squeaky cheese",
       "lineFi": "Leipäjuusto\nUunissa, salaatissa ja itse tehtynä",
       "lines": {
-        "sv": "Leipäjuusto\nFinsk brödost. Recept och varför den gnisslar",
+        "sv": "Leipäjuusto\nFinsk brödost, fyra recept",
         "de": "Leipäjuusto (Brotkäse)\nRezepte und warum er quietscht",
         "fr": "Leipäjuusto\nLe fromage pain finlandais qui couine",
         "it": "Leipäjuusto\nIl formaggio finlandese che cigola",
-        "nl": "Leipäjuusto\nDe Finse broodkaas die piept, met recepten",
-        "es": "Leipäjuusto\nEl queso finlandés que chirría. Cuatro recetas",
-        "pt-BR": "Leipäjuusto\nReceitas do queijo finlandês que range",
-        "ja": "レイパユースト\nフィンランドの焼きチーズ、食べ方と作り方",
+        "nl": "Leipäjuusto\nDe Finse broodkaas die piept",
+        "es": "Leipäjuusto\nEl queso finlandés que chirría",
+        "pt-BR": "Leipäjuusto\nO queijo finlandês que range",
+        "ja": "レイパユースト\nフィンランドの焼きチーズ",
         "ko": "레이파유스토\n뽀드득 소리 나는 핀란드 치즈 먹는 법",
         "zh-CN": "芬兰面包奶酪 Leipäjuusto\n做法、吃法与由来"
       }
@@ -381,7 +382,7 @@
     "ogImage": "/og/foraging-guide.jpg",
     "ogCard": {
       "hero": "/images/forage-mushrooms.jpg",
-      "line": "Foraging in Finland\nA Lapland Guide to Berries and Mushrooms",
+      "line": "Foraging in Finland\nBerries and mushrooms in Lapland",
       "lineFi": "Lapin keräilyopas\nMarjat ja sienet",
       "lines": {
         "sv": "Plocka bär och svamp i Lappland",
@@ -416,7 +417,8 @@
         "ja": "ラップランドのフードツアーと食体験",
         "ko": "라플란드 푸드 투어와 미식 체험",
         "zh-CN": "拉普兰美食之旅与烹饪体验"
-      }
+      },
+      "focus": "50% 6%"
     }
   },
   {
