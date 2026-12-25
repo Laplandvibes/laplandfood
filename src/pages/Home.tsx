@@ -107,7 +107,7 @@ export default function Home() {
 
       <Osio tausta={taustat('jaa', 'lumi')}>
         <div className="fd-paneeli fd-jako">
-          <div className="fd-jako-kuva"><Kuva nimi="hero-home-porot-suomu" alt="" sizes="(min-width: 1536px) 700px, (min-width: 1024px) 48vw, 100vw" /></div>
+          <div className="fd-jako-kuva"><Kuva nimi="hero-home-porot-suomu" alt="" kohta="84% 50%" sizes="(min-width: 1024px) 1600px, 100vw" /></div>
           <div className="fd-jako-teksti">
             <h2 className="ev-h2">{otsikoksi(t('home.cultureHeadline'))}</h2>
             <ul className="fd-lista">{tausta.map((x) => <li key={x.title}><h3>{x.title}</h3><p>{x.body}</p></li>)}</ul>

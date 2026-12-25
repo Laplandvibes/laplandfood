@@ -163,7 +163,7 @@ export default function TraditionalRecipes() {
           <div className="ev-kortit ev-kortit--3 ev-kortit--rivit">
             {tavat.map((m, i) => TAPOJEN_KUVAT[i] && (
               <article key={m.title} className="ev-kortti">
-                <div className="ev-kortti-kuva"><Kuva nimi={TAPOJEN_KUVAT[i]!} alt={i === 2 ? t(`${k}.imageAlts.stoneOven`) : m.title} sizes="(min-width: 1024px) 478px, (min-width: 640px) 46vw, 118px" /></div>
+                <div className="ev-kortti-kuva"><Kuva nimi={TAPOJEN_KUVAT[i]!} kohta={i === 0 ? '50% 96%' : undefined} alt={i === 2 ? t(`${k}.imageAlts.stoneOven`) : m.title} sizes="(min-width: 1024px) 478px, (min-width: 640px) 46vw, 118px" /></div>
                 <div className="ev-kortti-sisus"><h3>{otsikoksi(m.title)}</h3><p>{m.body}</p></div>
               </article>
             ))}

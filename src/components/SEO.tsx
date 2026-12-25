@@ -55,7 +55,8 @@ const INTERNAL_URL = /^https:\/\/laplandfood\.com((?:\/[A-Za-z0-9_-]+)*)\/?$/;
 function localizeUrls(node: unknown, locale: Locale, key = ''): unknown {
   if (typeof node === 'string') {
     const m = INTERNAL_URL.exec(node);
-    if (!m) return node;
+    // Näkymätön tavuviiva kuuluu vain sivun tekstiin, ei hakukoneen tietoihin.
+    if (!m) return node.replace(/\u00ad/g, '');
     const path = m[1] || '/';
     if (path === '/' && key !== 'item') return `${BASE}/`;
     return `${BASE}${localisedPath(path, locale)}`.replace(/\/?$/, '/');

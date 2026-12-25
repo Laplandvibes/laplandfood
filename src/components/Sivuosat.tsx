@@ -76,7 +76,7 @@ export function KuvaJaTeksti({ id, otsikko, kuva, alt = '', kohta, toisin = fals
   return (
     <Osio id={id}>
       <div className={`fd-paneeli fd-jako${toisin ? ' fd-jako--toisin' : ''}`}>
-        <div className="fd-jako-kuva"><Kuva nimi={kuva} alt={alt} kohta={kohta} sizes="(min-width: 1536px) 700px, (min-width: 1024px) 48vw, 100vw" /></div>
+        <div className="fd-jako-kuva"><Kuva nimi={kuva} alt={alt} kohta={kohta} sizes="(min-width: 1024px) 1200px, 100vw" /></div>
         <div className="fd-jako-teksti">
           <h2 className="ev-h2">{otsikoksi(otsikko)}</h2>
           <div className="fd-teksti">{children}</div>

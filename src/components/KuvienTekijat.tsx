@@ -10,12 +10,17 @@ import { useLocale } from '../i18n/useLocale';
  */
 const PAATTEET = ['.jpg', '.webp', '-1920.webp', '-1920.jpg', '-1600.jpg', '-1200.jpg', '-1200.webp'];
 interface Tekijatieto { author: string; license: string; licenseUrl?: string; sourceUrl: string; place?: string; modified?: boolean }
+/** Rakennus lisää kuvapolkuihin version (?v=…), joten taulujen avaimet luetaan ilman sitä. */
+const ilmanVersiota = <T,>(t: Record<string, T>): Record<string, T> => Object.fromEntries(Object.entries(t).map(([k, v]) => [k.split('?')[0], v]));
+const TEKIJAT = ilmanVersiota(PHOTO_CREDITS);
+const KUITIT = ilmanVersiota(STOCK_RECEIPTS);
 /** Kuvan tekijä ja lisenssi. Ilman tietoa kuva on verkoston oma. */
 export function tekija(nimi: string): Tekijatieto | undefined {
   for (const p of PAATTEET) {
-    const c = PHOTO_CREDITS[`/images/${nimi}${p}`];
+    const avain = ['/images', `${nimi}${p}`].join('/');
+    const c = TEKIJAT[avain];
     if (c) return c;
-    const r = STOCK_RECEIPTS[`/images/${nimi}${p}`];
+    const r = KUITIT[avain];
     if (r) return { author: r.author, license: r.license.split(' (')[0], sourceUrl: r.url };
   }
   return undefined;

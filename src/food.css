@@ -147,7 +147,7 @@ main.lv-light .ev-osio[id] { scroll-margin-top: 72px; }
 .fd-paneeli { overflow: hidden; border: 1px solid var(--ev-reunaviiva); border-radius: 22px; background: #fff; box-shadow: var(--ev-varjo-iso); padding: 22px 18px 24px; }
 @media (min-width: 640px) { .fd-paneeli { padding: 30px 30px 32px; border-radius: 24px; } }
 @media (min-width: 1024px) { .fd-paneeli { padding: 36px 42px 40px; } }
-.fd-teksti { display: grid; gap: 14px; font-size: 17px; line-height: 1.62; color: #0F172A; }
+.fd-teksti { display: grid; align-content: start; gap: 14px; font-size: 17px; line-height: 1.62; color: #0F172A; }
 .fd-teksti p { text-wrap: pretty; }
 .fd-teksti > .fd-nosto { font-size: 19px; line-height: 1.5; font-weight: 600; letter-spacing: -.008em; }
 .fd-teksti em { font-style: italic; }
@@ -237,7 +237,7 @@ main.lv-light .ev-osio[id] { scroll-margin-top: 72px; }
 
 /* Neljän marjan kalenteri rinnakkain (/berries/) */
 .fd-kalenteri { display: grid; }
-.fd-kalenteri-rivi { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 12px; align-items: center; padding: 13px 0; border-top: 1px solid #DBE6F2; }
+.fd-kalenteri-rivi { display: grid; grid-template-columns: 118px minmax(0, 1fr); gap: 12px; align-items: center; padding: 13px 0; border-top: 1px solid #DBE6F2; }
 .fd-kalenteri-rivi > a, .fd-kalenteri-rivi > span { font-size: 16px; font-weight: 750; line-height: 1.2; color: #002F6C; overflow-wrap: break-word; hyphens: auto; }
 .fd-kalenteri-kk { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); font-size: 14px; font-weight: 700; color: #334155; }
 .fd-kalenteri-kk span { padding-left: 2px; }
@@ -322,12 +322,13 @@ main.lv-light .ev-osio[id] { scroll-margin-top: 72px; }
   .ev-kortit--3 > .ev-kortti:last-child:nth-child(3n + 2) { grid-column: span 2; }
   .ev-kortit--3 > .ev-kortti:last-child:is(:nth-child(3n + 1):not(:first-child), :nth-child(3n + 2)) { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .ev-kortit--3 > .ev-kortti:last-child:is(:nth-child(3n + 1):not(:first-child), :nth-child(3n + 2)) .ev-kortti-kuva { aspect-ratio: auto; min-height: 260px; }
+  .ev-kortit--3 > .ev-kortti:last-child:is(:nth-child(3n + 1):not(:first-child), :nth-child(3n + 2)) .ev-kortti-sisus { justify-content: center; }
 }
 
 /* ── Kahdeksan vuodenaikaa: etusivun yllätys. Valitsin ylhäällä, kuva ja teksti alla ── */
 .fd-vuosi { overflow: hidden; padding: 0; }
 .fd-vuosi-valitsin { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; background: #C9DAEE; border-bottom: 1px solid #C9DAEE; }
-.fd-vuosi-valitsin button { position: relative; display: grid; align-content: center; gap: 2px; min-height: 58px; padding: 8px 6px; border: 0; background: #F4F8FD; font: 700 14.5px/1.15 var(--font-body); color: #14325C; text-align: center; cursor: pointer; transition: background-color .18s ease, color .18s ease; overflow-wrap: anywhere; }
+.fd-vuosi-valitsin button { position: relative; display: grid; align-content: center; gap: 2px; min-height: 58px; padding: 8px 2px; border: 0; background: #F4F8FD; font: 700 13.8px/1.15 var(--font-body); letter-spacing: -.012em; color: #14325C; text-align: center; cursor: pointer; transition: background-color .18s ease, color .18s ease; }
 .fd-vuosi-valitsin button small { font-size: 12.5px; font-weight: 600; line-height: 1.15; color: #475569; }
 .fd-vuosi-valitsin button:hover { background: #EAF2FB; }
 .fd-vuosi-valitsin button[aria-selected="true"] { background: #002F6C; color: #fff; }
@@ -344,7 +345,7 @@ main.lv-light .ev-osio[id] { scroll-margin-top: 72px; }
 .fd-vuosi-teksti > p { font-size: 17px; line-height: 1.58; color: #0F172A; text-wrap: pretty; }
 .fd-vuosi-linkit { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 2px; }
 .fd-vuosi-linkit a { min-height: 44px; }
-@media (min-width: 640px) { .fd-vuosi-teksti { padding: 26px 30px 30px; } .fd-vuosi-valitsin button { font-size: 16px; } .fd-vuosi-valitsin button small { font-size: 14px; } }
+@media (min-width: 640px) { .fd-vuosi-teksti { padding: 26px 30px 30px; } .fd-vuosi-valitsin button { padding-inline: 6px; font-size: 16px; } .fd-vuosi-valitsin button small { font-size: 14px; } }
 @media (min-width: 1024px) {
   .fd-vuosi-valitsin { grid-template-columns: repeat(8, minmax(0, 1fr)); }
   .fd-vuosi-valitsin button { min-height: 76px; padding: 10px 8px; font-size: 17px; }
@@ -370,7 +371,7 @@ main.lv-light .ev-osio[id] { scroll-margin-top: 72px; }
 .fd-lista p.fd-aika { font-size: 15px; font-weight: 700; color: #BE185D; }
 .fd-kalenterin-alla { margin-top: 24px; padding-top: 22px; border-top: 1px solid #C9DAEE; }
 .fd-lista p { font-size: 16.5px; line-height: 1.55; color: #0F172A; text-wrap: pretty; }
-@media (min-width: 1024px) { .fd-lista h3 { font-size: 20px; } .fd-lista--kaksi { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 56px; } .fd-lista--kaksi > li:nth-child(2) { padding-top: 0; border-top: 0; } }
+@media (min-width: 1024px) { .fd-lista h3 { font-size: 20px; } .fd-lista--kaksi { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 56px; } .fd-lista--kaksi > li:nth-child(2) { padding-top: 0; border-top: 0; } .fd-lista--kaksi > li:last-child:nth-child(odd) { grid-column: 1 / -1; } }
 
 /* ── Retkikortti (hyväksytty malli: valokuva 3:2, nimi, kaksi tietolaatikkoa, sininen palkki ja pinkki nappi) ── */
 .fd-retket { display: grid; gap: var(--ev-rako); }
@@ -381,7 +382,8 @@ main.lv-light .ev-osio[id] { scroll-margin-top: 72px; }
 .fd-retki-kuva img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .fd-retki-sisus { display: flex; flex: 1; flex-direction: column; gap: 12px; padding: 16px 16px 18px; }
 .fd-retki h3 { font-size: 20px; font-weight: 750; line-height: 1.2; letter-spacing: -.018em; color: #0F172A; }
-.fd-retki-tiedot { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.fd-retki-tiedot { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.fd-retki-tiedot > div:last-child { grid-column: 1 / -1; }
 .fd-retki-tiedot > div { display: grid; align-content: start; gap: 2px; padding: 9px 10px 10px; border: 1px solid #B4C7DD; border-radius: 12px; background: #F4F8FD; min-width: 0; }
 .fd-retki-tiedot dt { font-size: 14px; line-height: 1.25; color: #334155; }
 .fd-retki-tiedot dd { font-size: 15.5px; font-weight: 750; line-height: 1.25; color: #0F172A; overflow-wrap: break-word; hyphens: auto; }
@@ -393,7 +395,7 @@ main.lv-light .ev-osio[id] { scroll-margin-top: 72px; }
 .fd-retki-palkki a:hover { background: #BE185D; }
 .fd-retki-palkki a::after { content: ""; position: absolute; inset: 0; }
 @media (min-width: 1024px) { .fd-retki-sisus { gap: 14px; padding: 20px 20px 20px; } .fd-retki h3 { font-size: 22px; } }
-@media (max-width: 359.98px) { .fd-retki-tiedot { grid-template-columns: repeat(2, minmax(0, 1fr)); } .fd-retki-tiedot > div:last-child { grid-column: 1 / -1; } }
+@media (max-width: 639.98px) { .fd-retki--lyhyt .fd-retki-sisus > p { display: none; } } /* etusivulla puhelimella tiedot riittävät, kuvaus on retkisivulla */
 
 /* ── Resepti: isot rivit keittiöön. Ainekset kuitataan napauttamalla, vaiheet isoilla numeroilla ── */
 .fd-resepti { overflow: hidden; padding: 0; scroll-margin-top: 78px; }
@@ -404,10 +406,10 @@ main.lv-light .ev-osio[id] { scroll-margin-top: 72px; }
 .fd-resepti-alku { padding: 20px 18px 4px; }
 .fd-resepti-alku h3 { font-size: 27px; font-weight: 750; line-height: 1.12; letter-spacing: -.026em; color: #0F172A; }
 .fd-resepti-alku > p { margin-top: 8px; font-size: 17px; line-height: 1.55; }
-.fd-resepti-tiedot { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 16px; }
-.fd-resepti-tiedot > div { padding: 10px 12px; border: 1px solid #B4C7DD; border-radius: 12px; background: #F4F8FD; min-width: 0; }
+.fd-resepti-tiedot { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.fd-resepti-tiedot > div { flex: 1 1 27%; min-width: min-content; padding: 10px 12px; border: 1px solid #B4C7DD; border-radius: 12px; background: #F4F8FD; }
 .fd-resepti-tiedot dt { font-size: 14px; line-height: 1.3; color: #334155; }
-.fd-resepti-tiedot dd { font-size: 16px; font-weight: 750; line-height: 1.25; overflow-wrap: break-word; hyphens: auto; }
+.fd-resepti-tiedot dd { font-size: 16px; font-weight: 750; line-height: 1.25; overflow-wrap: normal; hyphens: manual; }
 .fd-naytto { display: inline-flex; align-items: center; gap: 11px; min-height: 48px; margin-top: 14px; padding: 6px 16px 6px 8px; border: 1.5px solid #9DB4D2; border-radius: 999px; background: #fff; font: 700 15.5px/1.2 var(--font-body); color: #002F6C; cursor: pointer; }
 .fd-naytto i { position: relative; flex: none; width: 46px; height: 28px; border-radius: 999px; background: #9DB4D2; transition: background-color .2s ease; }
 .fd-naytto i::after { content: ""; position: absolute; top: 3px; left: 3px; width: 22px; height: 22px; border-radius: 50%; background: #fff; transition: transform .2s ease; }
@@ -679,10 +681,14 @@ main.lv-light .ev-osio[id] { scroll-margin-top: 72px; }
 @media (min-width: 640px) { .fd-ehdot-kortti { padding: 36px 36px 40px; } }
 @media (min-width: 1024px) { .fd-ehdot-kortti { padding: 44px 56px 48px; } .fd-ehdot-kortti :is(p, li) { max-width: 86ch; } }
 
+.fd-numero { font-weight: 700; color: #002F6C; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+.fd-varoitus .fd-numero { color: #fff; }
 /* Yhteinen lakiteksti (shared/Legal) omassa paneelissa: pohja, reunat ja kapea palsta pois, sama 1472 px säiliö kuin muualla. */
 .fd-laki > :is(main, div, article) { min-height: 0; padding: 0; background: none; }
 .fd-laki > :is(main, div, article) > div { max-width: none; margin: 0; padding: 0; }
-.fd-laki p[class*="uppercase"] { display: none; }
+.fd-laki p[class*="uppercase"] { margin-bottom: 8px; font-size: 15px; font-weight: 700; letter-spacing: 0; text-transform: none; color: #334155; }
+/* Leveällä näytöllä paneeli on reunuksen verran leveämpi, joten teksti alkaa samasta reunasta kuin yläpalkki. */
+@media (min-width: 1720px) { .fd-ehdot-kortti { margin-inline: -57px; } }
 .fd-laki [class*="font-mono"] { font-size: .92em !important; overflow-wrap: anywhere; }
 .fd-laki [class*="text-snow"] { color: #0F172A; }
 .fd-laki h3 { font-size: 18.5px; line-height: 1.3; color: #0F172A; }

@@ -92,7 +92,7 @@
       },
       {
         "eyebrow": "Guide 05",
-        "title": "Michelinrestauranger",
+        "title": "Michelin­restauranger",
         "body": "Finlands stjärnrestauranger och bra restauranger i Lappland."
       },
       {
@@ -1412,7 +1412,7 @@
         },
         {
           "sami": "Giđđadálvi",
-          "en": "Vårvinter",
+          "en": "Vår­vinter",
           "when": "mars–apr",
           "body": "Ljuset kommer tillbaka. Renarna börjar röra sig mot platserna där kalvarna föds. Många pimplar."
         },
@@ -1424,7 +1424,7 @@
         },
         {
           "sami": "Giđđageassi",
-          "en": "Vårsommar",
+          "en": "Vår­sommar",
           "when": "juni",
           "body": "Solen går inte ner. Man börjar märka kalvarna. Örter går redan att plocka."
         },
@@ -1436,7 +1436,7 @@
         },
         {
           "sami": "Čakčageassi",
-          "en": "Höstsommar",
+          "en": "Höst­sommar",
           "when": "aug–början av sep",
           "body": "Blåbär, lingon och svamp mognar. Bären fryses och svampen torkas till vintern."
         },
@@ -1448,7 +1448,7 @@
         },
         {
           "sami": "Čakčadálvi",
-          "en": "Höstvinter",
+          "en": "Höst­vinter",
           "when": "nov",
           "body": "Dagarna blir kortare och snön kommer. Man äter soppor och bröd och dricker varm bärsaft."
         }
@@ -2727,7 +2727,7 @@
           "Guidning på engelska"
         ],
         "location": "Rovaniemi",
-        "season": "Se bokningskalendern",
+        "season": "Se boknings­kalendern",
         "duration": "3,5 timmar"
       },
       {

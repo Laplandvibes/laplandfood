@@ -82,7 +82,7 @@ const LABEL_SIDE: Record<string, { dx: number; dy: number; anchor: 'start' | 'mi
 const LABEL_PX = 22;
 const PIN_R = 8;
 
-const PINK = '#EC4899';
+const PINK = '#DB2777';
 const BLUE = '#002F6C';
 
 export default function StarMap({ stars, rooms, legendStars, legendRooms, caption, ariaLabel, distance, className = '' }: StarMapProps) {
@@ -104,7 +104,7 @@ export default function StarMap({ stars, rooms, legendStars, legendRooms, captio
       <g key={pin.slug}>
         <circle cx={x} cy={y} r={r} fill={color} stroke="#FFFFFF" strokeWidth={2.5} />
         {pin.count > 1 && <text x={x} y={y + 6.5} textAnchor="middle" fill="#FFFFFF" fontSize={LABEL_PX * 0.86} fontWeight={800}>{pin.count}</text>}
-        <text x={x + side.dx + siirto} y={y + side.dy} textAnchor={side.anchor} fill={BLUE} fontSize={LABEL_PX} fontWeight={700}>{pin.label}</text>
+        <text x={x + side.dx + siirto} y={y + side.dy + (side.dx === 0 && side.dy > 0 ? r - PIN_R : 0)} textAnchor={side.anchor} fill={BLUE} fontSize={LABEL_PX} fontWeight={700}>{pin.label}</text>
       </g>
     );
   };

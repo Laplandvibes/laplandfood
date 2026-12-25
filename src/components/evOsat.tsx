@@ -1,5 +1,5 @@
-import type { CSSProperties, ReactNode } from 'react';
-import { Trans } from 'react-i18next';
+import { Fragment, type CSSProperties, type ReactNode } from 'react';
+import { useTranslation } from 'react-i18next';
 import { johdantoPitka } from '../shared/uusiIlme/johdanto';
 import { useLocale } from '../i18n/useLocale';
 
@@ -58,9 +58,28 @@ export function Vali() {
 export const valimerkki = (kieli: string, m: '.' | ','): string =>
   kieli === 'ja' || kieli === 'zh-CN' ? (m === '.' ? '。' : '、') : m;
 
+/** Myrkytystietokeskus, auki ympäri vuorokauden. Numero on sama kaikilla kielillä, ja se on aina napautettava. */
+export const MYRKYTYSNUMERO = '0800 147 111';
+export const MYRKYTYSPUHELIN = 'tel:0800147111';
+
+function numerolla(teksti: string): ReactNode {
+  const osat = teksti.split(MYRKYTYSNUMERO);
+  if (osat.length === 1) return teksti;
+  return osat.map((o, i) => <Fragment key={i}>{i > 0 && <a href={MYRKYTYSPUHELIN} className="fd-numero">{MYRKYTYSNUMERO}</a>}{o}</Fragment>);
+}
+function jasenna(teksti: string): ReactNode {
+  const osat = teksti.split(/(<strong>[\s\S]*?<\/strong>|<em>[\s\S]*?<\/em>)/);
+  if (osat.length === 1) return numerolla(teksti);
+  return osat.map((o, i) => {
+    const m = o.match(/^<(strong|em)>([\s\S]*)<\/\1>$/);
+    if (!m) return <Fragment key={i}>{numerolla(o)}</Fragment>;
+    return m[1] === 'strong' ? <strong key={i}>{jasenna(m[2])}</strong> : <em key={i}>{jasenna(m[2])}</em>;
+  });
+}
 /** Teksti, jossa voi olla <strong> ja <em>. Avain on pages.json-tiedostossa. */
 export function Muotoiltu({ avain }: { avain: string }) {
-  return <Trans i18nKey={avain} ns="pages" components={{ strong: <strong />, em: <em /> }} />;
+  const { t } = useTranslation('pages');
+  return <>{jasenna(t(avain))}</>;
 }
 
 export function OsionOtsikko({ otsikko, johdanto, id, children }: { otsikko: string; johdanto?: string; id?: string; children?: ReactNode }) {

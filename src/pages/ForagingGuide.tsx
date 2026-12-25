@@ -3,7 +3,7 @@ import { useTranslation } from 'react-i18next';
 import SEO from '../components/SEO';
 import PageHero from '../components/PageHero';
 import { Hakemisto, KuvaJaTeksti, Lyhyesti, Vaiheet } from '../components/Sivuosat';
-import { Muotoiltu, Nuoli, Osio, OsionOtsikko, otsikoksi } from '../components/evOsat';
+import { MYRKYTYSNUMERO, MYRKYTYSPUHELIN, Muotoiltu, Nuoli, Osio, OsionOtsikko, otsikoksi } from '../components/evOsat';
 import Kuva from '../components/Kuva';
 import KuvienTekijat from '../components/KuvienTekijat';
 import NewsletterSection from '../components/NewsletterSection';
@@ -14,9 +14,6 @@ import { useLocale } from '../i18n/useLocale';
 
 interface Laji { name: string; season: string; difficulty: string; location: string; identification: string; tips: string; safety: string; sustainability: string }
 
-/** Myrkytystietokeskus, auki ympäri vuorokauden (hus.fi). Numero on kaikilla kielillä tekstissä `foragingGuide.alert.body`. */
-const NUMERO = '0800 147 111';
-const PUHELIN = 'tel:0800147111';
 /**
  * Lajikuvat on tarkistettu lähteestä: metsämustikka, puolukka, hilla, herkkutatteja korissa ja nokkonen.
  * Väärä sieni kuvassa olisi vaarallinen, joten sienikuvaa ei vaihdeta ilman uutta tarkistusta.
@@ -28,13 +25,6 @@ const LAJISIVU: readonly (readonly [string, string] | null)[] = [['/bilberry', '
 function Lajinimi({ nimi }: { nimi: string }) {
   const m = nimi.match(/^(.*?)\s*[(（]([^)）]+)[)）]\s*$/);
   return m ? <h3>{m[1]}<em lang="la">{m[2]}</em></h3> : <h3>{nimi}</h3>;
-}
-
-/** Teksti, jossa puhelinnumero on puhelimella napautettava. */
-function Numerolla({ teksti }: { teksti: string }) {
-  const [alku, ...loput] = teksti.split(NUMERO);
-  if (!loput.length) return <>{teksti}</>;
-  return <>{alku}<a href={PUHELIN}>{NUMERO}</a>{loput.join(NUMERO)}</>;
 }
 
 export default function ForagingGuide() {
@@ -71,9 +61,9 @@ export default function ForagingGuide() {
           <div className="fd-varoitus" role="note">
             <div>
               <h2>{otsikoksi(t(`${k}.alert.kicker`))}</h2>
-              <p><Numerolla teksti={t(`${k}.alert.body`)} /></p>
+              <p><Muotoiltu avain={`${k}.alert.body`} /></p>
             </div>
-            <a href={PUHELIN} className="fd-soita"><span>{tc('ui.poisonCall')}</span><b>{NUMERO}</b></a>
+            <a href={MYRKYTYSPUHELIN} className="fd-soita"><span>{tc('ui.poisonCall')}</span><b>{MYRKYTYSNUMERO}</b></a>
           </div>
         </Osio>
         <Osio luokka="fd-alkuosio" id="mushrooms">

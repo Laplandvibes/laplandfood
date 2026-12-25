@@ -218,7 +218,7 @@
         "uses": "Suppe, Soße und getrocknete Pilze"
       },
       {
-        "name": "Arktischer Süßwasserfisch",
+        "name": "Arktischer Süßwasser­fisch",
         "season": "Ganzjährig",
         "description": "Felchen, Hecht, Barsch und Forelle. Im Winter angelt man sie durch das Eis.",
         "nutritional": "Vor dem Essen garen oder einfrieren",
@@ -1413,7 +1413,7 @@
         },
         {
           "sami": "Giđđadálvi",
-          "en": "Spätwinter",
+          "en": "Spät­winter",
           "when": "März – April",
           "body": "Das Licht kehrt zurück. Die Rentiere ziehen langsam dorthin, wo die Kälber geboren werden. Viele gehen eisangeln."
         },
@@ -1425,7 +1425,7 @@
         },
         {
           "sami": "Giđđageassi",
-          "en": "Frühsommer",
+          "en": "Früh­sommer",
           "when": "Juni",
           "body": "Die Sonne geht nicht unter. Man beginnt, die Kälber zu markieren. Kräuter kann man schon sammeln."
         },
@@ -1437,7 +1437,7 @@
         },
         {
           "sami": "Čakčageassi",
-          "en": "Spätsommer",
+          "en": "Spät­sommer",
           "when": "Aug. – Anfang Sept.",
           "body": "Heidelbeeren und Preiselbeeren reifen, und die Pilze sind so weit. Die Beeren friert man ein, und die Pilze trocknet man für den Winter."
         },
@@ -1449,7 +1449,7 @@
         },
         {
           "sami": "Čakčadálvi",
-          "en": "Spätherbst",
+          "en": "Spät­herbst",
           "when": "November",
           "body": "Die Tage werden kürzer, und der Schnee kommt. Man isst Suppen und Brot und trinkt warmen Beerensaft."
         }
@@ -1907,7 +1907,7 @@
           "tip": "Der Rentierzüchterverband (Paliskuntain yhdistys) empfiehlt 125 °C und 2–3 Stunden. Schneller geht es bei 175–200 °C in etwa einer Stunde. Je niedriger die Temperatur, desto länger darf das Fleisch im Ofen bleiben."
         },
         {
-          "name": "Kartoffelpüree und Preiselbeeren",
+          "name": "Kartoffel­püree und Preiselbeeren",
           "description": "Püree mit Butter und Milch, dazu mit Zucker verrührte Preiselbeeren.",
           "time": "30 Min.",
           "serves": "4",
@@ -2134,7 +2134,7 @@
       "lead": "Warmer Käse mit Moltebeerkonfitüre, Käse im Kaffee, selbst gemachter Käse und ein Salat.",
       "items": [
         {
-          "name": "Warmer Leipäjuusto mit Moltebeerkonfitüre",
+          "name": "Warmer Leipäjuusto mit Moltebeer­konfitüre",
           "description": "Der Käse wird im Ofen in Sahne erwärmt, und obendrauf kommt Moltebeerkonfitüre.",
           "time": "20 Min.",
           "serves": "4",
@@ -2728,7 +2728,7 @@
           "Führung auf Englisch"
         ],
         "location": "Rovaniemi",
-        "season": "siehe Buchungskalender",
+        "season": "siehe Buchungs­kalender",
         "duration": "3,5 Stunden"
       },
       {

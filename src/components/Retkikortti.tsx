@@ -32,7 +32,7 @@ export default function Retkikortti({ i, tunnus, kohdat = false }: { i: number; 
     [tc('ui.when'), r.season],
   ];
   return (
-    <article id={tunnus} className="fd-retki">
+    <article id={tunnus} className={kohdat ? 'fd-retki' : 'fd-retki fd-retki--lyhyt'}>
       <div className="fd-retki-kuva"><Kuva nimi={m.kuva} alt={r.name} kohta={m.kohta} sizes="(min-width: 1024px) 478px, (min-width: 640px) 46vw, 100vw" /></div>
       <div className="fd-retki-sisus">
         <h3>{otsikoksi(r.name)}</h3>

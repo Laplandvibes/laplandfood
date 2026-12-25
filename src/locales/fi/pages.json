@@ -1289,8 +1289,8 @@
     },
     "recipes": [
       {
-        "name": "Bidos eli poronlihakeitto",
-        "difficulty": "Keskitaso",
+        "name": "Bidos eli poronliha­keitto",
+        "difficulty": "Keski­taso",
         "time": "3–4 tuntia",
         "serves": "6–8 hengelle",
         "tradition": "Saamelainen juhlaruoka",
@@ -2181,7 +2181,7 @@
           "description": "Tarvitset maitoa, juoksutetta ja suolaa. Juusto valuu yön yli jääkaapissa.",
           "time": "1 tunti + yö",
           "serves": "1 juusto",
-          "level": "Keskivaikea",
+          "level": "Keski­vaikea",
           "ingredients": [
             "4 l täysmaitoa",
             "1 rkl juoksutetta",
@@ -2728,7 +2728,7 @@
           "Opastus englanniksi"
         ],
         "location": "Rovaniemi",
-        "season": "katso varauskalenteri",
+        "season": "katso varaus­kalenteri",
         "duration": "3,5 tuntia"
       },
       {

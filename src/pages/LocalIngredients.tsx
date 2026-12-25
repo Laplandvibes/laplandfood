@@ -79,24 +79,24 @@ export default function LocalIngredients() {
         </Osio>
 
         <KuvaJaTeksti id="reindeer" otsikko={t(`${k}.reindeerDeep.headline`)} kuva="lead-reindeer" alt={t(`${k}.reindeerDeep.imageAlt`)}>
-          <p>{t(`${k}.reindeerDeep.p1`)}</p>
+          <p><Muotoiltu avain={`${k}.reindeerDeep.p1`} /></p>
           <h3>{poro[0]}</h3>
-          <p>{t(`${k}.reindeerDeep.p2`)}</p>
+          <p><Muotoiltu avain={`${k}.reindeerDeep.p2`} /></p>
           <h3>{poro[1]}</h3>
-          <p>{t(`${k}.reindeerDeep.p3`)}</p>
+          <p><Muotoiltu avain={`${k}.reindeerDeep.p3`} /></p>
         </KuvaJaTeksti>
         <Osio luokka="fd-alkuosio" id="reindeer-taste">
           <div className="fd-paneeli fd-saat">
             <div className="fd-teksti">
               <h3>{t(`${k}.reindeerDeep.tasteQ`)}</h3>
-              <p>{t(`${k}.reindeerDeep.tasteA1`)}</p>
+              <p><Muotoiltu avain={`${k}.reindeerDeep.tasteA1`} /></p>
               <p>{t(`${k}.reindeerDeep.tasteA2`)} <Link to={to('/poronkaristys')} className="fd-linkki">{t('nav:recipesMenu.poronkaristys')}</Link></p>
             </div>
             <div className="fd-teksti">
               <h3>{poro[2]}</h3>
               <p><Muotoiltu avain={`${k}.reindeerDeep.p4`} /></p>
               <h3>{poro[3]}</h3>
-              <p>{t(`${k}.reindeerDeep.p5`)}</p>
+              <p><Muotoiltu avain={`${k}.reindeerDeep.p5`} /></p>
             </div>
           </div>
         </Osio>
@@ -106,9 +106,9 @@ export default function LocalIngredients() {
         <KuvaJaTeksti id="cloudberry" otsikko={t(`${k}.cloudberryDeep.headline`)} kuva="lead-cloudberry" alt={t(`${k}.cloudberryDeep.imageAlt`)} toisin>
           <p><Muotoiltu avain={`${k}.cloudberryDeep.p1`} /></p>
           <h3>{hilla[0]}</h3>
-          <p>{t(`${k}.cloudberryDeep.p2`)}</p>
+          <p><Muotoiltu avain={`${k}.cloudberryDeep.p2`} /></p>
           <h3>{hilla[1]}</h3>
-          <p>{t(`${k}.cloudberryDeep.p3`)}</p>
+          <p><Muotoiltu avain={`${k}.cloudberryDeep.p3`} /></p>
           <p><Muotoiltu avain={`${k}.cloudberryDeep.p4`} /></p>
           <p><Link to={to('/cloudberry')} className="ev-linkki">{t(`${k}.cloudberryDeep.guideLinkLabel`)}<Nuoli /></Link></p>
         </KuvaJaTeksti>
@@ -141,8 +141,8 @@ export default function LocalIngredients() {
           <OsionOtsikko otsikko={t(`${k}.everymansRight.headline`)} />
           <div className="fd-paneeli">
             <div className="fd-teksti fd-teksti--kaksi">
-              <p>{t(`${k}.everymansRight.p1`)}</p>
-              <p>{t(`${k}.everymansRight.p2`)}</p>
+              <p><Muotoiltu avain={`${k}.everymansRight.p1`} /></p>
+              <p><Muotoiltu avain={`${k}.everymansRight.p2`} /></p>
             </div>
             <div className="fd-napit">
               <Link to={to('/foraging-guide')} className="ev-nappi">{t(`${k}.everymansRight.ctaPrimary`)}<Nuoli /></Link>

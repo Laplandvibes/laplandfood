@@ -58,6 +58,7 @@ export default function BerryPage({ cfg }: { cfg: BerryConfig }) {
   const ilman = tuotteet.filter((_, i) => !cfg.tuotteet[i]);
   // Hillan kolmas kortti on lämmin leipäjuusto lakkahillolla: sivuston oma resepti.
   const juusto = k === 'cloudberry';
+  const kaksi = kuvalla.length + (juusto ? 1 : 0) === 2;
 
   const schema = {
     '@context': 'https://schema.org',
@@ -148,10 +149,10 @@ export default function BerryPage({ cfg }: { cfg: BerryConfig }) {
 
         <Osio id="products">
           <OsionOtsikko otsikko={t(`${k}.products.headline`)} johdanto={t(`${k}.products.lead`)} />
-          <div className={`ev-kortit ev-kortit--rivit${kuvalla.length + (juusto ? 1 : 0) === 2 ? ' ev-kortit--2' : ' ev-kortit--3'}`}>
+          <div className={`ev-kortit ev-kortit--rivit${kaksi ? ' ev-kortit--2' : ' ev-kortit--3'}`}>
             {kuvalla.map(({ p, kuva }) => (
               <article key={p.title} className="ev-kortti">
-                <div className="ev-kortti-kuva"><Kuva nimi={kuva!} alt={p.imageAlt ?? p.title} sizes="(min-width: 1024px) 478px, (min-width: 640px) 46vw, 118px" /></div>
+                <div className="ev-kortti-kuva"><Kuva nimi={kuva!} alt={p.imageAlt ?? p.title} sizes={kaksi ? '(min-width: 1536px) 726px, (min-width: 640px) 48vw, 118px' : '(min-width: 1024px) 478px, (min-width: 640px) 46vw, 118px'} /></div>
                 <div className="ev-kortti-sisus"><h3>{otsikoksi(p.title)}</h3><p>{p.body}</p></div>
               </article>
             ))}

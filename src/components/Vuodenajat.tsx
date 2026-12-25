@@ -9,7 +9,7 @@ import { useLocale } from '../i18n/useLocale';
 interface Vuodenaika { sami: string; en: string; when: string; body: string }
 
 /** Kuva ja kaksi sivua jokaiselle vuodenajalle (sama järjestys kuin `traditionalRecipes.seasons.items`). */
-export const VUODENAIKOJEN_KUVAT: readonly KuvaNimi[] = ['season-dalvi', 'season-giddadalvi', 'season-gidda', 'season-giddageassi', 'season-geassi', 'season-cakcageassi', 'season-cakca', 'season-cakcadalvi'];
+export const VUODENAIKOJEN_KUVAT: readonly KuvaNimi[] = ['poronkaristys-reindeer-snow', 'season-giddadalvi', 'season-gidda', 'season-giddageassi', 'season-geassi', 'season-cakcageassi', 'season-cakca', 'season-cakcadalvi'];
 const LINKIT: readonly (readonly [string, string])[][] = [
   [['/poronkaristys', 'recipesMenu.poronkaristys'], ['/traditional-recipes', 'recipesMenu.all']],
   [['/lohikeitto', 'recipesMenu.lohikeitto'], ['/local-ingredients', 'links.ingredients']],
