@@ -11,6 +11,7 @@ import SisterSiteCTAs from '../components/SisterSiteCTAs';
 import FAQ, { type FAQItem } from '../components/FAQ';
 import { ArrowRight } from 'lucide-react';
 import { useLocale } from '../i18n/useLocale';
+import { sisterHref } from '../lib/sisterHref';
 import { bebasEm, Fraasit, ilmanValeja, riveiksi } from '../lib/otsikkoRivit';
 import HomeAdSlots, { MainPartnerBanner } from '../shared/HomeAdSlots';
 import { AD_SLOTS } from '../data/adSlots';
@@ -142,15 +143,15 @@ export default function Home() {
               <br />
               <br />
               {t('home.intro.p2Prefix')} <em>{t('home.intro.p2Em')}</em>{t('home.intro.p2Mid')}{' '}
-              <a className="text-vibe-pink underline-offset-4 hover:underline" href="https://laplanddining.com" target="_blank" rel="noopener">
+              <a className="text-vibe-pink underline-offset-4 hover:underline" href={sisterHref('https://laplanddining.com', locale)} target="_blank" rel="noopener">
                 laplanddining.com
               </a>
               {t('home.intro.p2DiningSuffix')}{' '}
-              <a className="text-vibe-pink underline-offset-4 hover:underline" href="https://laplandbars.com" target="_blank" rel="noopener">
+              <a className="text-vibe-pink underline-offset-4 hover:underline" href={sisterHref('https://laplandbars.com', locale)} target="_blank" rel="noopener">
                 laplandbars.com
               </a>
               {t('home.intro.p2BarsSuffix')}{' '}
-              <a className="text-vibe-pink underline-offset-4 hover:underline" href="https://laplandnightlife.com" target="_blank" rel="noopener">
+              <a className="text-vibe-pink underline-offset-4 hover:underline" href={sisterHref('https://laplandnightlife.com', locale)} target="_blank" rel="noopener">
                 laplandnightlife.com
               </a>
               {t('home.intro.p2End')}

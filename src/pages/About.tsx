@@ -6,6 +6,7 @@ import Footer from '../components/Footer';
 import NewsletterSection from '../components/NewsletterSection';
 import PageHero from '../components/PageHero';
 import { useLocale } from '../i18n/useLocale';
+import { sisterHref } from '../lib/sisterHref';
 
 interface CoverItem { t: string; body: string; href: string }
 interface PrincipleItem { t: string; body: string }
@@ -23,7 +24,7 @@ const COVER_IMAGES: Record<string, string> = {
 
 export default function About() {
   const { t } = useTranslation('pages');
-  const { to } = useLocale();
+  const { to, locale } = useLocale();
   const cover = (t('about.cover.items', { returnObjects: true }) as CoverItem[]) || [];
   const principles = (t('about.principles.items', { returnObjects: true }) as PrincipleItem[]) || [];
 
@@ -131,7 +132,7 @@ export default function About() {
             </p>
             <div className="space-y-4 mb-7">
               <div className="rounded-xl bg-white/5 border border-white/15 p-5">
-                <a href="https://laplanddining.com" target="_blank" rel="noopener" className="text-vibe-pink font-semibold text-lg hover:underline">
+                <a href={sisterHref('https://laplanddining.com', locale)} target="_blank" rel="noopener" className="text-vibe-pink font-semibold text-lg hover:underline">
                   laplanddining.com →
                 </a>
                 <p className="text-sm text-white/80 leading-relaxed mt-1">
@@ -139,7 +140,7 @@ export default function About() {
                 </p>
               </div>
               <div className="rounded-xl bg-white/5 border border-white/15 p-5">
-                <a href="https://laplandbars.com" target="_blank" rel="noopener" className="text-vibe-pink font-semibold text-lg hover:underline">
+                <a href={sisterHref('https://laplandbars.com', locale)} target="_blank" rel="noopener" className="text-vibe-pink font-semibold text-lg hover:underline">
                   laplandbars.com →
                 </a>
                 <p className="text-sm text-white/80 leading-relaxed mt-1">
@@ -147,7 +148,7 @@ export default function About() {
                 </p>
               </div>
               <div className="rounded-xl bg-white/5 border border-white/15 p-5">
-                <a href="https://laplandnightlife.com" target="_blank" rel="noopener" className="text-vibe-pink font-semibold text-lg hover:underline">
+                <a href={sisterHref('https://laplandnightlife.com', locale)} target="_blank" rel="noopener" className="text-vibe-pink font-semibold text-lg hover:underline">
                   laplandnightlife.com →
                 </a>
                 <p className="text-sm text-white/80 leading-relaxed mt-1">
