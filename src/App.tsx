@@ -1,6 +1,7 @@
 import { lazy, Suspense } from 'react'
 import { AppPromoNudge } from './components/AppPromo'
 import { Routes, Route } from 'react-router-dom'
+import OsioonVieritys from './shared/OsioonVieritys';
 import Evastelippu from './shared/evasteet/Evastelippu';
 import { EVASTEET } from './evasteasetukset';
 import NewsletterPopup from './components/NewsletterPopup'
@@ -65,6 +66,7 @@ export default function App() {
   return (
     <>
       <ScrollToTop />
+      <OsioonVieritys />
       <LocaleAutoRedirect />
       <LocaleSync />
       <Suspense fallback={<div className="min-h-screen" />}>
