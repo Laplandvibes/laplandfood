@@ -136,18 +136,18 @@ const COPY = {
     "sv": "Bokningsbart i dag"
   },
   "ledeProduct": {
-    "en": "Hand-picked food and drink experiences, bookable online through GetYourGuide.",
-    "fi": "Poimitut ruoka- ja juomaelämykset, varattavissa verkossa GetYourGuiden kautta.",
-    "de": "Ausgewählte Essens- und Getränkeerlebnisse, online über GetYourGuide buchbar.",
-    "ja": "厳選したフード＆ドリンク体験。GetYourGuide でオンライン予約できます。",
-    "es": "Experiencias de comida y bebida seleccionadas, reservables en línea con GetYourGuide.",
-    "pt-BR": "Experiências de comida e bebida selecionadas, reserváveis online via GetYourGuide.",
-    "zh-CN": "精选美食与饮品体验，可通过 GetYourGuide 在线预订。",
-    "ko": "엄선한 음식·음료 체험. GetYourGuide에서 온라인 예약.",
-    "fr": "Une sélection d'expériences culinaires, réservables en ligne via GetYourGuide.",
-    "it": "Esperienze di cibo e bevande selezionate, prenotabili online tramite GetYourGuide.",
-    "nl": "Geselecteerde eet- en drinkervaringen, online te boeken via GetYourGuide.",
-    "sv": "Utvalda mat- och dryckesupplevelser, bokas online via GetYourGuide."
+    "en": "Food tours we picked, which you can book on GetYourGuide.",
+    "fi": "Valitsemiamme ruokaretkiä, jotka voit varata GetYourGuidessa.",
+    "de": "Von uns ausgewählte kulinarische Touren, die Sie auf GetYourGuide buchen können.",
+    "ja": "私たちが選んだフードツアーです。GetYourGuideで予約できます。",
+    "es": "Tours gastronómicos que hemos elegido y que puede reservar en GetYourGuide.",
+    "pt-BR": "Tours gastronômicos que escolhemos e que você pode reservar no GetYourGuide.",
+    "zh-CN": "这些是我们挑选的美食之旅，可以在GetYourGuide上预订。",
+    "ko": "저희가 고른 푸드 투어입니다. GetYourGuide에서 예약할 수 있습니다.",
+    "fr": "Des tours gastronomiques que nous avons choisis et que vous pouvez réserver sur GetYourGuide.",
+    "it": "Tour gastronomici scelti da noi, che può prenotare su GetYourGuide.",
+    "nl": "Foodtours die wij hebben uitgekozen en die u op GetYourGuide kunt boeken.",
+    "sv": "Matturer som vi har valt ut och som du kan boka på GetYourGuide."
   },
   "headingCategory": {
     "en": "Bookable food experiences",
@@ -164,18 +164,18 @@ const COPY = {
     "sv": "Bokningsbara matupplevelser"
   },
   "ledeCategory": {
-    "en": "Food and dinner experiences across Lapland, booked online through GetYourGuide.",
-    "fi": "Ruoka- ja illalliselämyksiä ympäri Lappia, varaus verkossa GetYourGuiden kautta.",
-    "de": "Eine vom Partner gepflegte Liste, immer aktuell.",
-    "ja": "パートナーが管理する最新のリストです。",
-    "es": "Una lista mantenida por el socio, siempre actualizada.",
-    "pt-BR": "Uma lista mantida pelo parceiro, sempre atual.",
-    "zh-CN": "由合作伙伴维护的列表，始终保持最新。",
-    "ko": "파트너가 관리하는 항상 최신 목록입니다.",
-    "fr": "Une liste tenue à jour par le partenaire.",
-    "it": "Un elenco aggiornato dal partner.",
-    "nl": "Een door de partner bijgehouden, actuele lijst.",
-    "sv": "En lista som partnern håller uppdaterad."
+    "en": "Food tours and dinners across Lapland. You book on GetYourGuide.",
+    "fi": "Ruokaretkiä ja illallisia eri puolilla Lappia. Varaat GetYourGuidessa.",
+    "de": "Kulinarische Touren und Abendessen in verschiedenen Teilen Lapplands. Sie buchen auf GetYourGuide.",
+    "ja": "ラップランド各地のフードツアーとディナーです。予約はGetYourGuideで行います。",
+    "es": "Tours gastronómicos y cenas por toda Laponia. La reserva se hace en GetYourGuide.",
+    "pt-BR": "Tours gastronômicos e jantares por toda a Lapônia. A reserva é feita no GetYourGuide.",
+    "zh-CN": "拉普兰各地的美食之旅和晚餐。请在GetYourGuide上预订。",
+    "ko": "라플란드 곳곳의 푸드 투어와 저녁 식사입니다. 예약은 GetYourGuide에서 합니다.",
+    "fr": "Des tours gastronomiques et des dîners dans toute la Laponie. Vous réservez sur GetYourGuide.",
+    "it": "Tour gastronomici e cene in tutta la Lapponia. Si prenota su GetYourGuide.",
+    "nl": "Foodtours en diners in heel Lapland. U boekt op GetYourGuide.",
+    "sv": "Matturer och middagar runt om i Lappland. Du bokar på GetYourGuide."
   }
 };
 
@@ -198,8 +198,8 @@ const CAT_LABEL: Record<string, Record<string, string>> = {
  *  checked. A title alone gave the reader nothing to decide on. */
 const CAT_BLURB: Record<string, Record<string, string>> = {
   'food-drinks-tc103': {
-    en: 'Mostly outings with the meal built in. A reindeer farm that ends at the table, a sauna afternoon with lunch, private dining in a cabin.',
-    fi: 'Enimmäkseen retkiä joihin kuuluu ruoka. Porotilavierailu joka päättyy pöytään, saunailtapäivä lounaineen, yksityinen illallinen kodassa.',
+    en: 'Tours with a meal. For example a reindeer farm and lunch, or a sauna and dinner.',
+    fi: 'Retkiä, joilla myös syödään. Esimerkiksi porotila ja lounas tai sauna ja illallinen.',
     sv: 'Mest utflykter där maten ingår. En renfarm som slutar vid bordet, en bastueftermiddag med lunch, privat middag i en kåta.',
     de: 'Meist Ausflüge, bei denen das Essen dazugehört. Eine Rentierfarm, die am Tisch endet, ein Sauna-Nachmittag mit Mittagessen, privates Dinner in der Hütte.',
     fr: 'Surtout des sorties où le repas est compris. Une ferme de rennes qui finit à table, un après-midi sauna avec déjeuner, un dîner privé dans une hutte.',
@@ -212,8 +212,8 @@ const CAT_BLURB: Record<string, Record<string, string>> = {
     'zh-CN': '多数是含餐的体验。以餐桌收尾的驯鹿农场、配午餐的桑拿午后、木屋里的私人晚餐。',
   },
   'dinner-packages-tc100': {
-    en: 'Evenings where the table is the point. Dinner in a glass igloo or a lavvu, a wilderness cabin, sauna and dinner the same night.',
-    fi: 'Iltoja joissa pöytä on pääasia. Illallinen lasi-iglussa tai kodassa, erämaamökki, sauna ja illallinen samana iltana.',
+    en: 'Dinners in a kota, a glass igloo or a cabin.',
+    fi: 'Illallisia kodassa, lasi-iglussa tai mökissä.',
     sv: 'Kvällar där bordet är poängen. Middag i glasiglo eller kåta, en vildmarksstuga, bastu och middag samma kväll.',
     de: 'Abende, bei denen der Tisch die Hauptsache ist. Dinner im Glasiglu oder in der Kota, eine Wildnishütte, Sauna und Abendessen am selben Abend.',
     fr: 'Des soirées où la table est le sujet. Dîner en igloo de verre ou en kota, un chalet en pleine nature, sauna et dîner le même soir.',

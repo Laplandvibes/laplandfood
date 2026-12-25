@@ -1,7 +1,7 @@
 {
   "site": {
     "name": "LaplandFood",
-    "tagline": "La culture culinaire, les ingrédients et les recettes de la Laponie finlandaise"
+    "tagline": "Ce qu’on mange en Laponie"
   },
   "lang": {
     "currentEN": "EN",
@@ -20,7 +20,7 @@
   },
   "footer": {
     "networkBadge": "Réseau Laponie finlandaise",
-    "tagline": "Le guide numérique de référence pour voyager en Laponie finlandaise.",
+    "tagline": "Le guide de voyage en ligne de la Laponie finlandaise.",
     "groups": {
       "stay": "Hébergement",
       "eatDrink": "Manger et boire",
@@ -39,12 +39,12 @@
     },
     "about": {
       "eyebrow": "À propos de LaplandVibes",
-      "body": "Le guide de référence pour la Laponie finlandaise, des aurores boréales au soleil de minuit. Expériences soigneusement choisies, conseils d'initiés et tout ce qu'il vous faut pour planifier votre aventure arctique.",
-      "badge": "Géré en indépendant · sources citées"
+      "body": "Un guide de voyage de la Laponie finlandaise, des aurores boréales au soleil de minuit. Vous y trouvez des lieux et des conseils pratiques, et les sources sont indiquées.",
+      "badge": "Guide indépendant, sources indiquées"
     },
     "spottedError": {
       "title": "Une erreur repérée ?",
-      "body": "Vous voyez quelque chose à corriger ? Dites-le-nous : nous corrigeons immédiatement.",
+      "body": "Si quelque chose est faux, dites-le-nous. Nous le corrigerons.",
       "cta": "Signaler une erreur →"
     },
     "partner": {
@@ -72,7 +72,7 @@
       "whereToStay": "Où loger",
       "familyFriendly": "En famille",
       "localFood": "Cuisine locale",
-      "fineDining": "Gastronomie",
+      "fineDining": "Restaurants",
       "barsPubs": "Bars et pubs",
       "activities": "Activités",
       "huskySafaris": "Safaris en huskies",

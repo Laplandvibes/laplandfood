@@ -1,7 +1,7 @@
 {
   "site": {
     "name": "LaplandFood",
-    "tagline": "Cultura gastronómica, ingredientes y recetas de la Laponia finlandesa"
+    "tagline": "Qué se come en Laponia"
   },
   "lang": {
     "currentEN": "EN",
@@ -20,7 +20,7 @@
   },
   "footer": {
     "networkBadge": "Red de la Laponia finlandesa",
-    "tagline": "El hogar digital definitivo del viaje por la Laponia finlandesa.",
+    "tagline": "Guía de viajes en línea de la Laponia finlandesa.",
     "groups": {
       "stay": "Alojamiento",
       "eatDrink": "Comer y beber",
@@ -39,12 +39,12 @@
     },
     "about": {
       "eyebrow": "Sobre LaplandVibes",
-      "body": "La guía definitiva de la Laponia finlandesa, desde las revontulet (auroras boreales) hasta el sol de medianoche. Experiencias seleccionadas, consejos de quien conoce el terreno y todo lo necesario para planificar su aventura ártica.",
-      "badge": "Mantenida de forma independiente · fuentes citadas"
+      "body": "Guía de viajes de la Laponia finlandesa, de la aurora boreal al sol de medianoche. Encontrará lugares y consejos prácticos, con las fuentes a la vista.",
+      "badge": "Guía independiente con las fuentes a la vista"
     },
     "spottedError": {
       "title": "¿Ha visto un error?",
-      "body": "¿Ha encontrado algo que necesite corrección? Háganoslo saber, lo corregiremos de inmediato.",
+      "body": "Si algo está mal, díganoslo. Lo corregiremos.",
       "cta": "Informar de un error →"
     },
     "partner": {
@@ -72,7 +72,7 @@
       "whereToStay": "Dónde alojarse",
       "familyFriendly": "En familia",
       "localFood": "Cocina local",
-      "fineDining": "Alta cocina",
+      "fineDining": "Restaurantes",
       "barsPubs": "Bares y pubs",
       "activities": "Actividades",
       "huskySafaris": "Safaris en husky",

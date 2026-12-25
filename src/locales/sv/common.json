@@ -1,7 +1,7 @@
 {
   "site": {
     "name": "LaplandFood",
-    "tagline": "Finska Lapplands matkultur, råvaror och recept"
+    "tagline": "Vad man äter i Lappland"
   },
   "lang": {
     "currentEN": "EN",
@@ -20,7 +20,7 @@
   },
   "footer": {
     "networkBadge": "Nätverket för finska Lappland",
-    "tagline": "Den ledande digitala guiden för resor i finska Lappland.",
+    "tagline": "En reseguide på nätet till finska Lappland.",
     "groups": {
       "stay": "Bo",
       "eatDrink": "Äta och dricka",
@@ -39,12 +39,12 @@
     },
     "about": {
       "eyebrow": "Om LaplandVibes",
-      "body": "Den ledande guiden till finska Lappland, från norrskenet till midnattssolen. Utvalda upplevelser, insidertips och det praktiska du behöver för din resa i Arktis.",
-      "badge": "Oberoende underhållen · källor angivna"
+      "body": "En reseguide till finska Lappland, från norrsken till midnattssol. Du hittar resmål och praktiska råd, och vi visar våra källor.",
+      "badge": "Oberoende guide med synliga källor"
     },
     "spottedError": {
       "title": "Hittade du ett fel?",
-      "body": "Ser du något som behöver rättas? Säg till, så fixar vi det direkt.",
+      "body": "Om något är fel, berätta det för oss. Vi rättar det.",
       "cta": "Rapportera ett fel →"
     },
     "partner": {
@@ -72,7 +72,7 @@
       "whereToStay": "Var du bor",
       "familyFriendly": "Familjevänligt",
       "localFood": "Lokal mat",
-      "fineDining": "Fine dining",
+      "fineDining": "Restauranger",
       "barsPubs": "Barer och pubar",
       "activities": "Aktiviteter",
       "huskySafaris": "Huskysafari",
