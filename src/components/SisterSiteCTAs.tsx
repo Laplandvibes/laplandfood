@@ -1,5 +1,7 @@
 import { useTranslation } from 'react-i18next'
+import { useLocale } from '../i18n/useLocale'
 import { trackHubClick } from '../lib/analytics'
+import { sisterHref } from '../lib/sisterHref'
 
 /**
  * Outbound CTAs to the three nearest sister sites in the LV ecosystem.
@@ -30,6 +32,7 @@ const SIBLING_IMAGES = [
 
 export default function SisterSiteCTAs() {
   const { t } = useTranslation('pages')
+  const { locale } = useLocale()
   const siblings = (t('sisters.items', { returnObjects: true }) as Sibling[]) || []
 
   return (
@@ -50,7 +53,7 @@ export default function SisterSiteCTAs() {
           {siblings.map((s, i) => (
             <a
               key={SIBLING_HREFS[i]}
-              href={SIBLING_HREFS[i]}
+              href={sisterHref(SIBLING_HREFS[i], locale)}
               target="_blank"
               rel="noopener"
               onClick={() => trackHubClick(s.eyebrow)}
