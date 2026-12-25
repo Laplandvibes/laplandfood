@@ -96,5 +96,23 @@
     "label": "Foto: ",
     "labelMany": "Foton: ",
     "modified": "bearbetad"
+  },
+  "ui": {
+    "onPage": "På den här sidan",
+    "inShort": "I korthet",
+    "confused": "Lätt att förväxla med",
+    "poisonCall": "Ring Giftinformationscentralen",
+    "keepAwake": "Håll skärmen tänd",
+    "awakeOn": "Skärmen är tänd",
+    "duration": "Längd",
+    "place": "Plats",
+    "when": "När",
+    "booking": "Bokning",
+    "chooseSeason": "Välj årstid",
+    "now": "Nu",
+    "prev": "Föregående",
+    "next": "Nästa",
+    "photoCredits": "Fotografer",
+    "checked": "Kontrollerat"
   }
 }

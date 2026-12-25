@@ -96,5 +96,23 @@
     "label": "사진: ",
     "labelMany": "사진: ",
     "modified": "수정됨"
+  },
+  "ui": {
+    "onPage": "이 페이지의 내용",
+    "inShort": "요약",
+    "confused": "헷갈리기 쉬운 식물",
+    "poisonCall": "중독정보센터에 전화하기",
+    "keepAwake": "화면 켜 두기",
+    "awakeOn": "화면이 계속 켜져 있습니다",
+    "duration": "소요 시간",
+    "place": "장소",
+    "when": "시기",
+    "booking": "예약",
+    "chooseSeason": "계절 선택",
+    "now": "지금",
+    "prev": "이전",
+    "next": "다음",
+    "photoCredits": "사진 출처",
+    "checked": "확인일"
   }
 }

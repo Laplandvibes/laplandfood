@@ -6,7 +6,8 @@
     "subhead": "Vad man äter i Lappland, var råvarorna kommer ifrån och hur du lagar rätterna hemma.",
     "imageAlt": "En tallrik poronkäristys: tunt skivad ren på potatismos med lingon och saltgurka",
     "ctaPrimary": "Se recepten",
-    "ctaSecondary": "Lapplands råvaror"
+    "ctaSecondary": "Lapplands råvaror",
+    "h1": "Finsk mat från Lappland"
   },
   "newsletter": {
     "kicker": "#LaplandVibes nyhetsbrev",
@@ -45,8 +46,8 @@
     ]
   },
   "home": {
-    "title": "Lapplands mat: så äter Finlands norr",
-    "description": "Ren, hjortron, röding och det samiska bordet: en fältguide till matkulturen i finska Lappland, från bärskogen till Michelinsalarna.",
+    "title": "Finsk mat från Lappland, så äter man i norra Finland",
+    "description": "Ren, hjortron, röding och det samiska bordet. En fältguide till matkulturen i finska Lappland, från bärskogen till Michelinkrogarna.",
     "intro": {
       "kicker": "Om den här sajten",
       "headline": "Finsk mat, förklarad.",
@@ -162,8 +163,8 @@
     }
   },
   "localIngredients": {
-    "title": "Lapplands råvaror: ren, bär och fisk",
-    "description": "Sex råvaror som definierar Lapplands kök: ren, hjortron, skogsbär (blåbär och lingon), insjöfisk, vild svamp och vilda örter. Säsonger, ursprung och smak.",
+    "title": "Lapplands råvaror. Ren, bär och fisk",
+    "description": "Sex råvaror som definierar Lapplands kök. Ren, hjortron, skogsbär (blåbär och lingon), insjöfisk, vild svamp och vilda örter. Säsonger, ursprung och smak.",
     "hero": {
       "eyebrow": "Guide",
       "title": "Lapplands",
@@ -171,7 +172,8 @@
       "subtitle": "Ren, fisk, bär, svamp och örter. Du ser när varje råvara är färsk och hur den används.",
       "imageAlt": "Krämig svampsoppa med stekt svamp på toppen och bröd vid sidan, på Riipisen Riistaravintola i Ruka, oktober 2026",
       "primaryCta": "Bär och svamp",
-      "secondaryCta": "Se recepten"
+      "secondaryCta": "Se recepten",
+      "h1": "Lapplands råvaror"
     },
     "intro": {
       "lead": "I Lappland lagar man mat av ett fåtal råvaror.",
@@ -179,7 +181,7 @@
         {
           "n": "01",
           "title": "Sex råvaror",
-          "body": "Ren, insjöfisk, bär, svamp, örter och mjölk. Av dem lagas de flesta rätterna i Lappland."
+          "body": "Ren, hjortron, skogsbär, fisk, svamp och örter. Av dem lagas de flesta rätterna i Lappland."
         },
         {
           "n": "02",
@@ -234,7 +236,7 @@
         "season": "Mitten av juli till början av augusti",
         "description": "Ett orange bär som växer på myrar. Det plockas för hand, så det är dyrt.",
         "nutritional": "Syrligt med smak av honung",
-        "uses": "Sylt, dessert och likör"
+        "uses": "Sylt och dessert"
       }
     ],
     "labels": {
@@ -330,7 +332,7 @@
     }
   },
   "cloudberry": {
-    "title": "Hjortron: bäret som ingen kan odla",
+    "title": "Hjortron. Bäret som ingen kan odla",
     "description": "Hur hjortron smakar, när den korta säsongen toppar, varför odling misslyckas, vad ett kilo kostar i Rovaniemi och var du smakar hjortron i Lappland.",
     "hero": {
       "eyebrow": "Bärguide",
@@ -346,9 +348,10 @@
         "Vem får plocka",
         "Odling",
         "Pris",
-        "Sylt och likör",
+        "Sylt och dessert",
         "Var du smakar det"
-      ]
+      ],
+      "h1": "Hjortron. Bäret som ingen kan odla"
     },
     "intro": {
       "lead": "På varje stjälk sitter bara ett bär, och det mognar på några veckor.",
@@ -448,11 +451,6 @@
           "imageAlt": "En sked hemgjord hjortronsylt med hela bär och kärnor"
         },
         {
-          "title": "Hjortronlikör",
-          "body": "Hjortronlikör är söt. Den dricks kall efter maten eller hälls över glass.",
-          "imageAlt": "Två flaskor Chymos Lakka hjortronlikör på en solig fönsterbräda, med havet i bakgrunden"
-        },
-        {
           "title": "Hjortronparfait",
           "body": "Parfait är en fryst dessert. På många restauranger i Lappland görs den på hjortron.",
           "imageAlt": "Glass med hjortron och ett flarn i en kuksakopp av trä i Abisko i svenska Lappland"
@@ -506,8 +504,8 @@
     }
   },
   "berries": {
-    "title": "Finska bär: hjortron, blåbär, lingon och havtorn",
-    "description": "De fyra vilda bär som definierar finsk mat: hur vart och ett smakar, när det mognar, var det växer och hur du plockar det med allemansrätten.",
+    "title": "Finska bär. Hjortron, blåbär, lingon och havtorn",
+    "description": "De fyra vilda bär som definierar finsk mat. Hur vart och ett smakar, när det mognar, var det växer och hur du plockar det med allemansrätten.",
     "hero": {
       "eyebrow": "Bärguide",
       "title": "Finska",
@@ -515,7 +513,8 @@
       "subtitle": "Hjortron, blåbär, lingon och havtorn. Hur de smakar, när de mognar och var de växer.",
       "imageAlt": "Spänger över en öppen myr mot ett kalt fjäll i Salla, låga moln ovanför",
       "primaryCta": "Läs plockguiden",
-      "secondaryCta": "Alla råvaror"
+      "secondaryCta": "Alla råvaror",
+      "h1": "Finska bär"
     },
     "intro": {
       "lead": "Bären mognar i tur och ordning från juli till oktober.",
@@ -635,7 +634,7 @@
           "name": "Åkerbär",
           "latin": "Rubus arcticus",
           "when": "Juli–augusti",
-          "body": "Ett sällsynt och doftande bär. Man gör likör av det. I naturen hittar man det sällan."
+          "body": "Ett sällsynt och doftande bär. I naturen hittar man det sällan."
         },
         {
           "name": "Odon",
@@ -674,7 +673,7 @@
     }
   },
   "lingonberry": {
-    "title": "Lingon: Finlands vardagliga vilda bär",
+    "title": "Lingon. Finlands vilda vardagsbär",
     "description": "Hur lingon smakar, när den finska säsongen pågår, varför de håller sig utan socker, hur de skiljer sig från tranbär och var du äter dem i Lappland.",
     "hero": {
       "eyebrow": "Bärguide",
@@ -692,7 +691,8 @@
         "Pris",
         "Sylt och rårörda lingon",
         "Var du smakar det"
-      ]
+      ],
+      "h1": "Lingon. Finlands vilda vardagsbär"
     },
     "intro": {
       "lead": "Lingon växer i torra tallskogar i hela Finland. De äts till gröt och kött.",
@@ -852,8 +852,8 @@
     }
   },
   "bilberry": {
-    "title": "Blåbär: Finlands vilda blåbär",
-    "description": "Varför det finska skogsblåbäret inte är ett odlat blåbär: smak, säsong i Lappland, vad plockarna tjänar och hur du äter det, från paj till soppa.",
+    "title": "Blåbär. Finlands vilda blåbär",
+    "description": "Varför det finska skogsblåbäret inte är ett odlat blåbär. Smak, säsong i Lappland, vad plockarna tjänar och hur du äter det, från paj till soppa.",
     "hero": {
       "eyebrow": "Bärguide",
       "title": "Blåbär.",
@@ -870,7 +870,8 @@
         "Pris",
         "Paj och soppa",
         "Var du smakar det"
-      ]
+      ],
+      "h1": "Blåbär. Finlands vilda blåbär"
     },
     "captions": {
       "taste": "Blåbär plockade i skogen i Salla, augusti 2026",
@@ -1031,7 +1032,7 @@
     }
   },
   "seaBuckthorn": {
-    "title": "Havtorn: Finlands suraste bär",
+    "title": "Havtorn. Finlands suraste bär",
     "description": "Hur havtorn smakar, var det växer vilt vid Finlands bottniska kust, när det mognar, varför det plockas bland taggar och hur finländare dricker och lagar det.",
     "hero": {
       "eyebrow": "Bärguide",
@@ -1049,7 +1050,8 @@
         "C-vitamin",
         "Saft och sylt",
         "Var du smakar det"
-      ]
+      ],
+      "h1": "Havtorn. Finlands suraste bär"
     },
     "intro": {
       "lead": "Havtorn är ett orange, mycket surt bär. Det växer på en taggig buske vid havet.",
@@ -1207,7 +1209,7 @@
   },
   "traditionalRecipes": {
     "title": "Samisk mat och traditionella Lapplandsrecept",
-    "description": "Fyra rätter ur det samiska köket: bidos-rengryta, gahkku-bröd, Sápmi-fisksoppa och bärkräm. Fullständiga recept och de åtta årstidernas kalender.",
+    "description": "Fyra rätter ur det samiska köket. Bidos-rengryta, gahkku-bröd, Sápmi-fisksoppa och bärkräm. Fullständiga recept och de åtta årstidernas kalender.",
     "hero": {
       "eyebrow": "Recept",
       "title": "Samisk mat",
@@ -1215,7 +1217,8 @@
       "subtitle": "Fyra rätter som fortfarande lagas i samiska hem. Du får recepten och lite bakgrund.",
       "imageAlt": "En snötäckt kåta, den traditionella samiska hyddan, bland tallar i Enare i marssol",
       "primaryCta": "Se recepten",
-      "secondaryCta": "Ny mat från Lappland"
+      "secondaryCta": "Ny mat från Lappland",
+      "h1": "Samisk mat och traditionella Lapplandsrecept"
     },
     "intro": {
       "lead": "De här rätterna lagas fortfarande till vardag och fest.",
@@ -1257,7 +1260,7 @@
     },
     "sapmi": {
       "kicker": "Samerna",
-      "headline": "Sápmi, ett av Europas äldsta kök.",
+      "headline": "Var samerna bor",
       "lead": "Samerna är ett urfolk. Deras hemland Sápmi ligger i de norra delarna av Finland, Sverige, Norge och Ryssland.",
       "items": [
         {
@@ -1530,8 +1533,8 @@
     }
   },
   "lohikeitto": {
-    "title": "Finsk laxsoppa (lohikeitto): recept och var du äter den",
-    "description": "Så lagar finländarna laxsoppa: lax, potatis, lök, kryddpeppar, dill och oftast grädde, eller klar med smör. Hemkokt buljong och var du äter den i Lappland.",
+    "title": "Finsk laxsoppa (lohikeitto). Recept och var du äter den",
+    "description": "Så lagar finländarna laxsoppa. Lax, potatis, lök, kryddpeppar, dill och oftast grädde, eller klar med smör. Hemkokt buljong och var du äter den i Lappland.",
     "teaser": "Lax, potatis och dill. Tre recept och sex restauranger i Lappland där du får soppan.",
     "hero": {
       "eyebrow": "Recept",
@@ -1548,7 +1551,8 @@
         "I siffror",
         "Var du äter den",
         "Frågor"
-      ]
+      ],
+      "h1": "Finsk laxsoppa (lohikeitto)"
     },
     "intro": {
       "lead": "Lohikeitto är välbekant husmanskost. I oktober 2026 kostade en tallrik 12–19,80 euro på restauranger i Lappland.",
@@ -1811,8 +1815,8 @@
     }
   },
   "poronkaristys": {
-    "title": "Renskav på finskt vis: recept på poronkäristys, även i ugn",
-    "description": "Så lagar man renskav i Finland: tunt skivad ren som bryns i smör, puttrar mör och serveras på potatismos med lingon. Recept, ugnsvariant och priser.",
+    "title": "Renskav på finskt vis. Recept på poronkäristys, även i ugn",
+    "description": "Så lagar man renskav i Finland. Tunt skivad ren bryns i smör, får puttra tills den är mör och serveras på potatismos med lingon. Recept, ugnsvariant och priser.",
     "teaser": "Tunt skuren ren som steks i smör och får puttra tills den är mör. Recept för stekpanna och ugn.",
     "hero": {
       "eyebrow": "Recept",
@@ -1829,7 +1833,8 @@
         "I siffror",
         "Var du äter den",
         "Frågor"
-      ]
+      ],
+      "h1": "Renskav på finskt vis"
     },
     "intro": {
       "lead": "Du behöver bara renkött, fett, vatten och salt. Förr lagades rätten i skogsarbetet och vid renskiljningar.",
@@ -2082,9 +2087,9 @@
     }
   },
   "leipajuusto": {
-    "title": "Leipäjuusto, finsk brödost: recept och varför den gnisslar",
-    "description": "Leipäjuusto är finsk brödost ur samma tradition som svensk kaffeost: varm med hjortronsylt, i kaffet eller i sallad. Fyra recept och varför den gnisslar.",
-    "teaser": "En gräddad ost som gnisslar mellan tänderna. Fyra recept och hur du gör den av mjölk.",
+    "title": "Leipäjuusto, finsk brödost. Recept och varför den gnisslar",
+    "description": "Leipäjuusto är finsk brödost ur samma tradition som svensk kaffeost. Varm med hjortronsylt, i kaffet eller i sallad. Fyra recept och varför den gnisslar.",
+    "teaser": "En gräddad ost som gnisslar mellan tänderna. Fyra recept, ett av dem på hemgjord ost.",
     "hero": {
       "eyebrow": "Recept",
       "title": "Leipäjuusto",
@@ -2100,7 +2105,8 @@
         "I siffror",
         "Var du hittar den",
         "Frågor"
-      ]
+      ],
+      "h1": "Leipäjuusto"
     },
     "intro": {
       "lead": "Osten görs på mjölk, pressas platt och gräddas tills ytan får bruna fläckar.",
@@ -2364,7 +2370,7 @@
   },
   "modernLapland": {
     "title": "Lapplands moderna kök och New Nordic",
-    "description": "Hur Lappland gick från hotellbuffé till kockdrivna avsmakningsmenyer på tio år: fem New Nordic-tekniker och det nya arktiska kökets tallriksstilar.",
+    "description": "Hur Lappland gick från hotellbuffé till kockdrivna avsmakningsmenyer på tio år. Fem New Nordic-tekniker och det nya arktiska kökets uppläggningar.",
     "hero": {
       "eyebrow": "Guide",
       "title": "Lapplands moderna kök",
@@ -2372,7 +2378,8 @@
       "subtitle": "Kockar använder ren, insjöfisk, bär och örter på ett nytt sätt. Läs vad som finns på tallriken och var du kan smaka det.",
       "imageAlt": "Chokladdessert med skogsbär på en räfflad keramiktallrik på Kieppi Kitchen & Bar i Saariselkä, oktober 2026",
       "primaryCta": "Var du kan äta",
-      "secondaryCta": "Se recepten"
+      "secondaryCta": "Se recepten",
+      "h1": "Lapplands moderna kök och New Nordic"
     },
     "intro": {
       "lead": "I Lappland finns nu små restauranger där kocken bestämmer menyn. Tre saker hjälpte dem i gång.",
@@ -2433,7 +2440,7 @@
     ],
     "techniques": {
       "kicker": "Ord på menyn",
-      "headline": "Fem tekniker som dyker upp på varje avsmakningsmeny i Lappland.",
+      "headline": "Fem ord du kan se på menyn",
       "lead": "New Nordic betyder ny nordisk mat. På menyn kan du se de här orden.",
       "items": [
         {
@@ -2476,7 +2483,7 @@
     }
   },
   "foragingGuide": {
-    "title": "Plocka i Lappland: bär och svamp",
+    "title": "Plocka bär och svamp i Lappland",
     "description": "Vad du får plocka i Lappland och när. En kalender för bär och svamp, allemansrätten och fem svampar som kan vara livsfarliga.",
     "hero": {
       "eyebrow": "Guide",
@@ -2485,7 +2492,8 @@
       "subtitle": "I Finland får alla plocka bär och svamp. Läs först vad du får ta och vad du måste se upp med.",
       "imageAlt": "En bärfläckad hand bredvid en burk nyplockade blåbär i en finsk skog i juli",
       "primaryCta": "Se guidade turer",
-      "secondaryCta": "Se recepten"
+      "secondaryCta": "Se recepten",
+      "h1": "Plocka bär och svamp i Lappland"
     },
     "intro": {
       "lead": "Det är vanligt i Finland att plocka bär och svamp. Många går till skogen varje år.",
@@ -2563,7 +2571,7 @@
         "name": "Brännässla (Urtica dioica)",
         "season": "maj–augusti",
         "difficulty": "Lätt",
-        "location": "Kanten av tomter och näringsrik jord",
+        "location": "Näringsrik mark och kanten av gläntor",
         "identification": "Sågtandade blad som bränns på huden.",
         "tips": "Plocka unga skott. När de har kokats eller torkats bränns de inte längre.",
         "safety": "Använd handskar. Plocka inte bredvid en väg.",
@@ -2637,7 +2645,7 @@
         "Meta och pimpla med ett spö i de flesta sjöar. Om du fiskar med drag och är 18–69 år, betala först fiskevårdsavgiften.",
         "Tälta en kort tid när du håller dig långt från hus. I nationalparker bara på märkta platser.",
         "Bada och tvätta dig i sjöar och älvar.",
-        "Gå och åka skidor på isen. För snöskoter behöver du en led eller markägarens tillstånd."
+        "Gå och åka skidor på isen. För snöskoter behöver du en led eller markägarens tillstånd. Gå ut på isen bara när en lokal guide säger att den håller."
       ],
       "cannotHeadline": "Du får inte",
       "cannot": [
@@ -2659,14 +2667,15 @@
   },
   "foodTours": {
     "title": "Matupplevelser och matturer i Lappland",
-    "description": "Tre matturer i Lappland. Lunch hos en renskötarfamilj i Enare, en restaurangrunda i Rovaniemi och en bärtur vid Luosto. Boka på nätet.",
+    "description": "Tre matturer i Lappland. Lunch hos en renskötarfamilj i Enare, en restaurangrunda i Rovaniemi och bärplockning i Luosto. Boka på nätet.",
     "hero": {
       "eyebrow": "Guide",
       "title": "Matupplevelser och matturer",
       "titleHighlight": "i Lappland",
       "subtitle": "Tre turer som du kan boka. Lunch hos en renskötarfamilj i Enare, en restaurangrunda i Rovaniemi och en bärtur vid Luosto.",
       "imageAlt": "Stekt siklöja på potatismos med saltgurka, tärnad rödbeta och en dippsås på Riipisen Riistaravintola i Ruka, oktober 2026",
-      "primaryCta": "Se alla på GetYourGuide"
+      "primaryCta": "Se alla på GetYourGuide",
+      "h1": "Matupplevelser och matturer i Lappland"
     },
     "intro": {
       "lead": "På de här turerna äter du lokal mat och träffar människor som bor i Lappland.",
@@ -2705,7 +2714,8 @@
           "Transport från byn Enare, högst 8 personer"
         ],
         "location": "Inari",
-        "season": "Året runt"
+        "season": "Året runt",
+        "duration": "4 timmar"
       },
       {
         "name": "Matvandring i Rovaniemi",
@@ -2718,7 +2728,8 @@
           "Guidning på engelska"
         ],
         "location": "Rovaniemi",
-        "season": "Se bokningskalendern"
+        "season": "Se bokningskalendern",
+        "duration": "3,5 timmar"
       },
       {
         "name": "Bärplockning vid Luosto",
@@ -2731,7 +2742,8 @@
           "Du kan få se renar"
         ],
         "location": "Luosto",
-        "season": "juli–oktober"
+        "season": "juli–oktober",
+        "duration": "3 timmar"
       }
     ],
     "imageLabels": {
@@ -2744,8 +2756,8 @@
     }
   },
   "michelinDining": {
-    "title": "Michelinstjärnor i Finland 2026 och var man äter i Lappland",
-    "description": "Finlands åtta Michelinrestauranger 2026 samt de tre restaurangerna i Lappland som är värda resan: öppettider, bokningstider och vad du ska beställa.",
+    "title": "Michelinrestauranger i Finland och var man äter i Lappland",
+    "description": "Finlands Michelinrestauranger och tre restauranger i Lappland som är värda resan. Öppettider, när du bör boka bord och vad du ska beställa.",
     "hero": {
       "eyebrow": "Guide",
       "title": "Michelinrestauranger",
@@ -2753,7 +2765,8 @@
       "subtitle": "I Finland finns åtta restauranger med Michelinstjärna. Sex ligger i Helsingfors, en i Åbo och en i Borgå. I Lappland finns ingen, men vi berättar om tre bra restauranger där.",
       "imageAlt": "Lax med dill på en handgjord blå keramiktallrik, på ett terrassbord i Kuusamo, juli 2026",
       "primaryCta": "Se stjärnrestaurangerna",
-      "secondaryCta": "Tre restauranger i Lappland"
+      "secondaryCta": "Tre restauranger i Lappland",
+      "h1": "Michelinrestauranger i Finland"
     },
     "michelin": {
       "kicker": "Michelinguiden Norden 2026",
@@ -2917,7 +2930,8 @@
       "kicker": "Om LaplandFood",
       "headline": "Om LaplandFood",
       "lead": "Var råvarorna kommer ifrån, vad man lagar i samiska hem och var du kan äta i Lappland. Sajten hör till nätverket LaplandVibes.",
-      "imageAlt": "Björkved brinner i en murad bakugn i en stuga i Kemijärvi, oktober 2026"
+      "imageAlt": "Björkved brinner i en murad bakugn i en stuga i Kemijärvi, oktober 2026",
+      "h1": "Om LaplandFood"
     },
     "why": {
       "headline": "Varför den här sajten finns.",

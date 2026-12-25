@@ -6,7 +6,8 @@
     "subhead": "Was man in Lappland isst, woher die Zutaten kommen und wie Sie die Gerichte zu Hause kochen.",
     "imageAlt": "Ein Teller Poronkäristys: fein geschnetzeltes Rentier auf Kartoffelpüree mit Preiselbeeren und Salzgurke",
     "ctaPrimary": "Rezepte ansehen",
-    "ctaSecondary": "Lapplands Zutaten"
+    "ctaSecondary": "Lapplands Zutaten",
+    "h1": "Finnisches Essen aus Lappland"
   },
   "newsletter": {
     "kicker": "#LaplandVibes-Newsletter",
@@ -45,8 +46,8 @@
     ]
   },
   "home": {
-    "title": "Lappland-Küche: So isst Finnlands Norden",
-    "description": "Rentier, Moltebeeren, Saibling und die samische Tafel: ein Wegweiser durch Lapplands Esskultur, vom Beerenwald bis in die Michelin-Küche.",
+    "title": "Finnisches Essen, Spezialitäten und Küche aus Lappland",
+    "description": "Rentier, Moltebeeren, Saibling und die samische Tafel. Ein Wegweiser durch Lapplands Esskultur, vom Beerenwald bis in die Michelin-Küche.",
     "intro": {
       "kicker": "Über diese Seite",
       "headline": "Finnisches Essen, erklärt.",
@@ -162,8 +163,8 @@
     }
   },
   "localIngredients": {
-    "title": "Lapplands Zutaten: Rentier, Beeren, Fisch",
-    "description": "Sechs Zutaten prägen Lapplands Küche: Rentier, Moltebeeren, Heidel- und Preiselbeeren, Süßwasserfisch, Wildpilze und Wildkräuter. Saison, Herkunft, Geschmack.",
+    "title": "Lapplands Zutaten. Rentier, Beeren, Fisch",
+    "description": "Sechs Zutaten prägen Lapplands Küche. Rentier, Moltebeeren, Heidel- und Preiselbeeren, Süßwasserfisch, Wildpilze und Wildkräuter. Saison, Herkunft, Geschmack.",
     "hero": {
       "eyebrow": "Ratgeber",
       "title": "Lapplands",
@@ -171,7 +172,8 @@
       "subtitle": "Rentier, Fisch, Beeren, Pilze und Kräuter. Sie sehen, wann was frisch ist und wie man es verwendet.",
       "imageAlt": "Cremige Pilzsuppe mit gebratenen Pilzen obenauf und Brot dazu, im Riipisen Riistaravintola in Ruka, Oktober 2026",
       "primaryCta": "Beeren und Pilze",
-      "secondaryCta": "Rezepte ansehen"
+      "secondaryCta": "Rezepte ansehen",
+      "h1": "Lapplands Zutaten"
     },
     "intro": {
       "lead": "In Lappland kocht man mit wenigen Zutaten.",
@@ -179,7 +181,7 @@
         {
           "n": "01",
           "title": "Sechs Zutaten",
-          "body": "Rentier, Fisch aus dem See, Beeren, Pilze, Kräuter und Milch. Daraus entstehen die meisten Gerichte in Lappland."
+          "body": "Rentier, Moltebeeren, Waldbeeren, Fisch, Pilze und Kräuter. Daraus entstehen die meisten Gerichte in Lappland."
         },
         {
           "n": "02",
@@ -234,7 +236,7 @@
         "season": "Mitte Juli bis Anfang August",
         "description": "Eine orangefarbene Beere, die in Mooren wächst. Sie wird von Hand gepflückt und ist deshalb teuer.",
         "nutritional": "Sauer mit Honiggeschmack",
-        "uses": "Konfitüre, Dessert und Likör"
+        "uses": "Konfitüre und Dessert"
       }
     ],
     "labels": {
@@ -331,7 +333,7 @@
     }
   },
   "cloudberry": {
-    "title": "Moltebeere: Die Beere, die keiner anbaut",
+    "title": "Moltebeeren. Die wilde Beere, die keiner anbauen kann",
     "description": "Wie Moltebeeren schmecken, wann die kurze Saison ihren Höhepunkt hat, warum der Anbau scheitert, was ein Kilo in Rovaniemi kostet und wo Sie sie probieren.",
     "hero": {
       "eyebrow": "Beeren-Ratgeber",
@@ -347,9 +349,10 @@
         "Wer pflücken darf",
         "Anbau",
         "Preis",
-        "Konfitüre und Likör",
+        "Konfitüre und Dessert",
         "Wo probieren"
-      ]
+      ],
+      "h1": "Moltebeeren aus Lappland"
     },
     "intro": {
       "lead": "An jedem Stängel sitzt nur eine Beere, und sie reift innerhalb weniger Wochen.",
@@ -449,11 +452,6 @@
           "imageAlt": "Ein Löffel selbst gemachte Moltebeerenmarmelade mit ganzen Beeren und Kernen"
         },
         {
-          "title": "Moltebeerlikör",
-          "body": "Moltebeerlikör ist süß. Man trinkt ihn kalt nach dem Essen oder gießt ihn über Eis.",
-          "imageAlt": "Zwei Flaschen Chymos Lakka Moltebeerlikör auf einer sonnigen Fensterbank, dahinter das Meer"
-        },
-        {
           "title": "Moltebeer-Parfait",
           "body": "Parfait ist ein gefrorenes Dessert. In vielen Restaurants in Lappland macht man es aus Moltebeeren.",
           "imageAlt": "Eis mit Moltebeeren und einer Hippe in einem hölzernen Kuksa-Becher in Abisko, Schwedisch-Lappland"
@@ -507,8 +505,8 @@
     }
   },
   "berries": {
-    "title": "Finnische Beeren: Moltebeere, Heidelbeere, Preiselbeere, Sanddorn",
-    "description": "Die vier wilden Beeren, die die finnische Küche prägen: wie jede schmeckt, wann sie reift, wo sie wächst und wie Sie sie mit dem Jedermannsrecht pflücken.",
+    "title": "Finnische Beeren. Moltebeere, Heidelbeere, Preiselbeere",
+    "description": "Die vier wilden Beeren, die die finnische Küche prägen. Wie jede schmeckt, wann sie reift, wo sie wächst und wie Sie sie mit dem Jedermannsrecht pflücken.",
     "hero": {
       "eyebrow": "Beeren-Ratgeber",
       "title": "Finnische",
@@ -516,7 +514,8 @@
       "subtitle": "Moltebeere, Heidelbeere, Preiselbeere und Sanddorn. Wie sie schmecken, wann sie reifen und wo sie wachsen.",
       "imageAlt": "Holzstege über ein offenes Moor zu einem kahlen Fjäll in Salla, darüber tiefe Wolken",
       "primaryCta": "Sammel-Ratgeber lesen",
-      "secondaryCta": "Alle Zutaten"
+      "secondaryCta": "Alle Zutaten",
+      "h1": "Finnische Beeren"
     },
     "intro": {
       "lead": "Die Beeren reifen nacheinander von Juli bis Oktober.",
@@ -636,7 +635,7 @@
           "name": "Allackerbeere",
           "latin": "Rubus arcticus",
           "when": "Juli–August",
-          "body": "Eine seltene, duftende Beere. Man macht Likör daraus. In der Natur findet man sie nur selten."
+          "body": "Eine seltene, duftende Beere. In der Natur findet man sie nur selten."
         },
         {
           "name": "Rauschbeere",
@@ -675,7 +674,7 @@
     }
   },
   "lingonberry": {
-    "title": "Preiselbeere: Finnlands Alltagsbeere aus dem Wald",
+    "title": "Preiselbeere. Finnlands Alltagsbeere aus dem Wald",
     "description": "Wie Preiselbeeren schmecken, wann sie reifen, warum sie ohne Zucker haltbar sind, was sie von Cranberrys unterscheidet und wo Sie sie in Lappland essen.",
     "hero": {
       "eyebrow": "Beeren-Ratgeber",
@@ -693,7 +692,8 @@
         "Preis",
         "Konfitüre und zerdrückte Beeren",
         "Wo probieren"
-      ]
+      ],
+      "h1": "Preiselbeere"
     },
     "intro": {
       "lead": "Preiselbeeren wachsen in trockenen Kiefernwäldern in ganz Finnland. Man isst sie zu Brei und Fleisch.",
@@ -853,8 +853,8 @@
     }
   },
   "bilberry": {
-    "title": "Heidelbeere: Finnlands wilde Blaubeere",
-    "description": "Warum die Waldheidelbeere keine Kulturheidelbeere ist: Geschmack, Saison in Lappland, was Pflücker verdienen und wie man sie isst, von Kuchen bis Suppe.",
+    "title": "Heidelbeere. Finnlands wilde Blaubeere",
+    "description": "Warum die Waldheidelbeere keine Kulturheidelbeere ist. Geschmack, Saison in Lappland, was Pflücker verdienen und wie man sie isst, von Kuchen bis Suppe.",
     "hero": {
       "eyebrow": "Beeren-Ratgeber",
       "title": "Heidelbeere",
@@ -871,7 +871,8 @@
         "Preis",
         "Kuchen und Suppe",
         "Wo probieren"
-      ]
+      ],
+      "h1": "Heidelbeere"
     },
     "captions": {
       "taste": "Im Wald bei Salla gepflückte Heidelbeeren, August 2026",
@@ -1032,7 +1033,7 @@
     }
   },
   "seaBuckthorn": {
-    "title": "Sanddorn: Finnlands sauerste Beere",
+    "title": "Sanddorn. Finnlands sauerste Beere",
     "description": "Wie Sanddorn schmeckt, wo er am Bottnischen Meerbusen wild wächst, wann er reift, warum man ihn zwischen Dornen pflückt und was Finnen daraus machen.",
     "hero": {
       "eyebrow": "Beeren-Ratgeber",
@@ -1050,7 +1051,8 @@
         "Vitamin C",
         "Saft und Konfitüre",
         "Wo probieren"
-      ]
+      ],
+      "h1": "Sanddorn. Finnlands sauerste Beere"
     },
     "intro": {
       "lead": "Sanddorn ist eine orangefarbene, sehr saure Beere. Sie wächst an einem dornigen Strauch am Meer.",
@@ -1207,8 +1209,8 @@
     }
   },
   "traditionalRecipes": {
-    "title": "Samische Küche: traditionelle Lappland-Rezepte",
-    "description": "Vier Gerichte der samischen Küche: Bidos-Eintopf, Gahkku-Fladenbrot, Sápmi-Fischsuppe, Beeren-Kissel. Mit Rezepten und dem Acht-Jahreszeiten-Kalender.",
+    "title": "Samische Küche. Traditionelle Lappland-Rezepte",
+    "description": "Vier Gerichte der samischen Küche. Bidos-Eintopf, Gahkku-Fladenbrot, Sápmi-Fischsuppe, Beeren-Kissel. Mit Rezepten und dem Acht-Jahreszeiten-Kalender.",
     "hero": {
       "eyebrow": "Rezepte",
       "title": "Samische",
@@ -1216,7 +1218,8 @@
       "subtitle": "Vier Gerichte, die samische Familien noch heute zu Hause kochen. Sie finden die Rezepte und etwas Hintergrund.",
       "imageAlt": "Eine verschneite Kota, die traditionelle samische Hütte, zwischen Kiefern in Inari in der Märzsonne",
       "primaryCta": "Rezepte ansehen",
-      "secondaryCta": "Neue Küche aus Lappland"
+      "secondaryCta": "Neue Küche aus Lappland",
+      "h1": "Samische Küche"
     },
     "intro": {
       "lead": "Diese Gerichte kocht man noch heute im Alltag und zu Festen.",
@@ -1258,7 +1261,7 @@
     },
     "sapmi": {
       "kicker": "Die Samen",
-      "headline": "Sápmi, eine der ältesten Küchen Europas.",
+      "headline": "Wo die Sámi leben",
       "lead": "Die Samen sind ein indigenes Volk. Ihre Heimat Sápmi liegt im Norden von Finnland, Schweden, Norwegen und Russland.",
       "items": [
         {
@@ -1531,8 +1534,8 @@
     }
   },
   "lohikeitto": {
-    "title": "Finnische Lachssuppe (Lohikeitto): Rezept und Lokale in Lappland",
-    "description": "So kochen Finnen Lachssuppe: Lachs, Kartoffeln, Zwiebel, Piment, Dill, meist Sahne. Dazu die klare Butter-Variante, hausgemachter Fond und Lokale in Lappland.",
+    "title": "Finnische Lachssuppe (Lohikeitto). Rezept und Lokale",
+    "description": "So kochen Finnen Lachssuppe. Lachs, Kartoffeln, Zwiebel, Piment, Dill, meist Sahne. Dazu die klare Butter-Variante, hausgemachter Fond und Lokale in Lappland.",
     "teaser": "Lachs, Kartoffeln und Dill. Drei Rezepte und sechs Restaurants in Lappland, in denen es die Suppe gibt.",
     "hero": {
       "eyebrow": "Rezept",
@@ -1549,7 +1552,8 @@
         "In Zahlen",
         "Wo probieren",
         "Fragen"
-      ]
+      ],
+      "h1": "Finnische Lachssuppe (Lohikeitto)"
     },
     "intro": {
       "lead": "Lohikeitto ist vertraute Hausmannskost. Im Oktober 2026 kostete ein Teller in Lapplands Restaurants 12–19,80 Euro.",
@@ -1812,8 +1816,8 @@
     }
   },
   "poronkaristys": {
-    "title": "Poronkäristys: Rezept für Rentiergeschnetzeltes aus Lappland",
-    "description": "So kochen Finnen Poronkäristys: hauchdünnes Rentierfleisch in Butter gebräunt, weich geschmort, mit Kartoffelpüree und Preiselbeeren. Ofenvariante, Preise.",
+    "title": "Poronkäristys. Rezept für Rentiergeschnetzeltes aus Lappland",
+    "description": "So kochen Finnen Poronkäristys. Hauchdünnes Rentierfleisch in Butter gebräunt, weich geschmort, mit Kartoffelpüree und Preiselbeeren. Ofenvariante, Preise.",
     "teaser": "Dünn geschnittenes Rentierfleisch, in Butter gebraten und zart geschmort. Ein Rezept für Pfanne und Ofen.",
     "hero": {
       "eyebrow": "Rezept",
@@ -1830,7 +1834,8 @@
         "In Zahlen",
         "Wo probieren",
         "Fragen"
-      ]
+      ],
+      "h1": "Poronkäristys"
     },
     "intro": {
       "lead": "Sie brauchen nur Rentierfleisch, Fett, Wasser und Salz. Früher kochte man das Gericht bei der Waldarbeit und bei Rentierscheidungen.",
@@ -2083,9 +2088,9 @@
     }
   },
   "leipajuusto": {
-    "title": "Leipäjuusto (Brotkäse): Rezepte und warum er quietscht",
-    "description": "Leipäjuusto, der finnische Brotkäse: warm mit Moltebeerkonfitüre, im Kaffee oder im Salat. Vier Rezepte, Herkunft und warum er an den Zähnen quietscht.",
-    "teaser": "Ein gebackener Käse, der beim Kauen quietscht. Vier Rezepte und wie Sie ihn aus Milch machen.",
+    "title": "Leipäjuusto (Brotkäse). Rezepte und warum er quietscht",
+    "description": "Leipäjuusto, der finnische Brotkäse. Warm mit Moltebeerkonfitüre, im Kaffee oder im Salat. Vier Rezepte, Herkunft und warum er an den Zähnen quietscht.",
+    "teaser": "Ein gebackener Käse, der beim Kauen quietscht. Vier Rezepte, eines davon für selbst gemachten Käse.",
     "hero": {
       "eyebrow": "Rezept",
       "title": "Leipäjuusto",
@@ -2101,7 +2106,8 @@
         "In Zahlen",
         "Wo kaufen",
         "Fragen"
-      ]
+      ],
+      "h1": "Leipäjuusto (Brotkäse)"
     },
     "intro": {
       "lead": "Der Käse wird aus Milch gemacht, flach gepresst und gebacken, bis er braune Flecken hat.",
@@ -2365,7 +2371,7 @@
   },
   "modernLapland": {
     "title": "Lapplands moderne Küche und New Nordic",
-    "description": "Wie Lappland in zehn Jahren vom Hotelbuffet zum Tasting-Menü kam: fünf New-Nordic-Techniken und die Tellerstile der neuen arktischen Küche.",
+    "description": "Wie Lappland in zehn Jahren vom Hotelbuffet zum Tasting-Menü kam. Fünf New-Nordic-Techniken und die Tellerstile der neuen arktischen Küche.",
     "hero": {
       "eyebrow": "Ratgeber",
       "title": "Lapplands moderne Küche",
@@ -2373,7 +2379,8 @@
       "subtitle": "Köche verwenden Rentier, Fisch aus dem See, Beeren und Kräuter auf neue Art. Lesen Sie, was auf dem Teller liegt und wo man es probieren kann.",
       "imageAlt": "Schokoladendessert mit Waldbeeren auf einem gerillten Keramikteller im Kieppi Kitchen & Bar in Saariselkä, Oktober 2026",
       "primaryCta": "Wo essen",
-      "secondaryCta": "Rezepte ansehen"
+      "secondaryCta": "Rezepte ansehen",
+      "h1": "Lapplands moderne Küche und New Nordic"
     },
     "intro": {
       "lead": "In Lappland gibt es heute kleine Restaurants, in denen der Koch das Menü bestimmt. Drei Dinge halfen ihnen am Anfang.",
@@ -2434,7 +2441,7 @@
     ],
     "techniques": {
       "kicker": "Wörter auf der Speisekarte",
-      "headline": "Fünf Techniken, die Sie auf jedem Tasting-Menü in Lappland sehen.",
+      "headline": "Fünf Begriffe, die auf der Karte stehen können",
       "lead": "New Nordic steht für neue nordische Küche. Auf der Speisekarte können diese Wörter stehen.",
       "items": [
         {
@@ -2477,7 +2484,7 @@
     }
   },
   "foragingGuide": {
-    "title": "Sammeln in Lappland: Beeren und Pilze",
+    "title": "Beeren und Pilze sammeln in Lappland",
     "description": "Was Sie in Lappland sammeln dürfen und wann. Kalender für Beeren und Pilze, Jedermannsrecht und fünf Pilze, die lebensgefährlich sein können.",
     "hero": {
       "eyebrow": "Ratgeber",
@@ -2486,7 +2493,8 @@
       "subtitle": "In Finnland darf jeder Beeren und Pilze sammeln. Lesen Sie zuerst, was Sie mitnehmen dürfen und wovor Sie sich in Acht nehmen müssen.",
       "imageAlt": "Eine von Beeren verfärbte Hand neben einem Becher frisch gepflückter Heidelbeeren in einem finnischen Wald im Juli",
       "primaryCta": "Geführte Touren ansehen",
-      "secondaryCta": "Rezepte ansehen"
+      "secondaryCta": "Rezepte ansehen",
+      "h1": "Beeren und Pilze sammeln in Lappland"
     },
     "intro": {
       "lead": "Beeren und Pilze zu sammeln ist in Finnland üblich. Viele gehen jedes Jahr in den Wald.",
@@ -2564,7 +2572,7 @@
         "name": "Brennnessel (Urtica dioica)",
         "season": "Mai – August",
         "difficulty": "Einfach",
-        "location": "Ränder von Hausgrundstücken und nährstoffreicher Boden",
+        "location": "Nährstoffreiche Böden und Ränder von Lichtungen",
         "identification": "Gezähnte Blätter, die auf der Haut brennen.",
         "tips": "Sammeln Sie junge Triebe. Gekocht oder getrocknet brennen sie nicht mehr.",
         "safety": "Tragen Sie Handschuhe. Pflücken Sie nicht am Straßenrand.",
@@ -2638,7 +2646,7 @@
         "In den meisten Seen mit einer einzigen einfachen Rute angeln und eisangeln. Wenn Sie mit Kunstköder angeln und 18–69 Jahre alt sind, bezahlen Sie zuerst die Fischereiabgabe.",
         "Kurze Zeit im Zelt übernachten, wenn Sie weit von Häusern entfernt bleiben. In Nationalparks nur an markierten Plätzen.",
         "In Seen und Flüssen schwimmen und sich waschen.",
-        "Zu Fuß und auf Skiern über das Eis gehen. Für ein Schneemobil brauchen Sie eine Schneemobilroute oder die Erlaubnis des Grundbesitzers."
+        "Zu Fuß und auf Skiern über das Eis gehen. Für ein Schneemobil brauchen Sie eine Schneemobilroute oder die Erlaubnis des Grundbesitzers. Gehen Sie nur aufs Eis, wenn ein einheimischer Guide sagt, dass es trägt."
       ],
       "cannotHeadline": "Sie dürfen nicht",
       "cannot": [
@@ -2660,14 +2668,15 @@
   },
   "foodTours": {
     "title": "Kulinarische Touren in Lappland",
-    "description": "Drei kulinarische Touren in Lappland. Mittagessen bei einer Rentierzüchterfamilie in Inari, Restauranttour in Rovaniemi und Beerentour in Luosto. Online buchen.",
+    "description": "Drei kulinarische Touren in Lappland. Mittagessen bei einer Rentierzüchterfamilie in Inari, Restauranttour in Rovaniemi und Beerensammeln in Luosto.",
     "hero": {
       "eyebrow": "Ratgeber",
       "title": "Kulinarische Touren",
       "titleHighlight": "in Lappland",
       "subtitle": "Drei Touren, die Sie buchen können. Mittagessen bei einer Rentierzüchterfamilie in Inari, eine Restauranttour in Rovaniemi und eine Beerentour in Luosto.",
       "imageAlt": "Gebratene Kleine Maränen auf Kartoffelpüree mit Salzgurke, gewürfelter Roter Bete und einem Dip im Riipisen Riistaravintola in Ruka, Oktober 2026",
-      "primaryCta": "Alle auf GetYourGuide ansehen"
+      "primaryCta": "Alle auf GetYourGuide ansehen",
+      "h1": "Kulinarische Touren in Lappland"
     },
     "intro": {
       "lead": "Auf diesen Touren essen Sie lokale Gerichte und treffen Menschen, die in Lappland leben.",
@@ -2706,7 +2715,8 @@
           "Transfer ab dem Ort Inari, höchstens 8 Personen"
         ],
         "location": "Inari",
-        "season": "ganzjährig"
+        "season": "ganzjährig",
+        "duration": "4 Stunden"
       },
       {
         "name": "Food-Tour in Rovaniemi",
@@ -2719,7 +2729,8 @@
           "Führung auf Englisch"
         ],
         "location": "Rovaniemi",
-        "season": "siehe Buchungskalender"
+        "season": "siehe Buchungskalender",
+        "duration": "3,5 Stunden"
       },
       {
         "name": "Beerentour in Luosto",
@@ -2732,7 +2743,8 @@
           "Vielleicht sehen Sie Rentiere"
         ],
         "location": "Luosto",
-        "season": "Juli–Oktober"
+        "season": "Juli–Oktober",
+        "duration": "3 Stunden"
       }
     ],
     "imageLabels": {
@@ -2745,8 +2757,8 @@
     }
   },
   "michelinDining": {
-    "title": "Michelin-Sterne in Finnland 2026 und wo man in Lappland isst",
-    "description": "Finnlands acht Sterne-Restaurants 2026 und drei Häuser in Lappland, die die Fahrt lohnen: Öffnungszeiten, Reservierungsfristen und was Sie bestellen sollten.",
+    "title": "Michelin-Restaurants in Finnland und wo man in Lappland isst",
+    "description": "Finnlands Sterne-Restaurants und drei Häuser in Lappland, die die Fahrt lohnen. Öffnungszeiten, Reservierungsfristen und was Sie bestellen sollten.",
     "hero": {
       "eyebrow": "Ratgeber",
       "title": "Michelin-Restaurants",
@@ -2754,7 +2766,8 @@
       "subtitle": "In Finnland gibt es acht Restaurants mit Michelin-Stern. Sechs liegen in Helsinki, eines in Turku und eines in Porvoo. In Lappland gibt es keines, aber wir stellen drei gute Restaurants dort vor.",
       "imageAlt": "Lachs mit Dill auf einem handgemachten blauen Keramikteller, auf einem Terrassentisch in Kuusamo, Juli 2026",
       "primaryCta": "Sterne-Restaurants ansehen",
-      "secondaryCta": "Drei Restaurants in Lappland"
+      "secondaryCta": "Drei Restaurants in Lappland",
+      "h1": "Michelin-Restaurants in Finnland"
     },
     "michelin": {
       "kicker": "Guide MICHELIN Nordic Countries 2026",
@@ -2918,7 +2931,8 @@
       "kicker": "Über LaplandFood",
       "headline": "Über LaplandFood",
       "lead": "Woher die Zutaten kommen, was samische Familien kochen und wo man in Lappland essen kann. Die Seite gehört zum Netzwerk LaplandVibes.",
-      "imageAlt": "Birkenscheite brennen in einem gemauerten Holzofen in einer Hütte in Kemijärvi, Oktober 2026"
+      "imageAlt": "Birkenscheite brennen in einem gemauerten Holzofen in einer Hütte in Kemijärvi, Oktober 2026",
+      "h1": "Über LaplandFood"
     },
     "why": {
       "headline": "Warum es diese Seite gibt.",

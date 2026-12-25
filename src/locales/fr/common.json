@@ -96,5 +96,23 @@
     "label": "Photo : ",
     "labelMany": "Photos : ",
     "modified": "modifiée"
+  },
+  "ui": {
+    "onPage": "Sur cette page",
+    "inShort": "En bref",
+    "confused": "À ne pas confondre avec",
+    "poisonCall": "Appeler le centre antipoison finlandais",
+    "keepAwake": "Garder l’écran allumé",
+    "awakeOn": "L’écran reste allumé",
+    "duration": "Durée",
+    "place": "Lieu",
+    "when": "Quand",
+    "booking": "Réservation",
+    "chooseSeason": "Choisissez une saison",
+    "now": "En ce moment",
+    "prev": "Précédent",
+    "next": "Suivant",
+    "photoCredits": "Crédits photo",
+    "checked": "Vérifié"
   }
 }

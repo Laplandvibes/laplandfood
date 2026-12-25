@@ -6,7 +6,8 @@
     "subhead": "Mitä Lapissa syödään, mistä raaka-aineet tulevat ja miten ruoat tehdään kotona.",
     "imageAlt": "Lautasellinen poronkäristystä: ohueksi leikattua poroa perunamuusin päällä, puolukoita ja suolakurkkua",
     "ctaPrimary": "Katso reseptit",
-    "ctaSecondary": "Lapin raaka-aineet"
+    "ctaSecondary": "Lapin raaka-aineet",
+    "h1": "Suomalainen ruoka Lapissa"
   },
   "newsletter": {
     "kicker": "#LaplandVibes-uutiskirje",
@@ -45,8 +46,8 @@
     ]
   },
   "home": {
-    "title": "Suomalainen ruokakulttuuri: mitä Lapissa syödään",
-    "description": "Poronkäristys, leipäjuusto, hillat ja saamelainen pöytä: mistä Lapin raaka-aineet tulevat, mitä kannattaa maistaa ja missä ne tarjoillaan.",
+    "title": "Suomalainen ruoka ja ruokakulttuuri, mitä Lapissa syödään",
+    "description": "Poronkäristys, leipäjuusto, hillat ja saamelainen pöytä. Mistä Lapin raaka-aineet tulevat, mitä kannattaa maistaa ja missä ne tarjoillaan.",
     "intro": {
       "kicker": "Tästä sivustosta",
       "headline": "Suomalainen ruoka, selitettynä.",
@@ -162,8 +163,8 @@
     }
   },
   "localIngredients": {
-    "title": "Lapin raaka-aineet: poro, marjat ja kala",
-    "description": "Lapin keittiön kuusi raaka-ainetta: poro, hilla, metsämarjat (mustikka ja puolukka), järvikala, villisienet ja villiyrtit. Sesongit, alkuperä ja maku.",
+    "title": "Lapin raaka-aineet. Poro, marjat ja kala",
+    "description": "Lapin keittiön kuusi raaka-ainetta. Poro, hilla, metsämarjat (mustikka ja puolukka), järvikala, villisienet ja villiyrtit. Sesongit, alkuperä ja maku.",
     "hero": {
       "eyebrow": "Opas",
       "title": "Lapin",
@@ -171,7 +172,8 @@
       "subtitle": "Poro, kala, marjat, sienet ja yrtit. Näet, milloin mikäkin on tuoretta ja miten sitä käytetään.",
       "imageAlt": "Kermainen sienikeitto paistettujen sienten kanssa ja leipä Riipisen Riistaravintolassa Rukalla, lokakuu 2026",
       "primaryCta": "Marjat ja sienet",
-      "secondaryCta": "Katso reseptit"
+      "secondaryCta": "Katso reseptit",
+      "h1": "Lapin raaka-aineet"
     },
     "intro": {
       "lead": "Lapissa tehdään ruokaa muutamasta raaka-aineesta.",
@@ -179,7 +181,7 @@
         {
           "n": "01",
           "title": "Kuusi raaka-ainetta",
-          "body": "Poro, järvikala, marjat, sienet, yrtit ja maito. Näistä syntyy suurin osa Lapin ruoista."
+          "body": "Poro, hilla, metsämarjat, kala, sienet ja yrtit. Näistä syntyy suurin osa Lapin ruoista."
         },
         {
           "n": "02",
@@ -234,7 +236,7 @@
         "season": "Heinäkuun puolivälistä elokuun alkuun",
         "description": "Oranssi marja, joka kasvaa soilla. Se poimitaan käsin, joten se on kallista.",
         "nutritional": "Hapan ja hunajainen",
-        "uses": "Hillo, jälkiruoka ja likööri"
+        "uses": "Hillo ja jälkiruoka"
       }
     ],
     "labels": {
@@ -331,7 +333,7 @@
     }
   },
   "cloudberry": {
-    "title": "Hilla eli lakka: marja jota ei voi viljellä",
+    "title": "Hilla eli lakka. Marja, jota ei voi viljellä",
     "description": "Miltä hilla maistuu, milloin lyhyt sesonki huipentuu, miksi viljely epäonnistuu, mitä kilo maksaa Rovaniemen torilla ja missä hillaa maistaa Lapissa.",
     "hero": {
       "eyebrow": "Marjaopas",
@@ -347,9 +349,10 @@
         "Kuka saa poimia",
         "Viljely",
         "Hinta",
-        "Hillo ja likööri",
+        "Hillo ja jälkiruoka",
         "Missä maistaa"
-      ]
+      ],
+      "h1": "Hilla eli lakka"
     },
     "intro": {
       "lead": "Yhdessä varressa on vain yksi marja, ja se kypsyy muutamassa viikossa.",
@@ -449,11 +452,6 @@
           "imageAlt": "Lusikallinen kotitekoista lakkahilloa kokonaisine marjoineen ja siemenineen"
         },
         {
-          "title": "Lakkalikööri",
-          "body": "Lakkalikööri on makeaa. Sitä juodaan kylmänä ruoan jälkeen tai kaadetaan jäätelön päälle.",
-          "imageAlt": "Kaksi Chymos Lakka -likööripulloa aurinkoisella ikkunalaudalla, taustalla meri"
-        },
-        {
           "title": "Hillaparfait",
           "body": "Parfait on jäädytetty jälkiruoka. Monessa Lapin ravintolassa se tehdään hillasta.",
           "imageAlt": "Jäätelöä, hillamarjoja ja pitsikeksi puisessa kuksassa Abiskossa Ruotsin Lapissa"
@@ -507,8 +505,8 @@
     }
   },
   "berries": {
-    "title": "Suomen marjat: hilla, mustikka, puolukka ja tyrni",
-    "description": "Neljä villimarjaa, jotka määrittävät suomalaisen ruoan: miltä kukin maistuu, milloin se kypsyy, missä se kasvaa ja miten sitä poimitaan jokamiehenoikeudella.",
+    "title": "Suomen marjat. Hilla, mustikka, puolukka ja tyrni",
+    "description": "Neljä villimarjaa suomalaisesta keittiöstä. Miltä kukin maistuu, milloin se kypsyy, missä se kasvaa ja miten sitä saa poimia jokaisenoikeuksien nojalla.",
     "hero": {
       "eyebrow": "Marjaopas",
       "title": "Suomen",
@@ -516,7 +514,8 @@
       "subtitle": "Hilla, mustikka, puolukka ja tyrni. Miltä ne maistuvat, milloin ne kypsyvät ja missä ne kasvavat.",
       "imageAlt": "Pitkospuut johtavat avoimen suon poikki kohti paljasta tunturia Sallassa, yllä matala pilvipeite",
       "primaryCta": "Lue poimijan opas",
-      "secondaryCta": "Kaikki raaka-aineet"
+      "secondaryCta": "Kaikki raaka-aineet",
+      "h1": "Suomen marjat"
     },
     "intro": {
       "lead": "Marjat kypsyvät vuorotellen heinäkuusta lokakuuhun.",
@@ -540,7 +539,7 @@
     },
     "guides": {
       "kicker": "Oppaat",
-      "headline": "Valitse marja",
+      "headline": "Valitse marja.",
       "lead": "Jokaisesta marjasta on oma sivu.",
       "cards": [
         {
@@ -636,7 +635,7 @@
           "name": "Mesimarja",
           "latin": "Rubus arcticus",
           "when": "Heinä–elokuu",
-          "body": "Harvinainen ja tuoksuva marja. Siitä tehdään likööriä. Luonnosta sitä löytää harvoin."
+          "body": "Harvinainen ja tuoksuva marja. Luonnosta sitä löytää harvoin."
         },
         {
           "name": "Juolukka",
@@ -675,7 +674,7 @@
     }
   },
   "lingonberry": {
-    "title": "Puolukka: Suomen arkinen villimarja",
+    "title": "Puolukka. Suomen arkinen villimarja",
     "description": "Miltä puolukka maistuu, milloin sen sesonki on, miksi se säilyy ilman sokeria, miten se eroaa karpalosta ja missä sitä syödään Lapissa.",
     "hero": {
       "eyebrow": "Marjaopas",
@@ -693,7 +692,8 @@
         "Hinta",
         "Hillo ja survos",
         "Missä maistaa"
-      ]
+      ],
+      "h1": "Puolukka. Suomen arkinen villimarja"
     },
     "intro": {
       "lead": "Puolukkaa kasvaa kuivissa mäntymetsissä koko Suomessa. Sitä syödään puuron ja lihan kanssa.",
@@ -853,7 +853,7 @@
     }
   },
   "bilberry": {
-    "title": "Mustikka: Suomen villi metsämarja",
+    "title": "Mustikka. Suomen villi metsämarja",
     "description": "Miksi metsämustikka ei ole pensasmustikka, miltä se maistuu, milloin Lapissa on sesonki, mitä poimijoille maksetaan ja miten sitä syödään piirakasta keittoon.",
     "hero": {
       "eyebrow": "Marjaopas",
@@ -871,7 +871,8 @@
         "Hinta",
         "Piirakka ja keitto",
         "Missä maistaa"
-      ]
+      ],
+      "h1": "Mustikka. Suomen villi metsämarja"
     },
     "captions": {
       "taste": "Mustikoita poimittuna Sallan metsässä, elokuu 2026",
@@ -1032,7 +1033,7 @@
     }
   },
   "seaBuckthorn": {
-    "title": "Tyrni: Suomen happamin marja",
+    "title": "Tyrni. Suomen happamin marja",
     "description": "Miltä tyrni maistuu, missä se kasvaa villinä Pohjanlahden rannikolla, milloin se kypsyy, miksi se poimitaan piikkien seasta ja mitä siitä tehdään.",
     "hero": {
       "eyebrow": "Marjaopas",
@@ -1050,7 +1051,8 @@
         "C-vitamiini",
         "Mehu ja hillo",
         "Missä maistaa"
-      ]
+      ],
+      "h1": "Tyrni. Suomen happamin marja"
     },
     "intro": {
       "lead": "Tyrni on oranssi, hyvin hapan marja. Se kasvaa piikkisessä pensaassa meren rannalla.",
@@ -1208,7 +1210,7 @@
   },
   "traditionalRecipes": {
     "title": "Saamelainen ruoka ja Lapin perinnereseptit",
-    "description": "Neljä saamelaiskeittiön perusruokaa: bidos-poromuhennos, gahkku-leipä, Sápmin kalakeitto ja marjakiisseli. Reseptit ja kahdeksan vuodenajan kalenteri.",
+    "description": "Neljä saamelaiskeittiön perusruokaa. Bidos-poromuhennos, gahkku-leipä, Sápmin kalakeitto ja marjakiisseli. Reseptit ja kahdeksan vuodenajan kalenteri.",
     "hero": {
       "eyebrow": "Reseptit",
       "title": "Saamelainen ruoka",
@@ -1216,7 +1218,8 @@
       "subtitle": "Neljä ruokaa, joita saamelaiskodeissa tehdään edelleen. Mukana ovat ohjeet ja vähän taustaa.",
       "imageAlt": "Lumen peittämä kota, saamelaisten perinteinen asumus, mäntyjen keskellä Inarissa maaliskuun auringossa",
       "primaryCta": "Katso reseptit",
-      "secondaryCta": "Uusi lappilainen ruoka"
+      "secondaryCta": "Uusi lappilainen ruoka",
+      "h1": "Saamelainen ruoka ja Lapin perinnereseptit"
     },
     "intro": {
       "lead": "Näitä ruokia tehdään yhä arkena ja juhlissa.",
@@ -1258,7 +1261,7 @@
     },
     "sapmi": {
       "kicker": "Saamelaiset",
-      "headline": "Sápmi, yksi Euroopan vanhimmista keittiöistä.",
+      "headline": "Missä saamelaiset asuvat",
       "lead": "Saamelaiset ovat alkuperäiskansa. Heidän kotiseutunsa Sápmi on Suomen, Ruotsin, Norjan ja Venäjän pohjoisosissa.",
       "items": [
         {
@@ -1531,8 +1534,8 @@
     }
   },
   "lohikeitto": {
-    "title": "Lohikeitto: kermainen ohje, kirkas versio ja kalaliemi",
-    "description": "Lohikeitto kotona: lohta, perunaa, sipulia, maustepippuria ja tilliä kermalla tai voilla. Myös kirkas keitto, kalaliemi ja missä lohikeittoa syödään Lapissa.",
+    "title": "Lohikeitto. Kermainen ohje, kirkas versio ja kalaliemi",
+    "description": "Lohikeitto kotona. Lohta, perunaa, sipulia, maustepippuria ja tilliä kermalla tai voilla. Myös kirkas keitto, kalaliemi ja missä lohikeittoa syödään Lapissa.",
     "teaser": "Lohta, perunaa ja tilliä. Kolme ohjetta ja kuusi ravintolaa, joista keittoa saa Lapissa.",
     "hero": {
       "eyebrow": "Resepti",
@@ -1549,7 +1552,8 @@
         "Luvut",
         "Missä syödä",
         "Kysymykset"
-      ]
+      ],
+      "h1": "Lohikeitto"
     },
     "intro": {
       "lead": "Lohikeitto on tuttua kotiruokaa. Lokakuussa 2026 lautasellinen maksoi Lapin ravintoloissa 12–19,80 euroa.",
@@ -1657,7 +1661,7 @@
     },
     "about": {
       "kicker": "Mitä se on",
-      "headline": "Lapin kaksi lohijokea",
+      "headline": "Lapin kaksi lohijokea.",
       "p1": "Tarkistimme kuuden lappilaisen ravintolan listat. Neljässä keitto on kermaista. Vain Roka Rovaniemellä kertoo, mistä lohi tulee. Sen liemi keitetään lohista, jotka keittiön Toni on itse pyytänyt.",
       "p2": "<strong>Tornionjoki</strong> on Suomen ja Ruotsin rajalla. Itämeren lohi nousee sinne kutemaan. Kesällä 2025 jokeen nousi noin 45 000 lohta. Kesällä 2026 yksi kalastaja sai ottaa enintään kaksi lohta.",
       "p3": "<strong>Tenojoki</strong> on Suomen ja Norjan rajalla Utsjoella. Lohenkalastus on tärkeä osa saamelaista kulttuuria. Lohet vähenivät nopeasti, ja kalastus kiellettiin vuonna 2021. Vuonna 2026 kielto oli yhä voimassa. Vain muutama lupa annettiin saamelaisen kalastusperinteen vuoksi.",
@@ -1812,8 +1816,8 @@
     }
   },
   "poronkaristys": {
-    "title": "Poronkäristys uunissa ja pannulla: perinteinen ohje",
-    "description": "Paliskuntain yhdistyksen perinteinen poronkäristys: poronliha, voi, vesi ja suola. Uunissa 125 asteessa, lisukkeet, hinta ja missä syödä Lapissa.",
+    "title": "Poronkäristys uunissa ja pannulla. Perinteinen ohje",
+    "description": "Paliskuntain yhdistyksen perinteinen poronkäristys. Poronliha, voi, vesi ja suola. Uunissa 125 asteessa, lisukkeet, hinta ja missä syödä Lapissa.",
     "teaser": "Ohueksi leikattua poroa, joka paistetaan voissa ja haudutetaan mureaksi. Ohje pannulle ja uuniin.",
     "hero": {
       "eyebrow": "Resepti",
@@ -1830,7 +1834,8 @@
         "Luvut",
         "Missä syödä",
         "Kysymykset"
-      ]
+      ],
+      "h1": "Poronkäristys uunissa ja pannulla"
     },
     "intro": {
       "lead": "Tarvitset vain poronlihaa, rasvaa, vettä ja suolaa. Ruokaa tehtiin ennen metsätöissä ja poroerotuksissa.",
@@ -2083,14 +2088,14 @@
     }
   },
   "leipajuusto": {
-    "title": "Leipäjuusto: uunissa, salaatissa ja itse tehtynä",
+    "title": "Leipäjuusto. Uunissa, salaatissa ja itse tehtynä",
     "description": "Leipäjuusto eli juustoleipä lämpimänä lakkahillon kanssa, salaatissa tai kahvissa. Kolme reseptiä, kotitekoisen ohje ja miksi juusto narisee.",
-    "teaser": "Paistettu juusto, joka narisee hampaissa. Neljä reseptiä ja ohje, miten teet sen maidosta.",
+    "teaser": "Paistettu juusto, joka narisee hampaissa. Neljä reseptiä, joista yksi on kotijuusto.",
     "hero": {
       "eyebrow": "Resepti",
       "title": "Leipäjuusto",
       "titleHighlight": "joka narisee.",
-      "subtitle": "Leipäjuusto on litteä paistettu juusto, joka narisee hampaissa. Tässä on neljä reseptiä ja ohje kotijuustoon.",
+      "subtitle": "Leipäjuusto on litteä paistettu juusto, joka narisee hampaissa. Tässä on neljä reseptiä, joista yksi on kotijuusto.",
       "imageAlt": "Juuri paistettu leipäjuusto ruskeine pilkkuineen uunipellillä Ristijärvellä Kainuussa elokuussa 2026",
       "primaryCta": "Katso reseptit",
       "secondaryCta": "Kaikki reseptit",
@@ -2101,7 +2106,8 @@
         "Luvut",
         "Mistä saa",
         "Kysymykset"
-      ]
+      ],
+      "h1": "Leipäjuusto"
     },
     "intro": {
       "lead": "Juusto tehdään maidosta, painetaan litteäksi ja paistetaan, kunnes pinnassa on ruskeita täpliä.",
@@ -2365,7 +2371,7 @@
   },
   "modernLapland": {
     "title": "Lapin moderni keittiö ja New Nordic",
-    "description": "Miten Lappi siirtyi hotelliruokaloista kokkivetoisiin tasting-saleihin: viisi New Nordic -tekniikkaa ja uuden arktisen keittiön lautastyylit.",
+    "description": "Miten Lappi siirtyi hotellien noutopöydistä keittiömestarien maistelumenuihin. Viisi New Nordic -tekniikkaa ja uuden arktisen keittiön tapa koota annos.",
     "hero": {
       "eyebrow": "Opas",
       "title": "Lapin moderni keittiö",
@@ -2373,7 +2379,8 @@
       "subtitle": "Kokit käyttävät poroa, järvikalaa, marjoja ja yrttejä uudella tavalla. Lue, mitä lautasella on ja missä sitä voi maistaa.",
       "imageAlt": "Suklaajälkiruoka metsämarjojen kanssa uurteisella keramiikkalautasella Kieppi Kitchen & Barissa Saariselällä, lokakuu 2026",
       "primaryCta": "Missä syödä",
-      "secondaryCta": "Katso reseptit"
+      "secondaryCta": "Katso reseptit",
+      "h1": "Lapin moderni keittiö ja New Nordic"
     },
     "intro": {
       "lead": "Lapissa on nyt pieniä ravintoloita, joissa kokki päättää menun. Kolme asiaa auttoi niitä alkuun.",
@@ -2434,7 +2441,7 @@
     ],
     "techniques": {
       "kicker": "Sanoja ruokalistalta",
-      "headline": "Viisi tekniikkaa, joita näet jokaisella Lapin tasting menulla.",
+      "headline": "Viisi sanaa, joita ruokalistalla voi olla",
       "lead": "New Nordic tarkoittaa uutta pohjoismaista ruokaa. Listalla voi lukea näitä sanoja.",
       "items": [
         {
@@ -2477,7 +2484,7 @@
     }
   },
   "foragingGuide": {
-    "title": "Lapin keräilyopas: marjat ja sienet",
+    "title": "Lapin keräilyopas. Marjat ja sienet",
     "description": "Mitä Lapissa saa poimia ja milloin. Marjojen ja sienten kalenteri, jokaisenoikeudet ja viisi sientä, jotka voivat olla hengenvaarallisia.",
     "hero": {
       "eyebrow": "Opas",
@@ -2486,7 +2493,8 @@
       "subtitle": "Suomessa jokainen saa poimia marjoja ja sieniä. Lue ensin, mitä saa ottaa ja mitä pitää varoa.",
       "imageAlt": "Marjojen värjäämä käsi vastapoimittujen mustikoiden täyttämän rasian vieressä suomalaisessa metsässä heinäkuussa",
       "primaryCta": "Katso opastetut retket",
-      "secondaryCta": "Katso reseptit"
+      "secondaryCta": "Katso reseptit",
+      "h1": "Lapin keräilyopas"
     },
     "intro": {
       "lead": "Marjojen ja sienten poiminta on Suomessa tavallista. Moni lähtee metsään joka vuosi.",
@@ -2564,7 +2572,7 @@
         "name": "Nokkonen (Urtica dioica)",
         "season": "touko – elokuu",
         "difficulty": "Helppo",
-        "location": "Pihojen reunat ja ravinteikas maa",
+        "location": "Ravinteikas maa ja aukioiden reunat",
         "identification": "Sahalaitaiset lehdet, jotka polttavat ihoa.",
         "tips": "Poimi nuoria versoja. Kun ne keittää tai kuivaa, ne eivät enää polta.",
         "safety": "Käytä hanskoja. Älä poimi tien vierestä.",
@@ -2638,7 +2646,7 @@
         "Onkia ja pilkkiä yhdellä vavalla useimmissa järvissä. Jos kalastat vieheellä ja olet 18–69-vuotias, maksa ensin kalastonhoitomaksu.",
         "Yöpyä teltassa lyhyen aikaa, kun pysyt kaukana taloista. Kansallispuistoissa vain merkityillä paikoilla.",
         "Uida ja peseytyä järvissä ja joissa.",
-        "Kulkea jäällä jalan ja suksilla. Moottorikelkkaan tarvitset reitin tai maanomistajan luvan."
+        "Kulkea jäällä jalan ja suksilla. Moottorikelkkaan tarvitset reitin tai maanomistajan luvan. Mene jäälle vain, kun paikallinen opas sanoo, että jää kestää."
       ],
       "cannotHeadline": "Et saa",
       "cannot": [
@@ -2659,7 +2667,7 @@
     }
   },
   "foodTours": {
-    "title": "Lapin ruokaretket ja kokkikoulut",
+    "title": "Lapin ruokaretket ja ruokaelämykset",
     "description": "Kolme ruokaretkeä Lapissa. Lounas poronhoitajaperheen luona Inarissa, ravintolakierros Rovaniemellä ja marjaretki Luostolla. Varaa verkossa.",
     "hero": {
       "eyebrow": "Opas",
@@ -2667,7 +2675,8 @@
       "titleHighlight": "ja ruokaelämykset",
       "subtitle": "Kolme retkeä, jotka voit varata. Lounas poronhoitajaperheen luona Inarissa, ravintolakierros Rovaniemellä ja marjaretki Luostolla.",
       "imageAlt": "Paistettuja muikkuja perunamuusin, suolakurkun, punajuurikuutioiden ja dippikastikkeen kanssa Riipisen Riistaravintolassa Rukalla, lokakuu 2026",
-      "primaryCta": "Katso kaikki GetYourGuidessa"
+      "primaryCta": "Katso kaikki GetYourGuidessa",
+      "h1": "Lapin ruokaretket ja ruokaelämykset"
     },
     "intro": {
       "lead": "Näillä retkillä syöt paikallista ruokaa ja tapaat ihmisiä, jotka asuvat Lapissa.",
@@ -2706,7 +2715,8 @@
           "Kyyti Inarin kylästä, enintään 8 ihmistä"
         ],
         "location": "Inari",
-        "season": "ympäri vuoden"
+        "season": "ympäri vuoden",
+        "duration": "4 tuntia"
       },
       {
         "name": "Rovaniemen ruokakierros",
@@ -2719,7 +2729,8 @@
           "Opastus englanniksi"
         ],
         "location": "Rovaniemi",
-        "season": "katso varauskalenteri"
+        "season": "katso varauskalenteri",
+        "duration": "3,5 tuntia"
       },
       {
         "name": "Marjaretki Luostolla",
@@ -2732,7 +2743,8 @@
           "Voit nähdä poroja"
         ],
         "location": "Luosto",
-        "season": "heinä–lokakuu"
+        "season": "heinä–lokakuu",
+        "duration": "3 tuntia"
       }
     ],
     "imageLabels": {
@@ -2745,8 +2757,8 @@
     }
   },
   "michelinDining": {
-    "title": "Michelin-tähdet Suomessa 2026 ja missä Lapissa syödään",
-    "description": "Suomen kahdeksan Michelin-tähtiravintolaa 2026 ja Lapin kolme parasta ravintolaa: aukioloajat, milloin pöytä kannattaa varata ja mitä tilata.",
+    "title": "Michelin-ravintolat Suomessa ja missä Lapissa syödään",
+    "description": "Suomen Michelin-tähtiravintolat ja kolme Lapin ravintolaa, joiden takia kannattaa ajaa. Aukioloajat, milloin pöytä kannattaa varata ja mitä tilata.",
     "hero": {
       "eyebrow": "Opas",
       "title": "Michelin-ravintolat",
@@ -2754,11 +2766,12 @@
       "subtitle": "Suomessa on kahdeksan ravintolaa, joilla on Michelin-tähti. Kuusi on Helsingissä, yksi Turussa ja yksi Porvoossa. Lapissa ei ole yhtään, mutta kerromme kolmesta hyvästä ravintolasta.",
       "imageAlt": "Lohiannos tillillä käsintehdyllä sinisellä keramiikkalautasella terassipöydällä Kuusamossa, heinäkuu 2026",
       "primaryCta": "Katso tähtiravintolat",
-      "secondaryCta": "Kolme ravintolaa Lapissa"
+      "secondaryCta": "Kolme ravintolaa Lapissa",
+      "h1": "Michelin-ravintolat Suomessa"
     },
     "michelin": {
       "kicker": "Pohjoismaiden Michelin-opas 2026",
-      "headline": "Suomen kahdeksan tähtiravintolaa",
+      "headline": "Suomen kahdeksan tähtiravintolaa.",
       "lead": "Uusin lista julkaistiin 1. kesäkuuta 2026. Grön sai toisen tähden ja Boreal ensimmäisen. Lista muuttuu joka vuosi, joten tarkista se ennen varausta.",
       "map": {
         "legendStars": "Tähtiravintolat 2026",
@@ -2918,7 +2931,8 @@
       "kicker": "Tietoa LaplandFoodista",
       "headline": "Tietoa LaplandFoodista",
       "lead": "Mistä raaka-aineet tulevat, mitä saamelaiskodeissa kokataan ja missä Lapissa voi syödä. Sivusto kuuluu LaplandVibes-verkostoon.",
-      "imageAlt": "Koivuhalot palavat leivinuunissa mökillä Kemijärvellä lokakuussa 2026"
+      "imageAlt": "Koivuhalot palavat leivinuunissa mökillä Kemijärvellä lokakuussa 2026",
+      "h1": "Tietoa LaplandFoodista"
     },
     "why": {
       "headline": "Miksi tämä sivusto on olemassa.",
@@ -2997,7 +3011,7 @@
       "footnote": "Kaikki LaplandVibesin sivustot ovat sivun alalaidassa."
     },
     "contact": {
-      "headline": "Ota yhteyttä",
+      "headline": "Ota yhteyttä.",
       "p1Prefix": "Kysy, ehdota tai korjaa. Kirjoita osoitteeseen",
       "p1Suffix": ". Vastaamme suomeksi tai englanniksi.",
       "p2": "<strong>Huomasitko virheen?</strong> Kerro meille, niin korjaamme sen.",

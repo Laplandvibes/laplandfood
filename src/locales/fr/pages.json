@@ -6,7 +6,8 @@
     "subhead": "Ce qu’on mange en Laponie, d’où viennent les produits et comment préparer les plats chez soi.",
     "imageAlt": "Une assiette de poronkäristys, du renne émincé sur une purée de pommes de terre avec des airelles rouges et des cornichons",
     "ctaPrimary": "Voir les recettes",
-    "ctaSecondary": "Produits de Laponie"
+    "ctaSecondary": "Produits de Laponie",
+    "h1": "Cuisine finlandaise de Laponie"
   },
   "newsletter": {
     "kicker": "La newsletter #LaplandVibes",
@@ -45,14 +46,14 @@
     ]
   },
   "home": {
-    "title": "Cuisine de Laponie : ce que mange le Nord",
-    "description": "Renne, plaquebières, omble chevalier et table sâme : un guide de la culture culinaire de la Laponie finlandaise, de la cueillette aux salles étoilées.",
+    "title": "Cuisine finlandaise de Laponie, plats typiques du Grand Nord",
+    "description": "Renne, plaquebières, omble chevalier et table sâme. Un guide de la culture culinaire de la Laponie finlandaise, de la cueillette aux salles étoilées.",
     "intro": {
       "kicker": "À propos de ce site",
       "headline": "La cuisine finlandaise, expliquée.",
       "p1": "Nous expliquons ce qu’on mange en Laponie et pourquoi. Vous trouvez ici des produits, des recettes, des restaurants et des conseils pour cueillir des baies et des champignons.",
       "p2Prefix": "Pour réserver",
-      "p2Em": "une vraie table",
+      "p2Em": "une table",
       "p2Mid": ", passez par",
       "p2DiningSuffix": ". Pour boire,",
       "p2BarsSuffix": ". Pour la scène d'après dîner,",
@@ -162,8 +163,8 @@
     }
   },
   "localIngredients": {
-    "title": "Produits de Laponie : renne, baies, poisson",
-    "description": "La cuisine de Laponie en six produits : renne, plaquebières, myrtilles et airelles, poissons de lac, champignons, herbes sauvages. Saisons, origine et goût.",
+    "title": "Produits de Laponie. Renne, baies, poisson",
+    "description": "La cuisine de Laponie en six produits. Renne, plaquebières, myrtilles et airelles, poissons de lac, champignons, herbes sauvages. Saisons, origine et goût.",
     "hero": {
       "eyebrow": "Guide",
       "title": "Produits",
@@ -171,7 +172,8 @@
       "subtitle": "Renne, poisson, baies, champignons et herbes. Vous voyez quand chacun est frais et comment on l’utilise.",
       "imageAlt": "Velouté de champignons garni de champignons poêlés, avec du pain, au Riipisen Riistaravintola à Ruka, octobre 2026",
       "primaryCta": "Baies et champignons",
-      "secondaryCta": "Voir les recettes"
+      "secondaryCta": "Voir les recettes",
+      "h1": "Produits de Laponie"
     },
     "intro": {
       "lead": "En Laponie, on cuisine avec quelques produits seulement.",
@@ -179,7 +181,7 @@
         {
           "n": "01",
           "title": "Six produits",
-          "body": "Le renne, le poisson de lac, les baies, les champignons, les herbes et le lait. La plupart des plats de Laponie en sont faits."
+          "body": "Le renne, la plaquebière, les baies des bois, le poisson, les champignons et les herbes. La plupart des plats de Laponie en sont faits."
         },
         {
           "n": "02",
@@ -234,7 +236,7 @@
         "season": "De la mi-juillet au début août",
         "description": "Une baie orange qui pousse dans les tourbières. On la cueille à la main, elle est donc chère.",
         "nutritional": "Acide, avec un goût de miel",
-        "uses": "Confiture, dessert et liqueur"
+        "uses": "Confiture et dessert"
       }
     ],
     "labels": {
@@ -330,14 +332,14 @@
     }
   },
   "cloudberry": {
-    "title": "Mûre arctique : la baie que nul ne cultive",
+    "title": "Plaquebière (mûre arctique). La baie que nul ne cultive",
     "description": "Le goût de la mûre arctique, sa courte saison, pourquoi la culture échoue, le prix du kilo à Rovaniemi et où la goûter en Laponie.",
     "hero": {
       "eyebrow": "Guide des baies",
       "title": "Plaquebière",
       "titleHighlight": "(mûre arctique)",
       "subtitle": "Quel goût a la plaquebière, quand elle mûrit et où on en trouve.",
-      "imageAlt": "Des mûres arctiques orange, arrivées à maturité, parmi la végétation basse d'une tourbière",
+      "imageAlt": "Des plaquebières orange, arrivées à maturité, parmi la végétation basse d'une tourbière",
       "primaryCta": "Lire le guide de cueillette",
       "secondaryCta": "Voir tous les produits",
       "pills": [
@@ -346,9 +348,10 @@
         "Qui peut cueillir",
         "Culture",
         "Prix",
-        "Confiture et liqueur",
+        "Confiture et dessert",
         "Où goûter"
-      ]
+      ],
+      "h1": "Plaquebière (mûre arctique)"
     },
     "intro": {
       "lead": "Chaque tige ne porte qu’une baie, et elle mûrit en quelques semaines.",
@@ -443,19 +446,14 @@
       "lead": "La plupart des baies sont congelées ou cuites en confiture.",
       "items": [
         {
-          "title": "Confiture de mûre arctique",
+          "title": "Confiture de plaquebières",
           "body": "La confiture contient des baies entières avec leurs pépins. Mangez-la avec du leipäjuusto, de la glace ou des crêpes. C’est aussi un bon cadeau à rapporter.",
-          "imageAlt": "Une cuillerée de confiture maison de mûres arctiques, avec les baies entières et leurs pépins"
+          "imageAlt": "Une cuillerée de confiture maison de plaquebières, avec les baies entières et leurs pépins"
         },
         {
-          "title": "Liqueur de mûre arctique",
-          "body": "La liqueur de plaquebière est sucrée. On la boit froide après le repas ou on la verse sur de la glace.",
-          "imageAlt": "Deux bouteilles de liqueur de mûre arctique Chymos Lakka sur un rebord de fenêtre ensoleillé, la mer en arrière-plan"
-        },
-        {
-          "title": "Parfait à la mûre arctique",
+          "title": "Parfait à la plaquebière",
           "body": "Le parfait est un dessert glacé. Beaucoup de restaurants de Laponie le font avec des plaquebières.",
-          "imageAlt": "Une glace avec des mûres arctiques et une tuile dentelle dans une kuksa en bois, à Abisko, en Laponie suédoise"
+          "imageAlt": "Une glace avec des plaquebières et une tuile dentelle dans une kuksa en bois, à Abisko, en Laponie suédoise"
         }
       ]
     },
@@ -506,8 +504,8 @@
     }
   },
   "berries": {
-    "title": "Baies finlandaises : mûre arctique, myrtille, airelle et argousier",
-    "description": "Les quatre baies sauvages qui définissent la cuisine finlandaise : goût, saison, où elles poussent et comment les cueillir grâce au droit d'accès à la nature.",
+    "title": "Baies finlandaises. Mûre arctique, myrtille et airelle",
+    "description": "Les quatre baies sauvages qui définissent la cuisine finlandaise. Goût, saison, où elles poussent et comment les cueillir grâce au droit d'accès à la nature.",
     "hero": {
       "eyebrow": "Guide des baies",
       "title": "Baies",
@@ -515,7 +513,8 @@
       "subtitle": "Plaquebière, myrtille, airelle rouge et argousier. Quel goût elles ont, quand elles mûrissent et où elles poussent.",
       "imageAlt": "Des caillebotis en bois traversent une tourbière ouverte vers un fjäll dénudé à Salla, sous des nuages bas",
       "primaryCta": "Lire le guide de cueillette",
-      "secondaryCta": "Voir tous les produits"
+      "secondaryCta": "Voir tous les produits",
+      "h1": "Baies finlandaises"
     },
     "intro": {
       "lead": "Les baies mûrissent l’une après l’autre, de juillet à octobre.",
@@ -543,12 +542,12 @@
       "lead": "Chaque baie a sa propre page.",
       "cards": [
         {
-          "name": "Mûre arctique",
+          "name": "Plaquebière",
           "latin": "Rubus chamaemorus",
           "season": "De la mi-juillet à la mi-août",
           "body": "Une baie orange des tourbières. Sa saison est courte.",
           "cta": "Découvrir la plaquebière",
-          "imageAlt": "Une mûre arctique mûre couleur d'ambre sur sa tige, parmi les mousses de la tourbière"
+          "imageAlt": "Une plaquebière mûre couleur d'ambre sur sa tige, parmi les mousses de la tourbière"
         },
         {
           "name": "Myrtille sauvage",
@@ -582,7 +581,7 @@
       "items": [
         {
           "period": "Juillet",
-          "title": "Mûre arctique",
+          "title": "Plaquebière",
           "body": "La plaquebière mûrit dans les tourbières à partir de la mi-juillet."
         },
         {
@@ -635,7 +634,7 @@
           "name": "Ronce arctique",
           "latin": "Rubus arcticus",
           "when": "Juillet–août",
-          "body": "Une baie rare et parfumée. On en fait de la liqueur. On la trouve rarement dans la nature."
+          "body": "Une baie rare et parfumée. On la trouve rarement dans la nature."
         },
         {
           "name": "Airelle des marais",
@@ -674,7 +673,7 @@
     }
   },
   "lingonberry": {
-    "title": "Airelle rouge : la baie sauvage du quotidien finlandais",
+    "title": "Airelle rouge. La baie sauvage du quotidien finlandais",
     "description": "Le goût de l'airelle rouge, la saison finlandaise, pourquoi elle se conserve sans sucre, ce qui la distingue de la canneberge et où la manger en Laponie.",
     "hero": {
       "eyebrow": "Guide des baies",
@@ -692,7 +691,8 @@
         "Prix",
         "Confiture et airelles écrasées",
         "Où goûter"
-      ]
+      ],
+      "h1": "Airelle rouge"
     },
     "intro": {
       "lead": "L’airelle pousse dans les forêts de pins sèches de toute la Finlande. On la mange avec du porridge et de la viande.",
@@ -852,8 +852,8 @@
     }
   },
   "bilberry": {
-    "title": "Myrtille sauvage : la myrtille des forêts de Finlande",
-    "description": "Pourquoi la myrtille sauvage finlandaise n'est pas une myrtille cultivée : goût, saison en Laponie, ce que gagnent les cueilleurs et comment on la mange.",
+    "title": "Myrtille sauvage. La myrtille des forêts de Finlande",
+    "description": "Pourquoi la myrtille sauvage finlandaise n'est pas une myrtille cultivée. Goût, saison en Laponie, ce que gagnent les cueilleurs et comment on la mange.",
     "hero": {
       "eyebrow": "Guide des baies",
       "title": "Myrtille",
@@ -870,7 +870,8 @@
         "Prix",
         "Tarte et soupe",
         "Où goûter"
-      ]
+      ],
+      "h1": "Myrtille sauvage"
     },
     "captions": {
       "taste": "Myrtilles cueillies dans la forêt de Salla, août 2026",
@@ -1031,7 +1032,7 @@
     }
   },
   "seaBuckthorn": {
-    "title": "Argousier : la baie la plus acide de Finlande",
+    "title": "Argousier. La baie la plus acide de Finlande",
     "description": "Le goût de l'argousier, où il pousse sauvage au bord du golfe de Botnie, quand il mûrit, pourquoi on le cueille entre les épines et ce qu'on en fait.",
     "hero": {
       "eyebrow": "Guide des baies",
@@ -1049,7 +1050,8 @@
         "Vitamine C",
         "Jus et confiture",
         "Où goûter"
-      ]
+      ],
+      "h1": "Argousier"
     },
     "intro": {
       "lead": "L’argousier est une baie orange et très acide. Il pousse sur un arbuste épineux au bord de la mer.",
@@ -1206,16 +1208,17 @@
     }
   },
   "traditionalRecipes": {
-    "title": "Cuisine sâme : recettes traditionnelles de Laponie",
-    "description": "Quatre plats de la cuisine sâme : ragoût de renne bidos, pain gahkku, soupe de poisson de Sápmi et kissel aux baies. Recettes et calendrier des huit saisons.",
+    "title": "Cuisine sâme. Recettes traditionnelles de Laponie",
+    "description": "Quatre plats de la cuisine sâme. Ragoût de renne bidos, pain gahkku, soupe de poisson de Sápmi et kissel aux baies. Recettes et calendrier des huit saisons.",
     "hero": {
       "eyebrow": "Recettes",
       "title": "Cuisine",
       "titleHighlight": "sâme",
       "subtitle": "Quatre plats que les familles sâmes préparent encore. Vous trouvez ici les recettes et un peu de contexte.",
-      "imageAlt": "Un goahti enneigé, la hutte traditionnelle sami, entre les pins à Inari sous le soleil de mars",
+      "imageAlt": "Un goahti enneigé, la hutte sâme traditionnelle, entre les pins à Inari sous le soleil de mars",
       "primaryCta": "Voir les recettes",
-      "secondaryCta": "Nouvelle cuisine de Laponie"
+      "secondaryCta": "Nouvelle cuisine de Laponie",
+      "h1": "Cuisine sâme"
     },
     "intro": {
       "lead": "On prépare encore ces plats en semaine et pour les fêtes.",
@@ -1257,7 +1260,7 @@
     },
     "sapmi": {
       "kicker": "Les Sâmes",
-      "headline": "Sápmi, l'une des plus anciennes cuisines d'Europe.",
+      "headline": "Où vivent les Sâmes",
       "lead": "Les Sâmes sont un peuple autochtone. Leur région d’origine, Sápmi, se trouve dans le nord de la Finlande, de la Suède, de la Norvège et de la Russie.",
       "items": [
         {
@@ -1499,11 +1502,11 @@
       "headline": "Trois questions que l'on pose sur la cuisine samie.",
       "items": [
         {
-          "question": "Qu'est-ce que la cuisine samie ?",
+          "question": "Qu'est-ce que la cuisine sâme ?",
           "answer": "C’est la cuisine des Sâmes, dans le nord de la Finlande, de la Suède, de la Norvège et de la Russie. Les produits principaux sont le renne, le poisson, les baies et les herbes. La viande est bouillie, fumée, séchée et salée."
         },
         {
-          "question": "Que mangent les Samis aujourd'hui ?",
+          "question": "Que mangent les Sâmes aujourd'hui ?",
           "answer": "La même chose que tout le monde, et ils font leurs courses au supermarché. Dans beaucoup de familles, on mange aussi du renne, du poisson et des baies. On prépare souvent du bidos pour les fêtes."
         },
         {
@@ -1522,7 +1525,7 @@
       "cta": "Voir la recette"
     },
     "imageLabels": {
-      "gahkku": "Sur la photo : pain plat sami dans un lavvu, Sallohaure"
+      "gahkku": "Sur la photo : pain plat sâme dans un lavvu, Sallohaure"
     },
     "imageAlts": {
       "gahkku": "Sur la photo : une femme samie fait cuire du pain plat au-dessus du feu dans un lavvu, au campement sami de Sallohaure, en Laponie suédoise",
@@ -1530,8 +1533,8 @@
     }
   },
   "lohikeitto": {
-    "title": "Soupe de saumon finlandaise (lohikeitto) : recette et adresses",
-    "description": "Le lohikeitto finlandais : saumon, pommes de terre, oignon, piment de la Jamaïque, aneth, souvent crème. Version au beurre, fumet maison, adresses en Laponie.",
+    "title": "Soupe de saumon finlandaise (lohikeitto). Recette et adresses",
+    "description": "Le lohikeitto finlandais. Saumon, pommes de terre, oignon, piment de la Jamaïque, aneth, souvent crème. Version au beurre, fumet maison, adresses en Laponie.",
     "teaser": "Du saumon, des pommes de terre et de l’aneth. Trois recettes, et six restaurants qui servent cette soupe en Laponie.",
     "hero": {
       "eyebrow": "Recette",
@@ -1548,7 +1551,8 @@
         "En chiffres",
         "Où le manger",
         "Questions"
-      ]
+      ],
+      "h1": "Soupe de saumon finlandaise (lohikeitto)"
     },
     "intro": {
       "lead": "Le lohikeitto est un plat familial bien connu. En octobre 2026, une assiette coûtait 12–19,80 € dans les restaurants de Laponie.",
@@ -1811,8 +1815,8 @@
     }
   },
   "poronkaristys": {
-    "title": "Poronkäristys, l'émincé de renne de Laponie : la recette",
-    "description": "La recette finlandaise du poronkäristys : viande de renne émincée, dorée au beurre, mijotée, servie sur une purée avec des airelles. Version au four, prix.",
+    "title": "Poronkäristys, l'émincé de renne de Laponie. La recette",
+    "description": "La recette finlandaise du poronkäristys. Viande de renne émincée, dorée au beurre, mijotée, servie sur une purée avec des airelles. Version au four, prix.",
     "teaser": "Du renne en fines tranches, doré au beurre puis mijoté jusqu’à ce qu’il soit tendre. Une recette à la poêle et au four.",
     "hero": {
       "eyebrow": "Recette",
@@ -1829,7 +1833,8 @@
         "En chiffres",
         "Où le manger",
         "Questions"
-      ]
+      ],
+      "h1": "Poronkäristys"
     },
     "intro": {
       "lead": "Il vous faut seulement de la viande de renne, de la graisse, de l’eau et du sel. Autrefois, on préparait ce plat dans les camps de bûcherons et pendant le tri des rennes.",
@@ -2084,7 +2089,7 @@
   "leipajuusto": {
     "title": "Leipäjuusto, le fromage pain finlandais qui couine",
     "description": "Le leipäjuusto, fromage pain doré au four, se mange tiède avec de la confiture de mûre arctique, dans le café ou en salade. Recettes et pourquoi il couine.",
-    "teaser": "Un fromage cuit qui couine sous la dent. Quatre recettes, et comment le faire avec du lait.",
+    "teaser": "Un fromage cuit qui couine sous la dent. Quatre recettes, dont une pour faire le fromage chez vous.",
     "hero": {
       "eyebrow": "Recette",
       "title": "Leipäjuusto",
@@ -2100,7 +2105,8 @@
         "En chiffres",
         "Où le trouver",
         "Questions"
-      ]
+      ],
+      "h1": "Leipäjuusto"
     },
     "intro": {
       "lead": "On fait le fromage avec du lait, on le presse à plat et on le cuit jusqu’à ce qu’il ait des taches brunes.",
@@ -2128,7 +2134,7 @@
       "lead": "Le fromage tiède à la confiture de plaquebières, le fromage dans le café, le fromage fait maison et une salade.",
       "items": [
         {
-          "name": "Leipäjuusto tiède à la confiture de mûre arctique",
+          "name": "Leipäjuusto tiède à la confiture de plaquebières",
           "description": "On réchauffe le fromage au four dans de la crème, et on ajoute de la confiture de plaquebières.",
           "time": "20 min",
           "serves": "4",
@@ -2136,7 +2142,7 @@
           "ingredients": [
             "200 g de leipäjuusto",
             "2 dl de crème liquide entière",
-            "1 dl de confiture de mûre arctique",
+            "1 dl de confiture de plaquebières",
             "Du beurre pour le plat"
           ],
           "instructions": [
@@ -2144,10 +2150,10 @@
             "Couper le leipäjuusto en losanges ou en cubes et les disposer dans le plat.",
             "Verser la crème sur le fromage.",
             "Enfourner pour environ 15 minutes, jusqu'à ce que la crème bouillonne et que le fromage ait ramolli.",
-            "Napper le fromage chaud de confiture de mûre arctique à la cuillère et servir aussitôt."
+            "Napper le fromage chaud de confiture de plaquebières à la cuillère et servir aussitôt."
           ],
           "tip": "Si vous n’avez pas de confiture de plaquebières, prenez de la confiture d’airelles ou de myrtilles. Au micro-ondes, le fromage chauffe en trois minutes à 800 watts.",
-          "imageAlt": "Un leipäjuusto rond tacheté de brun dans un plat sombre, une part découpée et nappée de confiture de mûres arctiques"
+          "imageAlt": "Un leipäjuusto rond tacheté de brun dans un plat sombre, une part découpée et nappée de confiture de plaquebières"
         },
         {
           "name": "Leipäjuusto dans le café",
@@ -2364,7 +2370,7 @@
   },
   "modernLapland": {
     "title": "Cuisine moderne de Laponie et New Nordic",
-    "description": "Comment la Laponie est passée du buffet d’hôtel aux menus dégustation en dix ans : cinq techniques New Nordic et les assiettes de la nouvelle cuisine arctique.",
+    "description": "Comment la Laponie est passée du buffet d’hôtel aux menus dégustation en dix ans. Cinq techniques New Nordic et les assiettes de la nouvelle cuisine arctique.",
     "hero": {
       "eyebrow": "Guide",
       "title": "Cuisine moderne de Laponie",
@@ -2372,7 +2378,8 @@
       "subtitle": "Les chefs utilisent le renne, le poisson de lac, les baies et les herbes d’une nouvelle façon. Découvrez ce qu’il y a dans l’assiette et où y goûter.",
       "imageAlt": "Dessert au chocolat et baies des bois sur une assiette en céramique striée, au Kieppi Kitchen & Bar à Saariselkä, octobre 2026",
       "primaryCta": "Où manger",
-      "secondaryCta": "Voir les recettes"
+      "secondaryCta": "Voir les recettes",
+      "h1": "Cuisine moderne de Laponie et New Nordic"
     },
     "intro": {
       "lead": "Il y a aujourd’hui en Laponie de petits restaurants où le chef décide du menu. Trois choses les ont aidés à démarrer.",
@@ -2433,7 +2440,7 @@
     ],
     "techniques": {
       "kicker": "Les mots de la carte",
-      "headline": "Cinq techniques qui apparaissent sur chaque menu dégustation en Laponie.",
+      "headline": "Cinq mots que vous verrez peut-être à la carte",
       "lead": "New Nordic veut dire nouvelle cuisine nordique. Vous pouvez lire ces mots sur la carte.",
       "items": [
         {
@@ -2476,7 +2483,7 @@
     }
   },
   "foragingGuide": {
-    "title": "Cueillette en Laponie : baies et champignons",
+    "title": "Cueillette en Laponie. Baies et champignons",
     "description": "Ce qu’on peut cueillir en Laponie et quand. Calendrier des baies et des champignons, droit d’accès à la nature et cinq champignons qui peuvent être mortels.",
     "hero": {
       "eyebrow": "Guide",
@@ -2485,7 +2492,8 @@
       "subtitle": "En Finlande, tout le monde peut cueillir des baies et des champignons. Lisez d’abord ce qu’on a le droit de prendre et à quoi il faut faire attention.",
       "imageAlt": "Une main tachée de baies à côté d'un pot de myrtilles fraîchement cueillies dans une forêt finlandaise en juillet",
       "primaryCta": "Voir les sorties guidées",
-      "secondaryCta": "Voir les recettes"
+      "secondaryCta": "Voir les recettes",
+      "h1": "Cueillette en Laponie"
     },
     "intro": {
       "lead": "Cueillir des baies et des champignons est courant en Finlande. Beaucoup de gens vont en forêt chaque année.",
@@ -2563,7 +2571,7 @@
         "name": "Ortie (Urtica dioica)",
         "season": "Mai – août",
         "difficulty": "Facile",
-        "location": "Bord des cours et sol riche",
+        "location": "Sols riches et bords de clairières",
         "identification": "Feuilles dentées qui piquent la peau.",
         "tips": "Cueillez les jeunes pousses. Une fois cuites ou séchées, elles ne piquent plus.",
         "safety": "Mettez des gants. Ne cueillez pas au bord d'une route.",
@@ -2637,7 +2645,7 @@
         "Pêcher à la ligne simple ou sous la glace, avec une seule canne, dans la plupart des lacs. Si vous pêchez au leurre et que vous avez entre 18 et 69 ans, payez d’abord la redevance de gestion de la pêche.",
         "Dormir sous la tente pour une courte durée, en restant loin des maisons. Dans les parcs nationaux, seulement aux endroits indiqués.",
         "Se baigner et se laver dans les lacs et les rivières.",
-        "Se déplacer sur la glace à pied et à skis. En motoneige, il faut suivre une piste ou avoir l’autorisation du propriétaire du terrain."
+        "Se déplacer sur la glace à pied et à skis. En motoneige, il faut suivre une piste ou avoir l’autorisation du propriétaire du terrain. N’allez sur la glace que lorsqu’un guide local dit qu’elle est assez solide."
       ],
       "cannotHeadline": "C’est interdit",
       "cannot": [
@@ -2659,14 +2667,15 @@
   },
   "foodTours": {
     "title": "Tours gastronomiques en Laponie",
-    "description": "Trois tours gastronomiques en Laponie. Déjeuner chez des éleveurs de rennes à Inari, restaurants à Rovaniemi et baies à Luosto. Réservez en ligne.",
+    "description": "Trois sorties gourmandes en Laponie. Déjeuner chez des éleveurs de rennes à Inari, tournée de restaurants à Rovaniemi et cueillette de baies à Luosto.",
     "hero": {
       "eyebrow": "Guide",
       "title": "Tours gastronomiques",
       "titleHighlight": "en Laponie",
       "subtitle": "Trois sorties que vous pouvez réserver. Un déjeuner chez une famille d’éleveurs de rennes à Inari, un tour des restaurants à Rovaniemi et une cueillette de baies à Luosto.",
       "imageAlt": "Corégones blancs frits sur une purée de pommes de terre, avec des cornichons, des dés de betterave et une sauce à tremper, au Riipisen Riistaravintola à Ruka, octobre 2026",
-      "primaryCta": "Tout voir sur GetYourGuide"
+      "primaryCta": "Tout voir sur GetYourGuide",
+      "h1": "Tours gastronomiques en Laponie"
     },
     "intro": {
       "lead": "Pendant ces sorties, vous mangez de la cuisine locale et vous rencontrez des gens qui vivent en Laponie.",
@@ -2695,7 +2704,7 @@
     "checkAvailability": "Voir les dates disponibles",
     "tours": [
       {
-        "name": "Ferme de rennes sami et déjeuner",
+        "name": "Ferme de rennes sâme et déjeuner",
         "description": "Quatre heures chez une famille sâme d’éleveurs de rennes à Inari. Vous fabriquez un objet artisanal, vous nourrissez les rennes et vous mangez le déjeuner préparé par la famille.",
         "highlights": [
           "Vous fabriquez un souvenir en peau, en os et en bois de renne",
@@ -2705,7 +2714,8 @@
           "Transport depuis le village d’Inari, 8 personnes au maximum"
         ],
         "location": "Inari",
-        "season": "Toute l'année"
+        "season": "Toute l'année",
+        "duration": "4 heures"
       },
       {
         "name": "Visite gourmande de Rovaniemi",
@@ -2718,7 +2728,8 @@
           "Visite guidée en anglais"
         ],
         "location": "Rovaniemi",
-        "season": "Voir le calendrier de réservation"
+        "season": "Voir le calendrier de réservation",
+        "duration": "3 h 30"
       },
       {
         "name": "Cueillette de baies à Luosto",
@@ -2731,7 +2742,8 @@
           "Vous verrez peut-être des rennes"
         ],
         "location": "Luosto",
-        "season": "Juillet – octobre"
+        "season": "Juillet – octobre",
+        "duration": "3 heures"
       }
     ],
     "imageLabels": {
@@ -2744,8 +2756,8 @@
     }
   },
   "michelinDining": {
-    "title": "Étoiles Michelin en Finlande 2026 et où manger en Laponie",
-    "description": "Les huit restaurants étoilés de Finlande en 2026, plus les trois tables de Laponie qui valent la route : horaires, délais de réservation et quoi commander.",
+    "title": "Restaurants Michelin en Finlande et où manger en Laponie",
+    "description": "Les restaurants étoilés de Finlande et trois tables de Laponie qui valent la route. Horaires, délais de réservation et quoi commander.",
     "hero": {
       "eyebrow": "Guide",
       "title": "Restaurants Michelin",
@@ -2753,7 +2765,8 @@
       "subtitle": "La Finlande a huit restaurants étoilés au guide Michelin. Six sont à Helsinki, un à Turku et un à Porvoo. Il n’y en a aucun en Laponie, mais nous vous parlons de trois bons restaurants de la région.",
       "imageAlt": "Saumon à l'aneth dans une assiette en céramique bleue faite main, sur une table en terrasse à Kuusamo, juillet 2026",
       "primaryCta": "Voir les restaurants étoilés",
-      "secondaryCta": "Trois restaurants en Laponie"
+      "secondaryCta": "Trois restaurants en Laponie",
+      "h1": "Restaurants Michelin en Finlande"
     },
     "michelin": {
       "kicker": "Guide MICHELIN Pays nordiques 2026",
@@ -2917,7 +2930,8 @@
       "kicker": "À propos de LaplandFood",
       "headline": "À propos de LaplandFood",
       "lead": "D’où viennent les produits, ce que cuisinent les familles sâmes et où manger en Laponie. Le site fait partie du réseau LaplandVibes.",
-      "imageAlt": "Des bûches de bouleau brûlent dans un four à bois en maçonnerie, dans un chalet à Kemijärvi, octobre 2026"
+      "imageAlt": "Des bûches de bouleau brûlent dans un four à bois en maçonnerie, dans un chalet à Kemijärvi, octobre 2026",
+      "h1": "À propos de LaplandFood"
     },
     "why": {
       "headline": "Pourquoi ce site existe.",

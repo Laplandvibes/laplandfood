@@ -97,5 +97,23 @@
     "label": "Foto: ",
     "labelMany": "Fotos: ",
     "modified": "bearbeitet"
+  },
+  "ui": {
+    "onPage": "Auf dieser Seite",
+    "inShort": "Kurz gesagt",
+    "confused": "Leicht zu verwechseln mit",
+    "poisonCall": "Finnische Giftnotrufzentrale anrufen",
+    "keepAwake": "Bildschirm anlassen",
+    "awakeOn": "Der Bildschirm bleibt an",
+    "duration": "Dauer",
+    "place": "Ort",
+    "when": "Wann",
+    "booking": "Buchung",
+    "chooseSeason": "Jahreszeit wählen",
+    "now": "Jetzt",
+    "prev": "Zurück",
+    "next": "Weiter",
+    "photoCredits": "Bildnachweise",
+    "checked": "Geprüft"
   }
 }

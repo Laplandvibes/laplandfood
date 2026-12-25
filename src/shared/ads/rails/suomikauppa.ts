@@ -40,7 +40,7 @@ const suomikauppa: RailPartner = {
     sv: {
       eyebrow: 'Suomikauppa.fi',
       headline: 'Finska varor, skickade utomlands',
-      sub: 'Fazer, Fiskars, Mumin och Rento i samma order, skickat från Finland.',
+      sub: 'Fazer, Fiskars, Mumin och Rento i samma beställning, skickad från Finland.',
       from: '',
       ctaAll: 'Se hela sortimentet',
       note: 'Priserna kontrollerade {date}. Aktuellt pris visas på Suomikauppas egen sida.',
@@ -55,7 +55,7 @@ const suomikauppa: RailPartner = {
     },
     fr: {
       eyebrow: 'Suomikauppa.fi',
-      headline: 'Des produits finlandais, expédiés',
+      headline: 'Des produits finlandais expédiés à l\'étranger',
       sub: 'Fazer, Fiskars, Moomin et Rento dans une seule commande, envoyée de Finlande.',
       from: '',
       ctaAll: 'Voir tout le catalogue',
@@ -71,7 +71,7 @@ const suomikauppa: RailPartner = {
     },
     es: {
       eyebrow: 'Suomikauppa.fi',
-      headline: 'Productos finlandeses, enviados fuera',
+      headline: 'Productos finlandeses con envío al extranjero',
       sub: 'Fazer, Fiskars, Mumin y Rento en un solo pedido, enviado desde Finlandia.',
       from: '',
       ctaAll: 'Ver todo el catálogo',
@@ -104,7 +104,7 @@ const suomikauppa: RailPartner = {
     'zh-CN': {
       eyebrow: 'Suomikauppa.fi',
       headline: '芬兰商品，寄往海外',
-      sub: '法泽、Fiskars、姆明与 Rento 一单下齐，从芬兰直接寄出。',
+      sub: 'Fazer、Fiskars、姆明与 Rento 一单下齐，从芬兰直接寄出。',
       from: '',
       ctaAll: '查看全部商品',
       note: '价格核对于 {date}。最新价格以 Suomikauppa 页面为准。',
@@ -112,7 +112,7 @@ const suomikauppa: RailPartner = {
     ko: {
       eyebrow: 'Suomikauppa.fi',
       headline: '핀란드 물건을 해외로 배송',
-      sub: '파제르, 피스카스, 무민, 렌토를 한 번의 주문으로 핀란드에서 보냅니다.',
+      sub: 'Fazer, Fiskars, 무민, Rento를 한 번에 주문하면 핀란드에서 보내 드립니다.',
       from: '',
       ctaAll: '전체 상품 보기',
       note: '가격은 {date} 기준입니다. 최신 가격은 Suomikauppa 페이지에서 확인하세요.',

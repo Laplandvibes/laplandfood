@@ -6,7 +6,8 @@
     "subhead": "O que se come na Lapônia, de onde vêm os ingredientes e como fazer os pratos em casa.",
     "imageAlt": "Um prato de poronkäristys: rena em lascas finas sobre purê de batata com lingonberries e pepino em conserva",
     "ctaPrimary": "Ver receitas",
-    "ctaSecondary": "Ingredientes da Lapônia"
+    "ctaSecondary": "Ingredientes da Lapônia",
+    "h1": "Comida finlandesa da Lapônia"
   },
   "newsletter": {
     "kicker": "A newsletter do #LaplandVibes",
@@ -45,15 +46,15 @@
     ]
   },
   "home": {
-    "title": "Comida da Lapônia: como come o Norte",
-    "description": "Rena, amoras árticas, salvelino e a mesa sámi: um guia da cultura gastronômica da Lapônia finlandesa, da floresta às salas Michelin.",
+    "title": "Comida finlandesa da Lapônia, pratos típicos do extremo norte",
+    "description": "Rena, amoras árticas, salvelino e a mesa sámi. Um guia da cultura gastronômica da Lapônia finlandesa, da floresta aos restaurantes Michelin.",
     "intro": {
       "kicker": "Sobre este site",
       "headline": "A comida finlandesa, explicada.",
       "p1": "Contamos o que se come na Lapônia e por quê. Há ingredientes, receitas, restaurantes e dicas para colher frutas silvestres e cogumelos.",
       "p2Prefix": "Para",
       "p2Em": "reservar uma mesa",
-      "p2Mid": " de verdade, vá à",
+      "p2Mid": ", vá a",
       "p2DiningSuffix": ". Para as bebidas,",
       "p2BarsSuffix": ". Para a cena da madrugada,",
       "p2End": "."
@@ -162,8 +163,8 @@
     }
   },
   "localIngredients": {
-    "title": "Ingredientes da Lapônia: rena, frutas, peixe",
-    "description": "Seis ingredientes-chave da Lapônia: rena, amoras árticas, mirtilos e airelas-vermelhas, peixe de lago, cogumelos, ervas silvestres. Estações, origem e sabor.",
+    "title": "Ingredientes da Lapônia. Rena, frutas, peixe",
+    "description": "Seis ingredientes-chave da Lapônia. Rena, amoras árticas, mirtilos e lingonberries, peixe de lago, cogumelos, ervas silvestres. Estações, origem e sabor.",
     "hero": {
       "eyebrow": "Guia",
       "title": "Ingredientes",
@@ -171,7 +172,8 @@
       "subtitle": "Rena, peixe, frutas silvestres, cogumelos e ervas. Você vê quando cada um está fresco e como é usado.",
       "imageAlt": "Sopa cremosa de cogumelos coberta com cogumelos salteados, com pão, no Riipisen Riistaravintola, em Ruka, outubro de 2026",
       "primaryCta": "Frutas silvestres e cogumelos",
-      "secondaryCta": "Ver receitas"
+      "secondaryCta": "Ver receitas",
+      "h1": "Ingredientes da Lapônia"
     },
     "intro": {
       "lead": "Na Lapônia se cozinha com poucos ingredientes.",
@@ -179,7 +181,7 @@
         {
           "n": "01",
           "title": "Seis ingredientes",
-          "body": "Rena, peixe de lago, frutas silvestres, cogumelos, ervas e leite. Deles sai a maior parte dos pratos da Lapônia."
+          "body": "Rena, amora-ártica, frutas silvestres, peixe, cogumelos e ervas. Deles sai a maior parte dos pratos da Lapônia."
         },
         {
           "n": "02",
@@ -234,7 +236,7 @@
         "season": "De meados de julho ao começo de agosto",
         "description": "Fruta alaranjada que cresce em turfeiras. É colhida à mão, por isso é cara.",
         "nutritional": "Azeda, com gosto de mel",
-        "uses": "Geleia, sobremesas e licor"
+        "uses": "Geleia e sobremesas"
       }
     ],
     "labels": {
@@ -330,7 +332,7 @@
     }
   },
   "cloudberry": {
-    "title": "Amora ártica: a fruta que ninguém cultiva",
+    "title": "Amora ártica. A fruta que ninguém cultiva",
     "description": "Qual é o gosto da amora ártica, quando chega a curta temporada, por que o cultivo fracassa, quanto custa o quilo em Rovaniemi e onde prová-la na Lapônia.",
     "hero": {
       "eyebrow": "Guia de frutas silvestres",
@@ -346,9 +348,10 @@
         "Quem pode colher",
         "Cultivo",
         "Preço",
-        "Geleia e licor",
+        "Geleia e sobremesas",
         "Onde provar"
-      ]
+      ],
+      "h1": "Amora ártica"
     },
     "intro": {
       "lead": "Cada haste tem uma só fruta, que amadurece em algumas semanas.",
@@ -448,11 +451,6 @@
           "imageAlt": "Uma colherada de geleia caseira de amora ártica, com as frutas inteiras e as sementes"
         },
         {
-          "title": "Licor de amora ártica",
-          "body": "O licor de amora-ártica é doce. É bebido gelado depois da refeição ou despejado sobre o sorvete.",
-          "imageAlt": "Duas garrafas de licor de amora ártica Chymos Lakka no parapeito ensolarado de uma janela, com o mar ao fundo"
-        },
-        {
           "title": "Parfait de amora ártica",
           "body": "O parfait é uma sobremesa congelada. Em muitos restaurantes da Lapônia ele é feito com amora-ártica.",
           "imageAlt": "Sorvete com amoras árticas e um biscoito rendado em uma kuksa de madeira em Abisko, Lapônia sueca"
@@ -506,8 +504,8 @@
     }
   },
   "berries": {
-    "title": "Frutas silvestres da Finlândia: guia das quatro principais",
-    "description": "As quatro frutas silvestres que definem a comida finlandesa: o sabor, quando amadurecem, onde crescem e como colhê-las com o direito de acesso à natureza.",
+    "title": "Frutas silvestres da Finlândia. Guia das quatro principais",
+    "description": "As quatro frutas silvestres que definem a comida finlandesa. O sabor, quando amadurecem, onde crescem e como colhê-las com o direito de acesso à natureza.",
     "hero": {
       "eyebrow": "Guia de frutas silvestres",
       "title": "Frutas silvestres",
@@ -515,7 +513,8 @@
       "subtitle": "Amora-ártica, mirtilo silvestre, lingonberry e espinheiro-marítimo. Que gosto têm, quando amadurecem e onde crescem.",
       "imageAlt": "Passarelas de madeira atravessam um brejo aberto rumo a um monte descampado em Salla, com nuvens baixas acima",
       "primaryCta": "Ler o guia de colheita",
-      "secondaryCta": "Todos os ingredientes"
+      "secondaryCta": "Todos os ingredientes",
+      "h1": "Frutas silvestres da Finlândia"
     },
     "intro": {
       "lead": "As frutas amadurecem uma depois da outra, de julho a outubro.",
@@ -635,7 +634,7 @@
           "name": "Amora-ártica-rasteira",
           "latin": "Rubus arcticus",
           "when": "Julho–agosto",
-          "body": "Fruta rara e perfumada. Com ela se faz licor. Poucas vezes é encontrada na natureza."
+          "body": "Fruta rara e perfumada. Poucas vezes é encontrada na natureza."
         },
         {
           "name": "Mirtilo-do-brejo",
@@ -674,7 +673,7 @@
     }
   },
   "lingonberry": {
-    "title": "Lingonberry: a fruta silvestre do dia a dia na Finlândia",
+    "title": "Lingonberry. A fruta silvestre do dia a dia na Finlândia",
     "description": "Qual é o sabor da lingonberry, quando é a temporada finlandesa, por que ela se conserva sem açúcar, como difere do cranberry e onde comê-la na Lapônia.",
     "hero": {
       "eyebrow": "Guia de frutas silvestres",
@@ -692,7 +691,8 @@
         "Preço",
         "Geleia e frutas amassadas",
         "Onde provar"
-      ]
+      ],
+      "h1": "Lingonberry"
     },
     "intro": {
       "lead": "A lingonberry cresce em florestas secas de pinheiros em toda a Finlândia. É servida com mingau e com carne.",
@@ -852,8 +852,8 @@
     }
   },
   "bilberry": {
-    "title": "Mirtilo silvestre: o mirtilo das florestas da Finlândia",
-    "description": "Por que o mirtilo silvestre finlandês não é o cultivado: o sabor, a temporada na Lapônia, quanto os coletores recebem e como comê-lo, da torta à sopa.",
+    "title": "Mirtilo silvestre. O mirtilo das florestas da Finlândia",
+    "description": "Por que o mirtilo silvestre finlandês não é o cultivado. O sabor, a temporada na Lapônia, quanto os coletores recebem e como comê-lo, da torta à sopa.",
     "hero": {
       "eyebrow": "Guia de frutas silvestres",
       "title": "Mirtilo",
@@ -870,7 +870,8 @@
         "Preço",
         "Torta e sopa",
         "Onde provar"
-      ]
+      ],
+      "h1": "Mirtilo silvestre"
     },
     "captions": {
       "taste": "Mirtilos silvestres colhidos na floresta de Salla, agosto de 2026",
@@ -1031,7 +1032,7 @@
     }
   },
   "seaBuckthorn": {
-    "title": "Espinheiro-marítimo: a fruta mais ácida da Finlândia",
+    "title": "Espinheiro-marítimo. A fruta mais ácida da Finlândia",
     "description": "O sabor do espinheiro-marítimo, onde ele cresce silvestre no golfo de Bótnia, quando amadurece, por que é colhido entre espinhos e como se bebe e se cozinha.",
     "hero": {
       "eyebrow": "Guia de frutas silvestres",
@@ -1049,7 +1050,8 @@
         "Vitamina C",
         "Suco e geleia",
         "Onde provar"
-      ]
+      ],
+      "h1": "Espinheiro-marítimo"
     },
     "intro": {
       "lead": "O espinheiro-marítimo é uma fruta alaranjada e muito ácida. Cresce em um arbusto espinhoso à beira do mar.",
@@ -1206,8 +1208,8 @@
     }
   },
   "traditionalRecipes": {
-    "title": "Comida sámi: receitas tradicionais da Lapônia",
-    "description": "Quatro pratos da cozinha sámi: ensopado de rena bidos, pão gahkku, sopa de peixe de Sápmi e kissel de frutas. Receitas e o calendário de oito estações.",
+    "title": "Comida sámi. Receitas tradicionais da Lapônia",
+    "description": "Quatro pratos da cozinha sámi. Ensopado de rena bidos, pão gahkku, sopa de peixe de Sápmi e kissel de frutas. Receitas e o calendário de oito estações.",
     "hero": {
       "eyebrow": "Receitas",
       "title": "Comida",
@@ -1215,7 +1217,8 @@
       "subtitle": "Quatro pratos que ainda são feitos nas casas sámi. Com as receitas e um pouco de contexto.",
       "imageAlt": "Um goahti coberto de neve, a cabana tradicional sámi, entre pinheiros em Inari sob o sol de março",
       "primaryCta": "Ver receitas",
-      "secondaryCta": "Nova cozinha da Lapônia"
+      "secondaryCta": "Nova cozinha da Lapônia",
+      "h1": "Comida sámi"
     },
     "intro": {
       "lead": "Estes pratos ainda são feitos no dia a dia e nas festas.",
@@ -1257,7 +1260,7 @@
     },
     "sapmi": {
       "kicker": "Os sámis",
-      "headline": "Sápmi, uma das cozinhas mais antigas da Europa.",
+      "headline": "Onde vivem os sámi",
       "lead": "Os sámis são um povo indígena. A terra deles, Sápmi, fica no norte da Finlândia, da Suécia, da Noruega e da Rússia.",
       "items": [
         {
@@ -1378,7 +1381,7 @@
         "tradition": "Sobremesa finlandesa",
         "description": "Sopa de frutas silvestres engrossada, que pode ser servida quente ou fria.",
         "ingredients": [
-          "500 g de frutas variadas (mirtilos, airelas-vermelhas)",
+          "500 g de frutas variadas (mirtilos, lingonberries)",
           "100–150 g de açúcar a gosto",
           "3 colheres de sopa de fécula de batata",
           "1 litro de água",
@@ -1530,8 +1533,8 @@
     }
   },
   "lohikeitto": {
-    "title": "Sopa de salmão finlandesa (lohikeitto): receita e onde comer",
-    "description": "Como os finlandeses fazem o lohikeitto: salmão, batata, cebola, pimenta-da-jamaica e endro, em geral com creme. Versão clara, caldo e onde pedir na Lapônia.",
+    "title": "Sopa de salmão finlandesa (lohikeitto). Receita e onde comer",
+    "description": "Como os finlandeses fazem o lohikeitto. Salmão, batata, cebola, pimenta-da-jamaica e endro, em geral com creme. Versão clara, caldo e onde pedir na Lapônia.",
     "teaser": "Salmão, batata e endro. Três receitas e seis restaurantes na Lapônia que servem a sopa.",
     "hero": {
       "eyebrow": "Receita",
@@ -1548,7 +1551,8 @@
         "Em números",
         "Onde comer",
         "Perguntas"
-      ]
+      ],
+      "h1": "Sopa de salmão finlandesa (lohikeitto)"
     },
     "intro": {
       "lead": "O lohikeitto é comida caseira comum. Em outubro de 2026, um prato custava 12–19,80 € nos restaurantes da Lapônia.",
@@ -1811,8 +1815,8 @@
     }
   },
   "poronkaristys": {
-    "title": "Poronkäristys: carne de rena salteada, receita e onde comer",
-    "description": "Poronkäristys, comida típica da Finlândia: carne de rena em lascas finas, dourada na manteiga e servida com purê e lingonberries. Receita, forno e preços.",
+    "title": "Poronkäristys. Carne de rena salteada, receita e onde comer",
+    "description": "Poronkäristys, comida típica da Finlândia. Carne de rena em lascas finas, dourada na manteiga e servida com purê e lingonberries. Receita, forno e preços.",
     "teaser": "Carne de rena em fatias finas, salteada na manteiga e cozida em fogo baixo até ficar macia. Receita para a frigideira e o forno.",
     "hero": {
       "eyebrow": "Receita",
@@ -1829,7 +1833,8 @@
         "Em números",
         "Onde comer",
         "Perguntas"
-      ]
+      ],
+      "h1": "Poronkäristys"
     },
     "intro": {
       "lead": "Você só precisa de carne de rena, gordura, água e sal. Antigamente o prato era feito no trabalho florestal e na separação das renas.",
@@ -2082,14 +2087,14 @@
     }
   },
   "leipajuusto": {
-    "title": "Leipäjuusto: receitas do queijo finlandês que range",
-    "description": "Leipäjuusto, o queijo finlandês dourado no forno que range nos dentes: morno com geleia de amora-ártica, no café ou na salada. Quatro receitas e a origem.",
-    "teaser": "Queijo assado que range nos dentes. Quatro receitas e como fazer o queijo com leite.",
+    "title": "Leipäjuusto. Receitas do queijo finlandês que range",
+    "description": "Leipäjuusto, o queijo finlandês dourado no forno que range nos dentes. Morno com geleia de amora ártica, no café ou na salada. Quatro receitas e a origem.",
+    "teaser": "Queijo assado que range nos dentes. Quatro receitas, uma delas para fazer o queijo em casa.",
     "hero": {
       "eyebrow": "Receita",
       "title": "Leipäjuusto",
       "titleHighlight": "que range.",
-      "subtitle": "O leipäjuusto é um queijo achatado e assado que range nos dentes. Aqui estão quatro receitas e as instruções para fazer o queijo em casa.",
+      "subtitle": "O leipäjuusto é um queijo achatado e assado que range nos dentes. Aqui estão quatro receitas, uma delas para fazer o queijo em casa.",
       "imageAlt": "Um leipäjuusto recém-assado com manchas tostadas em uma assadeira em Ristijärvi, Kainuu, em agosto de 2026",
       "primaryCta": "Ver receitas",
       "secondaryCta": "Todas as receitas",
@@ -2100,7 +2105,8 @@
         "Em números",
         "Onde encontrar",
         "Perguntas"
-      ]
+      ],
+      "h1": "Leipäjuusto"
     },
     "intro": {
       "lead": "O queijo é feito de leite, prensado até ficar achatado e assado até aparecerem manchas marrons.",
@@ -2364,7 +2370,7 @@
   },
   "modernLapland": {
     "title": "Cozinha moderna da Lapônia e New Nordic",
-    "description": "Como a Lapônia foi do bufê de hotel aos menus degustação em uma década: cinco técnicas New Nordic e os estilos de prato da nova cozinha ártica.",
+    "description": "Como a Lapônia foi do bufê de hotel aos menus degustação em uma década. Cinco técnicas New Nordic e a apresentação dos pratos da nova cozinha ártica.",
     "hero": {
       "eyebrow": "Guia",
       "title": "Cozinha moderna da Lapônia",
@@ -2372,7 +2378,8 @@
       "subtitle": "Os chefs usam rena, peixe de lago, frutas silvestres e ervas de um jeito novo. Leia o que há no prato e onde provar.",
       "imageAlt": "Sobremesa de chocolate com frutas silvestres em um prato de cerâmica canelado, no Kieppi Kitchen & Bar, em Saariselkä, outubro de 2026",
       "primaryCta": "Onde comer",
-      "secondaryCta": "Ver receitas"
+      "secondaryCta": "Ver receitas",
+      "h1": "Cozinha moderna da Lapônia e New Nordic"
     },
     "intro": {
       "lead": "Na Lapônia há hoje restaurantes pequenos em que o chef decide o menu. Três coisas ajudaram no começo.",
@@ -2433,7 +2440,7 @@
     ],
     "techniques": {
       "kicker": "Palavras do cardápio",
-      "headline": "Cinco técnicas que aparecem em todo menu degustação da Lapônia.",
+      "headline": "Cinco palavras que você pode ver no cardápio",
       "lead": "New Nordic significa nova cozinha nórdica. No cardápio você pode ver estas palavras.",
       "items": [
         {
@@ -2476,7 +2483,7 @@
     }
   },
   "foragingGuide": {
-    "title": "Colheita na Lapônia: frutas e cogumelos",
+    "title": "Colheita na Lapônia. Frutas silvestres e cogumelos",
     "description": "O que se pode colher na Lapônia e quando. Calendário de frutas silvestres e cogumelos, direito de acesso à natureza e cinco cogumelos que podem ser mortais.",
     "hero": {
       "eyebrow": "Guia",
@@ -2485,7 +2492,8 @@
       "subtitle": "Na Finlândia, qualquer pessoa pode colher frutas silvestres e cogumelos. Leia primeiro o que se pode pegar e com o que é preciso ter cuidado.",
       "imageAlt": "Uma mão manchada de frutas ao lado de um pote de mirtilos recém-colhidos em uma floresta finlandesa em julho",
       "primaryCta": "Ver passeios guiados",
-      "secondaryCta": "Ver receitas"
+      "secondaryCta": "Ver receitas",
+      "h1": "Colheita de frutas silvestres e cogumelos na Lapônia"
     },
     "intro": {
       "lead": "Colher frutas silvestres e cogumelos é comum na Finlândia. Muita gente vai à floresta todo ano.",
@@ -2563,7 +2571,7 @@
         "name": "Urtiga (Urtica dioica)",
         "season": "Maio – agosto",
         "difficulty": "Fácil",
-        "location": "Bordas de quintais e solo rico em nutrientes",
+        "location": "Solos ricos e bordas de clareiras",
         "identification": "Folhas serrilhadas que queimam a pele.",
         "tips": "Colha brotos novos. Cozidos ou secos, eles não queimam mais.",
         "safety": "Use luvas. Não colha ao lado de uma estrada.",
@@ -2637,7 +2645,7 @@
         "Pescar com vara simples ou no gelo, com uma só vara, na maioria dos lagos. Se você pesca com isca artificial e tem de 18 a 69 anos, pague antes a taxa de gestão da pesca.",
         "Dormir em barraca por pouco tempo, sempre longe das casas. Nos parques nacionais, só nos locais sinalizados.",
         "Nadar e se lavar em lagos e rios.",
-        "Andar no gelo a pé e de esqui. Para a moto de neve você precisa de uma rota ou da permissão do dono do terreno."
+        "Andar no gelo a pé e de esqui. Para a moto de neve você precisa de uma rota ou da permissão do dono do terreno. Só vá para o gelo quando um guia local disser que ele aguenta."
       ],
       "cannotHeadline": "Você não pode",
       "cannot": [
@@ -2659,14 +2667,15 @@
   },
   "foodTours": {
     "title": "Tours gastronômicos na Lapônia",
-    "description": "Três tours gastronômicos na Lapônia. Almoço com uma família criadora de renas em Inari, restaurantes em Rovaniemi e frutas silvestres em Luosto. Reserve online.",
+    "description": "Três passeios gastronômicos na Lapônia. Almoço com uma família criadora de renas em Inari, restaurantes em Rovaniemi e coleta de frutas silvestres em Luosto.",
     "hero": {
       "eyebrow": "Guia",
       "title": "Tours gastronômicos",
       "titleHighlight": "na Lapônia",
       "subtitle": "Três passeios que você pode reservar. Almoço com uma família de criadores de renas em Inari, roteiro de restaurantes em Rovaniemi e colheita de frutas silvestres em Luosto.",
       "imageAlt": "Muikku frito (coregono-branco) sobre purê de batata com pepino em conserva, beterraba em cubos e um molho para mergulhar, no Riipisen Riistaravintola, em Ruka, outubro de 2026",
-      "primaryCta": "Ver tudo no GetYourGuide"
+      "primaryCta": "Ver tudo no GetYourGuide",
+      "h1": "Tours gastronômicos na Lapônia"
     },
     "intro": {
       "lead": "Nestes passeios você come comida local e conhece pessoas que moram na Lapônia.",
@@ -2695,7 +2704,7 @@
     "checkAvailability": "Ver datas livres",
     "tours": [
       {
-        "name": "Fazenda de renas sami e almoço",
+        "name": "Fazenda de renas sámi e almoço",
         "description": "Quatro horas com uma família sámi de criadores de renas em Inari. Você faz um artesanato, alimenta as renas e come um almoço preparado pela família.",
         "highlights": [
           "Você faz a sua própria lembrança com couro, osso e chifre de rena",
@@ -2705,7 +2714,8 @@
           "Transporte a partir do vilarejo de Inari, no máximo 8 pessoas"
         ],
         "location": "Inari",
-        "season": "O ano todo"
+        "season": "O ano todo",
+        "duration": "4 horas"
       },
       {
         "name": "Tour gastronômico em Rovaniemi",
@@ -2718,7 +2728,8 @@
           "Guia em inglês"
         ],
         "location": "Rovaniemi",
-        "season": "Veja o calendário de reservas"
+        "season": "Veja o calendário de reservas",
+        "duration": "3,5 horas"
       },
       {
         "name": "Colheita de frutas silvestres em Luosto",
@@ -2731,7 +2742,8 @@
           "Talvez você veja renas"
         ],
         "location": "Luosto",
-        "season": "Julho – outubro"
+        "season": "Julho – outubro",
+        "duration": "3 horas"
       }
     ],
     "imageLabels": {
@@ -2744,8 +2756,8 @@
     }
   },
   "michelinDining": {
-    "title": "Michelin na Finlândia 2026 e onde comer na Lapônia",
-    "description": "Os oito restaurantes com estrela Michelin da Finlândia em 2026, mais as três salas da Lapônia que valem a viagem: horários, prazos de reserva e o que pedir.",
+    "title": "Restaurantes Michelin na Finlândia e onde comer na Lapônia",
+    "description": "Os restaurantes com estrela Michelin da Finlândia e três da Lapônia que valem a viagem. Horários, prazos de reserva e o que pedir.",
     "hero": {
       "eyebrow": "Guia",
       "title": "Restaurantes Michelin",
@@ -2753,7 +2765,8 @@
       "subtitle": "A Finlândia tem oito restaurantes com estrela Michelin. Seis ficam em Helsinque, um em Turku e um em Porvoo. Na Lapônia não há nenhum, mas falamos de três bons restaurantes.",
       "imageAlt": "Salmão com endro em um prato de cerâmica azul feito à mão, numa mesa de terraço em Kuusamo, julho de 2026",
       "primaryCta": "Ver restaurantes estrelados",
-      "secondaryCta": "Três restaurantes na Lapônia"
+      "secondaryCta": "Três restaurantes na Lapônia",
+      "h1": "Restaurantes Michelin na Finlândia"
     },
     "michelin": {
       "kicker": "Guia MICHELIN Países Nórdicos 2026",
@@ -2917,7 +2930,8 @@
       "kicker": "Sobre o LaplandFood",
       "headline": "Sobre o LaplandFood",
       "lead": "De onde vêm os ingredientes, o que se cozinha nas casas sámi e onde comer na Lapônia. O site faz parte da rede LaplandVibes.",
-      "imageAlt": "Toras de bétula queimando em um forno a lenha de alvenaria em uma cabana em Kemijärvi, outubro de 2026"
+      "imageAlt": "Toras de bétula queimando em um forno a lenha de alvenaria em uma cabana em Kemijärvi, outubro de 2026",
+      "h1": "Sobre o LaplandFood"
     },
     "why": {
       "headline": "Por que este site existe.",

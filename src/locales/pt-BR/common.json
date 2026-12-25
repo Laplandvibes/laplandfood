@@ -96,5 +96,23 @@
     "label": "Foto: ",
     "labelMany": "Fotos: ",
     "modified": "modificada"
+  },
+  "ui": {
+    "onPage": "Nesta página",
+    "inShort": "Em resumo",
+    "confused": "Fácil de confundir com",
+    "poisonCall": "Ligar para o centro de intoxicações",
+    "keepAwake": "Manter a tela ligada",
+    "awakeOn": "A tela continua ligada",
+    "duration": "Duração",
+    "place": "Local",
+    "when": "Quando",
+    "booking": "Reserva",
+    "chooseSeason": "Escolha uma estação",
+    "now": "Agora",
+    "prev": "Anterior",
+    "next": "Próximo",
+    "photoCredits": "Créditos das fotos",
+    "checked": "Verificado"
   }
 }

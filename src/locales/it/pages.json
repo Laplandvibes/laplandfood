@@ -6,7 +6,8 @@
     "subhead": "Che cosa si mangia in Lapponia, da dove vengono gli ingredienti e come si preparano i piatti a casa.",
     "imageAlt": "Un piatto di poronkäristys: renna a scaglie su purè di patate con mirtilli rossi e cetrioli sottaceto",
     "ctaPrimary": "Vedi le ricette",
-    "ctaSecondary": "Ingredienti della Lapponia"
+    "ctaSecondary": "Ingredienti della Lapponia",
+    "h1": "Piatti tipici finlandesi"
   },
   "newsletter": {
     "kicker": "La newsletter #LaplandVibes",
@@ -45,14 +46,14 @@
     ]
   },
   "home": {
-    "title": "Cucina di Lapponia: come mangia il Nord",
-    "description": "Renna, more artiche, salmerino artico e la tavola sami: una guida alla cultura gastronomica della Lapponia finlandese, dal bosco ai ristoranti Michelin.",
+    "title": "Piatti tipici finlandesi, la cucina della Lapponia",
+    "description": "Renna, more artiche, salmerino artico e la tavola sami. Una guida alla cultura gastronomica della Lapponia finlandese, dal bosco ai ristoranti Michelin.",
     "intro": {
       "kicker": "Questo sito",
       "headline": "La cucina finlandese, spiegata.",
       "p1": "Spieghiamo che cosa si mangia in Lapponia e perché. Qui trova ingredienti, ricette, ristoranti e consigli per raccogliere bacche e funghi.",
       "p2Prefix": "Per prenotare",
-      "p2Em": "un tavolo vero",
+      "p2Em": "un tavolo",
       "p2Mid": ", vada a",
       "p2DiningSuffix": ". Per bere,",
       "p2BarsSuffix": ". Per la scena del dopo,",
@@ -155,15 +156,15 @@
           "answer": "Sì. Può raccogliere bacche e funghi nel bosco senza permesso. Mangi solo le specie che conosce con certezza, perché alcuni funghi sono mortali. Cominci con una guida."
         },
         {
-          "question": "Quando è la stagione della mora artica in Lapponia?",
+          "question": "Quando è la stagione del camemoro in Lapponia?",
           "answer": "Da metà luglio all’inizio di agosto, prima al sud che al nord. In una stessa torbiera dura solo qualche settimana."
         }
       ]
     }
   },
   "localIngredients": {
-    "title": "Ingredienti di Lapponia: renna, bacche, pesce",
-    "description": "La cucina della Lapponia in sei ingredienti: renna, more artiche, mirtilli neri e rossi, pesce di lago, funghi ed erbe selvatiche. Stagioni, origine e sapore.",
+    "title": "Ingredienti della Lapponia. Renna, bacche, pesce",
+    "description": "La cucina della Lapponia in sei ingredienti. Renna, more artiche, mirtilli neri e rossi, pesce di lago, funghi ed erbe selvatiche. Stagioni, origine e sapore.",
     "hero": {
       "eyebrow": "Guida",
       "title": "Ingredienti",
@@ -171,7 +172,8 @@
       "subtitle": "Renna, pesce, bacche, funghi ed erbe. Qui vede quando ciascuno è fresco e come si usa.",
       "imageAlt": "Zuppa cremosa di funghi guarnita con funghi saltati e servita con pane, al Riipisen Riistaravintola di Ruka, ottobre 2026",
       "primaryCta": "Bacche e funghi",
-      "secondaryCta": "Vedi le ricette"
+      "secondaryCta": "Vedi le ricette",
+      "h1": "Ingredienti della Lapponia"
     },
     "intro": {
       "lead": "In Lapponia si cucina con pochi ingredienti.",
@@ -179,7 +181,7 @@
         {
           "n": "01",
           "title": "Sei ingredienti",
-          "body": "Renna, pesce di lago, bacche, funghi, erbe e latte. Con questi si fa la maggior parte dei piatti della Lapponia."
+          "body": "Renna, camemori, bacche di bosco, pesce, funghi ed erbe. Con questi si fa la maggior parte dei piatti della Lapponia."
         },
         {
           "n": "02",
@@ -234,7 +236,7 @@
         "season": "Da metà luglio a inizio agosto",
         "description": "Una bacca arancione che cresce nelle torbiere. Si raccoglie a mano, quindi è cara.",
         "nutritional": "Acidulo, con sapore di miele",
-        "uses": "Confettura, dessert e liquore"
+        "uses": "Confettura e dessert"
       }
     ],
     "labels": {
@@ -264,7 +266,7 @@
     "cloudberryDeep": {
       "kicker": "Camemoro",
       "headline": "La bacca che nessuno riesce a coltivare.",
-      "imageAlt": "Vaschette di more artiche fresche in vendita nella piazza del mercato di Helsinki sotto un cartello scritto a mano: more artiche fresche della Lapponia",
+      "imageAlt": "Vaschette di camemori freschi in vendita nella piazza del mercato di Helsinki sotto un cartello scritto a mano, camemori freschi della Lapponia",
       "p1": "Il camemoro in sami settentrionale si chiama <em>luomi</em>. Cresce nelle torbiere di Finlandia, Svezia, Norvegia, Russia e Nord America. Il posto migliore è una torbiera aperta dove c’è acqua.",
       "p2": "Si è provato a coltivare il camemoro, ma è difficile. Solo una parte delle piante fa bacche, e il gelo spesso distrugge i fiori. Per questo quasi tutti i camemori si raccolgono in natura.",
       "p3": "Il camemoro è caro perché si raccoglie una bacca alla volta. A ottobre 2026 in Finlandia si chiedevano circa 20–25 € al chilo. Negli anni cattivi il prezzo sale.",
@@ -330,14 +332,14 @@
     }
   },
   "cloudberry": {
-    "title": "Mora artica: la bacca che nessuno coltiva",
+    "title": "Camemoro (mora artica). La bacca che nessuno coltiva",
     "description": "Che sapore ha la mora artica, quando arriva la breve stagione, perché la coltivazione fallisce, quanto costa al chilo a Rovaniemi e dove assaggiarla.",
     "hero": {
       "eyebrow": "Guida alle bacche",
       "title": "Camemoro",
       "titleHighlight": "(mora artica)",
       "subtitle": "Che sapore ha il camemoro, quando matura e dove si trova.",
-      "imageAlt": "More artiche mature di colore arancione tra le piante basse di una torbiera",
+      "imageAlt": "Camemori maturi di colore arancione tra le piante basse di una torbiera",
       "primaryCta": "Leggi la guida alla raccolta",
       "secondaryCta": "Vedi tutti gli ingredienti",
       "pills": [
@@ -346,9 +348,10 @@
         "Chi può raccogliere",
         "Coltivazione",
         "Prezzo",
-        "Confettura e liquore",
+        "Confettura e dessert",
         "Dove assaggiare"
-      ]
+      ],
+      "h1": "Camemoro (mora artica)"
     },
     "intro": {
       "lead": "Ogni stelo porta una sola bacca, che matura in qualche settimana.",
@@ -373,7 +376,7 @@
     "taste": {
       "kicker": "Sapore",
       "headline": "Che sapore ha la mora artica?",
-      "imageAlt": "Una mora artica che passa dal rosso all'ambra sulla pianta nella Riserva naturale integrale di Kevo, Utsjoki",
+      "imageAlt": "Un camemoro che passa dal rosso all'ambra sulla pianta nella Riserva naturale integrale di Kevo, Utsjoki",
       "answer": "Un camemoro maturo è morbido. Prima ha un sapore acidulo e poi di miele, un po’ come l’albicocca. Ha semi grandi, e si mangiano anche quelli.",
       "p2": "Una bacca rossa e dura è acerba. Quella matura è arancione e si stacca facilmente.",
       "p3": "In Lapponia i camemori si mangiano con il <em>leipäjuusto</em> caldo, un formaggio al forno, o con il gelato."
@@ -411,7 +414,7 @@
     "whyWild": {
       "kicker": "Coltivazione",
       "headline": "Perché nessuno riesce a coltivarla.",
-      "imageAlt": "Fiori bianchi di mora artica su una torbiera aperta all'inizio di giugno, la fase sensibile al gelo che decide il raccolto",
+      "imageAlt": "Fiori bianchi di camemoro su una torbiera aperta all'inizio di giugno, la fase sensibile al gelo che decide il raccolto",
       "p1": "Il camemoro ha piante femminili e piante maschili. Solo quelle femminili fanno bacche.",
       "p2": "La pianta cresce lentamente e ha bisogno di una torbiera umida e acida. È difficile ricrearla in un campo.",
       "p3": "In Finlandia e in Norvegia si sono provate nuove varietà, ma i raccolti sono stati scarsi.",
@@ -443,19 +446,14 @@
       "lead": "La maggior parte delle bacche si congela o si cuoce per farne confettura.",
       "items": [
         {
-          "title": "Confettura di mora artica",
+          "title": "Confettura di camemori",
           "body": "Nella confettura ci sono bacche intere con i semi. La mangi con leipäjuusto, gelato o crêpe. È anche un buon regalo da portare a casa.",
-          "imageAlt": "Un cucchiaio di confettura fatta in casa di more artiche, con le bacche intere e i semi"
+          "imageAlt": "Un cucchiaio di confettura fatta in casa di camemori, con le bacche intere e i semi"
         },
         {
-          "title": "Liquore di mora artica",
-          "body": "Il liquore di camemoro è dolce. Si beve freddo dopo il pasto o si versa sul gelato.",
-          "imageAlt": "Due bottiglie di liquore di mora artica Chymos Lakka su un davanzale soleggiato, con il mare sullo sfondo"
-        },
-        {
-          "title": "Parfait alla mora artica",
+          "title": "Parfait al camemoro",
           "body": "Il parfait è un dessert ghiacciato. In molti ristoranti della Lapponia si fa con i camemori.",
-          "imageAlt": "Gelato con more artiche e una tegolina in una kuksa di legno ad Abisko, Lapponia svedese"
+          "imageAlt": "Gelato con camemori e una tegolina in una kuksa di legno ad Abisko, Lapponia svedese"
         }
       ]
     },
@@ -506,8 +504,8 @@
     }
   },
   "berries": {
-    "title": "Bacche finlandesi: mora artica, mirtilli e olivello spinoso",
-    "description": "Le quattro bacche selvatiche che definiscono la cucina finlandese: sapore, stagione, dove crescono e come raccoglierle con il diritto di accesso alla natura.",
+    "title": "Bacche finlandesi. Mora artica, mirtilli e olivello spinoso",
+    "description": "Le quattro bacche selvatiche che definiscono la cucina finlandese. Sapore, stagione, dove crescono e come raccoglierle con il diritto di accesso alla natura.",
     "hero": {
       "eyebrow": "Guida alle bacche",
       "title": "Bacche",
@@ -515,7 +513,8 @@
       "subtitle": "Camemoro, mirtillo nero, mirtillo rosso e olivello spinoso. Che sapore hanno, quando maturano e dove crescono.",
       "imageAlt": "Passerelle di legno che attraversano una torbiera aperta verso un fjäll spoglio a Salla, con nuvole basse sopra",
       "primaryCta": "Leggi la guida alla raccolta",
-      "secondaryCta": "Vedi tutti gli ingredienti"
+      "secondaryCta": "Vedi tutti gli ingredienti",
+      "h1": "Bacche finlandesi"
     },
     "intro": {
       "lead": "Le bacche maturano una dopo l’altra, da luglio a ottobre.",
@@ -543,12 +542,12 @@
       "lead": "Ogni bacca ha la sua pagina.",
       "cards": [
         {
-          "name": "Mora artica",
+          "name": "Camemoro",
           "latin": "Rubus chamaemorus",
           "season": "Da metà luglio a metà agosto",
           "body": "Una bacca arancione delle torbiere. La sua stagione è breve.",
           "cta": "Scopri il camemoro",
-          "imageAlt": "Una mora artica matura color ambra sulla sua pianta tra i muschi della torbiera"
+          "imageAlt": "Un camemoro maturo color ambra sulla sua pianta tra i muschi della torbiera"
         },
         {
           "name": "Mirtillo nero",
@@ -582,7 +581,7 @@
       "items": [
         {
           "period": "Luglio",
-          "title": "Mora artica",
+          "title": "Camemoro",
           "body": "Il camemoro matura nelle torbiere da metà luglio."
         },
         {
@@ -635,7 +634,7 @@
           "name": "Rovo artico",
           "latin": "Rubus arcticus",
           "when": "Luglio–agosto",
-          "body": "Una bacca rara e profumata. Se ne fa liquore. In natura si trova di rado."
+          "body": "Una bacca rara e profumata. In natura si trova di rado."
         },
         {
           "name": "Mirtillo di palude",
@@ -674,7 +673,7 @@
     }
   },
   "lingonberry": {
-    "title": "Mirtillo rosso: la bacca selvatica di tutti i giorni in Finlandia",
+    "title": "Mirtillo rosso. La bacca selvatica quotidiana in Finlandia",
     "description": "Che sapore ha il mirtillo rosso, quando matura, perché si conserva senza zucchero, in cosa differisce dal cranberry e dove mangiarlo in Lapponia.",
     "hero": {
       "eyebrow": "Guida alle bacche",
@@ -692,7 +691,8 @@
         "Prezzo",
         "Confettura e bacche schiacciate",
         "Dove assaggiare"
-      ]
+      ],
+      "h1": "Mirtillo rosso"
     },
     "intro": {
       "lead": "Il mirtillo rosso cresce nelle pinete asciutte di tutta la Finlandia. Si mangia con il porridge e con la carne.",
@@ -852,8 +852,8 @@
     }
   },
   "bilberry": {
-    "title": "Mirtillo nero: il mirtillo selvatico della Finlandia",
-    "description": "Perché il mirtillo nero finlandese non è quello coltivato: sapore, stagione in Lapponia, guadagni dei raccoglitori e come mangiarlo, dalla torta alla zuppa.",
+    "title": "Mirtillo nero. Il mirtillo selvatico della Finlandia",
+    "description": "Perché il mirtillo nero finlandese non è quello coltivato. Sapore, stagione in Lapponia, guadagni dei raccoglitori e come mangiarlo, dalla torta alla zuppa.",
     "hero": {
       "eyebrow": "Guida alle bacche",
       "title": "Mirtillo",
@@ -870,7 +870,8 @@
         "Prezzo",
         "Torta e zuppa",
         "Dove assaggiare"
-      ]
+      ],
+      "h1": "Mirtillo nero"
     },
     "captions": {
       "taste": "Mirtilli neri raccolti nel bosco di Salla, agosto 2026",
@@ -1031,7 +1032,7 @@
     }
   },
   "seaBuckthorn": {
-    "title": "Olivello spinoso: la bacca più acida della Finlandia",
+    "title": "Olivello spinoso. La bacca più acida della Finlandia",
     "description": "Che sapore ha l'olivello spinoso, dove cresce spontaneo lungo il golfo di Botnia, quando matura, perché si raccoglie tra le spine e come si beve e si cucina.",
     "hero": {
       "eyebrow": "Guida alle bacche",
@@ -1049,7 +1050,8 @@
         "Vitamina C",
         "Succo e confettura",
         "Dove assaggiare"
-      ]
+      ],
+      "h1": "Olivello spinoso"
     },
     "intro": {
       "lead": "L’olivello spinoso è una bacca arancione molto acida. Cresce su un arbusto spinoso in riva al mare.",
@@ -1206,8 +1208,8 @@
     }
   },
   "traditionalRecipes": {
-    "title": "Cucina sami: ricette tradizionali di Lapponia",
-    "description": "Quattro piatti della cucina sami: stufato di renna bidos, pane gahkku, zuppa di pesce di Sápmi e kissel di bacche. Ricette e il calendario delle otto stagioni.",
+    "title": "Cucina sami. Ricette tradizionali della Lapponia",
+    "description": "Quattro piatti della cucina sami. Stufato di renna bidos, pane gahkku, zuppa di pesce di Sápmi e kissel di bacche. Ricette e il calendario delle otto stagioni.",
     "hero": {
       "eyebrow": "Ricette",
       "title": "Cucina",
@@ -1215,7 +1217,8 @@
       "subtitle": "Quattro piatti che le famiglie sami preparano ancora. Qui trova le ricette e un po’ di contesto.",
       "imageAlt": "Un goahti innevato, la tradizionale capanna sami, tra i pini a Inari nel sole di marzo",
       "primaryCta": "Vedi le ricette",
-      "secondaryCta": "Nuova cucina della Lapponia"
+      "secondaryCta": "Nuova cucina della Lapponia",
+      "h1": "Cucina sami"
     },
     "intro": {
       "lead": "Questi piatti si preparano ancora, nei giorni normali e nelle feste.",
@@ -1257,7 +1260,7 @@
     },
     "sapmi": {
       "kicker": "I sami",
-      "headline": "Sápmi, una delle cucine più antiche d'Europa.",
+      "headline": "Dove vivono i sami",
       "lead": "I sami sono un popolo indigeno. La loro terra, Sápmi, si trova nel nord di Finlandia, Svezia, Norvegia e Russia.",
       "items": [
         {
@@ -1530,8 +1533,8 @@
     }
   },
   "lohikeitto": {
-    "title": "Zuppa di salmone finlandese (lohikeitto): ricetta e ristoranti",
-    "description": "Il lohikeitto finlandese: salmone, patate, cipolla, pimento, aneto e di solito panna. Versione limpida al burro, brodo casalingo e dove ordinarlo in Lapponia.",
+    "title": "Zuppa di salmone finlandese (lohikeitto). Ricetta e ristoranti",
+    "description": "Il lohikeitto finlandese. Salmone, patate, cipolla, pimento, aneto e di solito panna. Versione limpida al burro, brodo casalingo e dove ordinarlo in Lapponia.",
     "teaser": "Salmone, patate e aneto. Tre ricette e sei ristoranti che servono la zuppa in Lapponia.",
     "hero": {
       "eyebrow": "Ricetta",
@@ -1548,7 +1551,8 @@
         "In cifre",
         "Dove mangiarlo",
         "Domande"
-      ]
+      ],
+      "h1": "Zuppa di salmone finlandese (lohikeitto)"
     },
     "intro": {
       "lead": "Il lohikeitto è un piatto di casa che tutti conoscono. A ottobre 2026 un piatto costava 12–19,80 € nei ristoranti della Lapponia.",
@@ -1811,8 +1815,8 @@
     }
   },
   "poronkaristys": {
-    "title": "Poronkäristys, carne di renna della Lapponia: la ricetta",
-    "description": "Il poronkäristys, piatto tipico finlandese: renna tagliata sottile, rosolata nel burro, con purè e mirtilli rossi. Ricetta, versione al forno e prezzi.",
+    "title": "Poronkäristys, carne di renna della Lapponia. La ricetta",
+    "description": "Il poronkäristys, piatto tipico finlandese. Renna tagliata sottile, rosolata nel burro, con purè e mirtilli rossi. Ricetta, versione al forno e prezzi.",
     "teaser": "Renna a fettine sottili, rosolata nel burro e poi cotta piano finché è tenera. Una ricetta per la padella e per il forno.",
     "hero": {
       "eyebrow": "Ricetta",
@@ -1829,7 +1833,8 @@
         "In cifre",
         "Dove mangiarlo",
         "Domande"
-      ]
+      ],
+      "h1": "Poronkäristys"
     },
     "intro": {
       "lead": "Servono solo carne di renna, grasso, acqua e sale. Un tempo si preparava nei campi dei boscaioli e durante la separazione delle renne.",
@@ -2082,9 +2087,9 @@
     }
   },
   "leipajuusto": {
-    "title": "Leipäjuusto: il formaggio finlandese che cigola",
-    "description": "Il leipäjuusto è il formaggio finlandese al forno che cigola sotto i denti: caldo con confettura di mora artica, nel caffè o in insalata. Quattro ricette.",
-    "teaser": "Un formaggio al forno che cigola sotto i denti. Quattro ricette e come farlo dal latte.",
+    "title": "Leipäjuusto. Il formaggio finlandese che cigola",
+    "description": "Il leipäjuusto è il formaggio finlandese al forno che cigola sotto i denti. Caldo con confettura di mora artica, nel caffè o in insalata. Quattro ricette.",
+    "teaser": "Un formaggio al forno che cigola sotto i denti. Quattro ricette, una delle quali per farlo in casa.",
     "hero": {
       "eyebrow": "Ricetta",
       "title": "Leipäjuusto",
@@ -2100,7 +2105,8 @@
         "In cifre",
         "Dove trovarlo",
         "Domande"
-      ]
+      ],
+      "h1": "Leipäjuusto"
     },
     "intro": {
       "lead": "Il formaggio si fa con il latte, si pressa fino a renderlo piatto e si cuoce finché ha macchie marroni in superficie.",
@@ -2128,7 +2134,7 @@
       "lead": "Il formaggio caldo con la confettura di camemori, il formaggio nel caffè, il formaggio fatto in casa e un’insalata.",
       "items": [
         {
-          "name": "Leipäjuusto caldo con confettura di mora artica",
+          "name": "Leipäjuusto caldo con confettura di camemori",
           "description": "Il formaggio si scalda in forno nella panna, e sopra si mette la confettura di camemori.",
           "time": "20 min",
           "serves": "4",
@@ -2136,7 +2142,7 @@
           "ingredients": [
             "200 g di leipäjuusto",
             "2 dl di panna da montare",
-            "1 dl di confettura di mora artica",
+            "1 dl di confettura di camemori",
             "Burro per la pirofila"
           ],
           "instructions": [
@@ -2144,10 +2150,10 @@
             "Tagli il leipäjuusto a rombi o a cubetti e li disponga nella pirofila.",
             "Versi la panna sul formaggio.",
             "Cuocia in forno per circa 15 minuti, finché la panna sobbolle e il formaggio si è ammorbidito.",
-            "Distribuisca la confettura di mora artica sul formaggio caldo e serva subito."
+            "Distribuisca la confettura di camemori sul formaggio caldo e serva subito."
           ],
           "tip": "Se non ha la confettura di camemori, usi quella di mirtilli rossi o di mirtilli neri. Nel microonde il formaggio si scalda in tre minuti a 800 watt.",
-          "imageAlt": "Un leipäjuusto rotondo con macchie dorate in un piatto scuro, con una fetta tagliata e coperta di confettura di more artiche"
+          "imageAlt": "Un leipäjuusto rotondo con macchie dorate in un piatto scuro, con una fetta tagliata e coperta di confettura di camemori"
         },
         {
           "name": "Leipäjuusto nel caffè",
@@ -2363,8 +2369,8 @@
     }
   },
   "modernLapland": {
-    "title": "Cucina moderna di Lapponia e New Nordic",
-    "description": "Come la Lapponia è passata dal buffet d’albergo ai menu degustazione in dieci anni: cinque tecniche New Nordic e i piatti della nuova cucina artica.",
+    "title": "Cucina moderna della Lapponia e New Nordic",
+    "description": "Come la Lapponia è passata dal buffet d’albergo ai menu degustazione in dieci anni. Cinque tecniche New Nordic e i piatti della nuova cucina artica.",
     "hero": {
       "eyebrow": "Guida",
       "title": "Cucina moderna della Lapponia",
@@ -2372,7 +2378,8 @@
       "subtitle": "Gli chef usano renna, pesce di lago, bacche ed erbe in modo nuovo. Scopra che cosa c’è nel piatto e dove assaggiarlo.",
       "imageAlt": "Dessert al cioccolato con frutti di bosco su un piatto in ceramica scanalato, al Kieppi Kitchen & Bar di Saariselkä, ottobre 2026",
       "primaryCta": "Dove mangiare",
-      "secondaryCta": "Vedi le ricette"
+      "secondaryCta": "Vedi le ricette",
+      "h1": "Cucina moderna della Lapponia e New Nordic"
     },
     "intro": {
       "lead": "In Lapponia oggi ci sono piccoli ristoranti in cui è lo chef a decidere il menu. Tre cose li hanno aiutati a partire.",
@@ -2433,7 +2440,7 @@
     ],
     "techniques": {
       "kicker": "Le parole del menu",
-      "headline": "Cinque tecniche che compaiono su ogni menù degustazione in Lapponia.",
+      "headline": "Cinque parole che può trovare nel menù",
       "lead": "New Nordic significa nuova cucina nordica. Nel menu può trovare queste parole.",
       "items": [
         {
@@ -2476,7 +2483,7 @@
     }
   },
   "foragingGuide": {
-    "title": "Raccolta in Lapponia: bacche e funghi",
+    "title": "Raccolta in Lapponia. Bacche e funghi",
     "description": "Che cosa si può raccogliere in Lapponia e quando. Calendario di bacche e funghi, diritto di accesso alla natura e cinque funghi che possono essere mortali.",
     "hero": {
       "eyebrow": "Guida",
@@ -2485,7 +2492,8 @@
       "subtitle": "In Finlandia chiunque può raccogliere bacche e funghi. Prima si informi su che cosa si può prendere e a che cosa bisogna fare attenzione.",
       "imageAlt": "Una mano macchiata di bacche accanto a un barattolo di mirtilli appena raccolti in un bosco finlandese a luglio",
       "primaryCta": "Vedi le escursioni guidate",
-      "secondaryCta": "Vedi le ricette"
+      "secondaryCta": "Vedi le ricette",
+      "h1": "Raccolta di bacche e funghi in Lapponia"
     },
     "intro": {
       "lead": "In Finlandia raccogliere bacche e funghi è normale. Molti vanno nel bosco ogni anno.",
@@ -2563,7 +2571,7 @@
         "name": "Ortica (Urtica dioica)",
         "season": "Maggio – agosto",
         "difficulty": "Facile",
-        "location": "Bordi dei cortili e terreno ricco di nutrienti",
+        "location": "Terreni ricchi e margini delle radure",
         "identification": "Foglie seghettate che bruciano la pelle.",
         "tips": "Raccolga i germogli giovani. Una volta cotti o essiccati, non bruciano più.",
         "safety": "Usi i guanti. Non raccolga accanto a una strada.",
@@ -2637,7 +2645,7 @@
         "Pescare con canna semplice o sul ghiaccio, con una sola canna, nella maggior parte dei laghi. Se pesca con esca artificiale e ha 18–69 anni, prima paghi il contributo per la gestione della pesca.",
         "Dormire in tenda per poco tempo, restando lontano dalle case. Nei parchi nazionali solo nei posti segnalati.",
         "Nuotare e lavarsi nei laghi e nei fiumi.",
-        "Muoversi sul ghiaccio a piedi e con gli sci. Per la motoslitta serve una pista o il permesso del proprietario del terreno."
+        "Muoversi sul ghiaccio a piedi e con gli sci. Per la motoslitta serve una pista o il permesso del proprietario del terreno. Vada sul ghiaccio solo quando una guida locale dice che regge."
       ],
       "cannotHeadline": "È vietato",
       "cannot": [
@@ -2659,14 +2667,15 @@
   },
   "foodTours": {
     "title": "Tour gastronomici in Lapponia",
-    "description": "Tre tour gastronomici in Lapponia. Pranzo con una famiglia di allevatori di renne a Inari, ristoranti a Rovaniemi e bacche a Luosto. Prenoti online.",
+    "description": "Tre tour gastronomici in Lapponia. Pranzo da una famiglia di allevatori di renne a Inari, giro di ristoranti a Rovaniemi e raccolta di bacche a Luosto.",
     "hero": {
       "eyebrow": "Guida",
       "title": "Tour gastronomici",
       "titleHighlight": "in Lapponia",
       "subtitle": "Tre escursioni che può prenotare. Un pranzo con una famiglia di allevatori di renne a Inari, un giro dei ristoranti a Rovaniemi e una raccolta di bacche a Luosto.",
       "imageAlt": "Coregoni bianchi fritti su purè di patate con cetriolo sottaceto, barbabietola a cubetti e una salsa da intingere, al Riipisen Riistaravintola di Ruka, ottobre 2026",
-      "primaryCta": "Vedi tutto su GetYourGuide"
+      "primaryCta": "Vedi tutto su GetYourGuide",
+      "h1": "Tour gastronomici in Lapponia"
     },
     "intro": {
       "lead": "In queste escursioni mangia cibo locale e incontra persone che vivono in Lapponia.",
@@ -2705,7 +2714,8 @@
           "Trasporto dal villaggio di Inari, 8 persone al massimo"
         ],
         "location": "Inari",
-        "season": "Tutto l'anno"
+        "season": "Tutto l'anno",
+        "duration": "4 ore"
       },
       {
         "name": "Food tour a Rovaniemi",
@@ -2718,7 +2728,8 @@
           "Guida in inglese"
         ],
         "location": "Rovaniemi",
-        "season": "Consulti il calendario delle prenotazioni"
+        "season": "Consulti il calendario delle prenotazioni",
+        "duration": "3,5 ore"
       },
       {
         "name": "Raccolta di bacche a Luosto",
@@ -2731,7 +2742,8 @@
           "Forse incontrerà delle renne"
         ],
         "location": "Luosto",
-        "season": "Luglio – ottobre"
+        "season": "Luglio – ottobre",
+        "duration": "3 ore"
       }
     ],
     "imageLabels": {
@@ -2744,8 +2756,8 @@
     }
   },
   "michelinDining": {
-    "title": "Michelin in Finlandia 2026 e dove mangiare in Lapponia",
-    "description": "Gli otto ristoranti stellati Michelin della Finlandia nel 2026 e i tre della Lapponia che meritano il viaggio: orari, tempi di prenotazione e cosa ordinare.",
+    "title": "Ristoranti Michelin in Finlandia e dove mangiare in Lapponia",
+    "description": "I ristoranti stellati Michelin della Finlandia e tre della Lapponia che meritano il viaggio. Orari, tempi di prenotazione e cosa ordinare.",
     "hero": {
       "eyebrow": "Guida",
       "title": "Ristoranti Michelin",
@@ -2753,7 +2765,8 @@
       "subtitle": "In Finlandia ci sono otto ristoranti con stella Michelin. Sei sono a Helsinki, uno a Turku e uno a Porvoo. In Lapponia non ce n’è nessuno, ma Le parliamo di tre buoni ristoranti della regione.",
       "imageAlt": "Salmone all'aneto su un piatto in ceramica blu fatto a mano, su un tavolo in terrazza a Kuusamo, luglio 2026",
       "primaryCta": "Vedi i ristoranti stellati",
-      "secondaryCta": "Tre ristoranti in Lapponia"
+      "secondaryCta": "Tre ristoranti in Lapponia",
+      "h1": "Ristoranti Michelin in Finlandia"
     },
     "michelin": {
       "kicker": "Guida MICHELIN Paesi Nordici 2026",
@@ -2887,7 +2900,7 @@
           "body": "Un menu di molte portate può durare due o tre ore. Non prenda altri impegni per la stessa sera."
         },
         {
-          "label": "Chieda il prezzo delle bevande",
+          "label": "Per le bevande chieda il prezzo",
           "body": "Con il menu può ordinare anche le bevande. Possono costare molto, quindi chieda il prezzo quando prenota. Chieda anche quelle analcoliche."
         },
         {
@@ -2917,7 +2930,8 @@
       "kicker": "Chi siamo",
       "headline": "Chi è LaplandFood",
       "lead": "Da dove vengono gli ingredienti, che cosa cucinano le famiglie sami e dove mangiare in Lapponia. Il sito fa parte della rete LaplandVibes.",
-      "imageAlt": "Ceppi di betulla che bruciano in un forno a legna in muratura in uno chalet a Kemijärvi, ottobre 2026"
+      "imageAlt": "Ceppi di betulla che bruciano in un forno a legna in muratura in uno chalet a Kemijärvi, ottobre 2026",
+      "h1": "Chi è LaplandFood"
     },
     "why": {
       "headline": "Perché esiste questo sito.",

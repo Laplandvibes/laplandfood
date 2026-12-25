@@ -96,5 +96,23 @@
     "label": "Kuva: ",
     "labelMany": "Kuvat: ",
     "modified": "muokattu"
+  },
+  "ui": {
+    "onPage": "Tällä sivulla",
+    "inShort": "Lyhyesti",
+    "confused": "Mihin sekoittuu",
+    "poisonCall": "Soita Myrkytystietokeskukseen",
+    "keepAwake": "Pidä näyttö päällä",
+    "awakeOn": "Näyttö pysyy päällä",
+    "duration": "Kesto",
+    "place": "Paikka",
+    "when": "Milloin",
+    "booking": "Varaus",
+    "chooseSeason": "Valitse vuodenaika",
+    "now": "Nyt",
+    "prev": "Edellinen",
+    "next": "Seuraava",
+    "photoCredits": "Kuvien tekijät",
+    "checked": "Tarkistettu"
   }
 }

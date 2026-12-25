@@ -96,5 +96,23 @@
     "label": "写真：",
     "labelMany": "写真：",
     "modified": "加工あり"
+  },
+  "ui": {
+    "onPage": "このページの内容",
+    "inShort": "要点",
+    "confused": "間違えやすい植物",
+    "poisonCall": "中毒情報センターに電話する",
+    "keepAwake": "画面をつけたままにする",
+    "awakeOn": "画面はついたままです",
+    "duration": "所要時間",
+    "place": "場所",
+    "when": "時期",
+    "booking": "予約",
+    "chooseSeason": "季節を選ぶ",
+    "now": "いま",
+    "prev": "前へ",
+    "next": "次へ",
+    "photoCredits": "写真のクレジット",
+    "checked": "確認日"
   }
 }

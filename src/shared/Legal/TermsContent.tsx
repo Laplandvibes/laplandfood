@@ -1541,8 +1541,8 @@ export default function TermsContent({
   );
 
   return (
-    <main className="pt-16 bg-deep-night min-h-screen">
-      <div className="max-w-3xl mx-auto px-4 py-20 sm:py-28">
+    <main className="min-h-screen bg-deep-night pt-24 pb-20">
+      <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
         <p className="text-vibe-pink text-sm font-semibold tracking-[0.2em] uppercase mb-4">{t.kicker}</p>
         <h1 className="font-heading font-semibold text-4xl sm:text-5xl text-snow tracking-wide leading-tight mb-6">{t.h1}</h1>
         <Erotinrivi className="text-snow/75 text-sm mb-12" osat={erotinOsat(lastUpdatedOverride ?? t.lastUpdated)} />

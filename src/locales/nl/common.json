@@ -96,5 +96,23 @@
     "label": "Foto: ",
     "labelMany": "Foto's: ",
     "modified": "bewerkt"
+  },
+  "ui": {
+    "onPage": "Op deze pagina",
+    "inShort": "In het kort",
+    "confused": "Lijkt sterk op",
+    "poisonCall": "Bel het Finse antigifcentrum",
+    "keepAwake": "Scherm aan laten",
+    "awakeOn": "Het scherm blijft aan",
+    "duration": "Duur",
+    "place": "Plaats",
+    "when": "Wanneer",
+    "booking": "Reservering",
+    "chooseSeason": "Kies een seizoen",
+    "now": "Nu",
+    "prev": "Vorige",
+    "next": "Volgende",
+    "photoCredits": "Fotocredits",
+    "checked": "Gecontroleerd"
   }
 }

@@ -259,7 +259,7 @@ export function ScandinavianOutdoorKortti({
           <p className="lvm-pieni">
             {fresh
               ? `Hinnat Scandinavian Outdoorin tuotetiedoista ${lukupaiva(fetchedAt, 'fi')}. Saamme palkkion ostosta linkin kautta.`
-              : 'Ajantasainen hinta ja koot näkyvät Scandinavian Outdoorin sivulla. Saamme palkkion ostosta linkin kautta.'}
+              : 'Ajantasainen hinta ja koot näkyvät Scandinavian Outdoorin sivulla. Saamme palkkion, jos ostat linkin kautta.'}
           </p>
         </div>
       </div>

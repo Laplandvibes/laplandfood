@@ -6,7 +6,8 @@
     "subhead": "Qué se come en Laponia, de dónde vienen los ingredientes y cómo preparar los platos en casa.",
     "imageAlt": "Un plato de poronkäristys: reno en láminas finas sobre puré de patatas con arándanos rojos y pepinillos",
     "ctaPrimary": "Ver recetas",
-    "ctaSecondary": "Ingredientes de Laponia"
+    "ctaSecondary": "Ingredientes de Laponia",
+    "h1": "Comida finlandesa de Laponia"
   },
   "newsletter": {
     "kicker": "El boletín de #LaplandVibes",
@@ -45,15 +46,15 @@
     ]
   },
   "home": {
-    "title": "Comida de Laponia: así come el norte",
-    "description": "Reno, moras árticas, salvelino y la mesa sami: una guía de la cultura gastronómica de la Laponia finlandesa, del bosque a los restaurantes Michelin.",
+    "title": "Comida finlandesa de Laponia, platos típicos del norte",
+    "description": "Reno, moras árticas, salvelino y la mesa sami. Una guía de la cultura gastronómica de la Laponia finlandesa, del bosque a los restaurantes Michelin.",
     "intro": {
       "kicker": "Sobre este sitio",
       "headline": "La comida finlandesa, explicada.",
       "p1": "Contamos qué se come en Laponia y por qué. Hay ingredientes, recetas, restaurantes y consejos para recoger bayas y setas.",
       "p2Prefix": "Para",
       "p2Em": "reservar mesa",
-      "p2Mid": " de verdad, ve a",
+      "p2Mid": ", vaya a",
       "p2DiningSuffix": ". Para las copas,",
       "p2BarsSuffix": ". Para la escena de después de cenar,",
       "p2End": "."
@@ -162,8 +163,8 @@
     }
   },
   "localIngredients": {
-    "title": "Ingredientes de Laponia: reno, bayas, pescado",
-    "description": "Seis ingredientes clave de Laponia: reno, moras árticas, arándanos y arándanos rojos, pescado de lago, setas, hierbas silvestres. Temporada, origen y sabor.",
+    "title": "Ingredientes de Laponia. Reno, bayas, pescado",
+    "description": "Seis ingredientes clave de Laponia. Reno, moras árticas, arándanos y arándanos rojos, pescado de lago, setas, hierbas silvestres. Temporada, origen y sabor.",
     "hero": {
       "eyebrow": "Guía",
       "title": "Ingredientes",
@@ -171,7 +172,8 @@
       "subtitle": "Reno, pescado, bayas, setas y hierbas. Verá cuándo está fresco cada uno y cómo se usa.",
       "imageAlt": "Crema de setas cubierta con setas salteadas, con pan, en el Riipisen Riistaravintola de Ruka, octubre de 2026",
       "primaryCta": "Bayas y setas",
-      "secondaryCta": "Ver recetas"
+      "secondaryCta": "Ver recetas",
+      "h1": "Ingredientes de Laponia"
     },
     "intro": {
       "lead": "En Laponia se cocina con unos pocos ingredientes.",
@@ -179,7 +181,7 @@
         {
           "n": "01",
           "title": "Seis ingredientes",
-          "body": "Reno, pescado de lago, bayas, setas, hierbas y leche. De aquí sale la mayoría de los platos de Laponia."
+          "body": "Reno, mora ártica, bayas del bosque, pescado, setas y hierbas. De aquí sale la mayoría de los platos de Laponia."
         },
         {
           "n": "02",
@@ -234,7 +236,7 @@
         "season": "De mediados de julio a principios de agosto",
         "description": "Baya anaranjada que crece en turberas. Se recoge a mano, así que es cara.",
         "nutritional": "Ácida, con sabor a miel",
-        "uses": "Mermelada, postres y licor"
+        "uses": "Mermelada y postres"
       }
     ],
     "labels": {
@@ -322,7 +324,7 @@
           "cta": "Rutas gastronómicas"
         },
         {
-          "title": "Alójate en Rovaniemi",
+          "title": "Alójese en Rovaniemi",
           "body": "La ciudad más grande de Laponia y la que tiene más restaurantes.",
           "cta": "Ver hoteles"
         }
@@ -330,7 +332,7 @@
     }
   },
   "cloudberry": {
-    "title": "Mora ártica: la baya que nadie puede cultivar",
+    "title": "Mora ártica. La baya que nadie puede cultivar",
     "description": "A qué sabe la mora ártica, cuándo llega su corta temporada, por qué el cultivo fracasa, cuánto cuesta el kilo en Rovaniemi y dónde probarla en Laponia.",
     "hero": {
       "eyebrow": "Guía de bayas",
@@ -346,9 +348,10 @@
         "Quién puede recoger",
         "Cultivo",
         "Precio",
-        "Mermelada y licor",
+        "Mermelada y postres",
         "Dónde probar"
-      ]
+      ],
+      "h1": "Mora ártica"
     },
     "intro": {
       "lead": "Cada tallo da una sola baya, que madura en unas semanas.",
@@ -448,11 +451,6 @@
           "imageAlt": "Una cucharada de mermelada casera de mora ártica, con las bayas enteras y sus semillas"
         },
         {
-          "title": "Licor de mora ártica",
-          "body": "El licor de mora ártica es dulce. Se toma frío después de comer o se vierte sobre el helado.",
-          "imageAlt": "Dos botellas de licor de mora ártica Chymos Lakka en el alféizar soleado de una ventana, con el mar al fondo"
-        },
-        {
           "title": "Parfait de mora ártica",
           "body": "El parfait es un postre helado. En muchos restaurantes de Laponia lo hacen con mora ártica.",
           "imageAlt": "Helado con moras árticas y una galleta de encaje en un kuksa de madera en Abisko, Laponia sueca"
@@ -506,8 +504,8 @@
     }
   },
   "berries": {
-    "title": "Bayas de Finlandia: mora ártica, arándanos y espino amarillo",
-    "description": "Las cuatro bayas silvestres que definen la comida finlandesa: su sabor, cuándo maduran, dónde crecen y cómo recogerlas con el derecho de acceso a la naturaleza.",
+    "title": "Bayas de Finlandia. Mora ártica, arándanos y espino amarillo",
+    "description": "Las cuatro bayas silvestres que definen la comida finlandesa. Su sabor, cuándo maduran, dónde crecen y cómo recogerlas con el derecho de acceso a la naturaleza.",
     "hero": {
       "eyebrow": "Guía de bayas",
       "title": "Bayas",
@@ -515,7 +513,8 @@
       "subtitle": "Mora ártica, arándano silvestre, arándano rojo y espino amarillo. A qué saben, cuándo maduran y dónde crecen.",
       "imageAlt": "Pasarelas de madera que cruzan una turbera abierta hacia un fjäll pelado en Salla, con nubes bajas encima",
       "primaryCta": "Leer la guía de recolección",
-      "secondaryCta": "Todos los ingredientes"
+      "secondaryCta": "Todos los ingredientes",
+      "h1": "Bayas de Finlandia"
     },
     "intro": {
       "lead": "Las bayas maduran una tras otra de julio a octubre.",
@@ -588,7 +587,7 @@
         {
           "period": "Agosto",
           "title": "Arándano silvestre",
-          "body": "Hay arándanos azules por todos los bosques. Mucha gente los congela para el invierno."
+          "body": "Hay arándanos silvestres por todos los bosques. Mucha gente los congela para el invierno."
         },
         {
           "period": "Septiembre",
@@ -635,7 +634,7 @@
           "name": "Zarza ártica",
           "latin": "Rubus arcticus",
           "when": "Julio–agosto",
-          "body": "Baya escasa y aromática. Con ella se hace licor. Pocas veces se encuentra en la naturaleza."
+          "body": "Baya escasa y aromática. Pocas veces se encuentra en la naturaleza."
         },
         {
           "name": "Arándano uliginoso",
@@ -674,7 +673,7 @@
     }
   },
   "lingonberry": {
-    "title": "Arándano rojo: la baya silvestre cotidiana de Finlandia",
+    "title": "Arándano rojo. La baya silvestre cotidiana de Finlandia",
     "description": "A qué sabe el arándano rojo, cuándo es la temporada finlandesa, por qué se conserva sin azúcar, en qué se diferencia del cranberry y dónde comerlo en Laponia.",
     "hero": {
       "eyebrow": "Guía de bayas",
@@ -692,7 +691,8 @@
         "Precio",
         "Mermelada y bayas machacadas",
         "Dónde probar"
-      ]
+      ],
+      "h1": "Arándano rojo"
     },
     "intro": {
       "lead": "El arándano rojo crece en pinares secos de toda Finlandia. Se come con gachas y con carne.",
@@ -852,8 +852,8 @@
     }
   },
   "bilberry": {
-    "title": "Arándano silvestre: el arándano de los bosques de Finlandia",
-    "description": "Por qué el arándano silvestre finlandés no es el cultivado: sabor, temporada en Laponia, cuánto cobran los recolectores y cómo comerlo, de la tarta a la sopa.",
+    "title": "Arándano silvestre. El arándano de los bosques de Finlandia",
+    "description": "Por qué el arándano silvestre finlandés no es el cultivado. Sabor, temporada en Laponia, cuánto cobran los recolectores y cómo comerlo, de la tarta a la sopa.",
     "hero": {
       "eyebrow": "Guía de bayas",
       "title": "Arándano",
@@ -870,7 +870,8 @@
         "Precio",
         "Tarta y sopa",
         "Dónde probar"
-      ]
+      ],
+      "h1": "Arándano silvestre"
     },
     "captions": {
       "taste": "Arándanos silvestres recogidos en el bosque de Salla, agosto de 2026",
@@ -1031,7 +1032,7 @@
     }
   },
   "seaBuckthorn": {
-    "title": "Espino amarillo: la baya más ácida de Finlandia",
+    "title": "Espino amarillo. La baya más ácida de Finlandia",
     "description": "A qué sabe el espino amarillo, dónde crece silvestre en la costa del golfo de Botnia, cuándo madura, por qué se recoge entre espinas y cómo se bebe y se cocina.",
     "hero": {
       "eyebrow": "Guía de bayas",
@@ -1049,7 +1050,8 @@
         "Vitamina C",
         "Jugo y mermelada",
         "Dónde probar"
-      ]
+      ],
+      "h1": "Espino amarillo"
     },
     "intro": {
       "lead": "El espino amarillo es una baya anaranjada y muy ácida. Crece en un arbusto espinoso a la orilla del mar.",
@@ -1206,8 +1208,8 @@
     }
   },
   "traditionalRecipes": {
-    "title": "Comida sami: recetas tradicionales de Laponia",
-    "description": "Cuatro platos de la cocina sami: estofado de reno bidos, pan gahkku, sopa de pescado de Sápmi y kissel de bayas. Recetas y el calendario de ocho estaciones.",
+    "title": "Comida sami. Recetas tradicionales de Laponia",
+    "description": "Cuatro platos de la cocina sami. Estofado de reno bidos, pan gahkku, sopa de pescado de Sápmi y kissel de bayas. Recetas y el calendario de ocho estaciones.",
     "hero": {
       "eyebrow": "Recetas",
       "title": "Comida",
@@ -1215,7 +1217,8 @@
       "subtitle": "Cuatro platos que todavía se preparan en los hogares samis. Con las recetas y un poco de contexto.",
       "imageAlt": "Un goahti cubierto de nieve, la cabaña tradicional sami, entre pinos en Inari bajo el sol de marzo",
       "primaryCta": "Ver recetas",
-      "secondaryCta": "Nueva cocina de Laponia"
+      "secondaryCta": "Nueva cocina de Laponia",
+      "h1": "Comida sami"
     },
     "intro": {
       "lead": "Estos platos se siguen preparando a diario y en las fiestas.",
@@ -1257,7 +1260,7 @@
     },
     "sapmi": {
       "kicker": "Los samis",
-      "headline": "Sápmi, una de las cocinas más antiguas de Europa.",
+      "headline": "Dónde viven los sami",
       "lead": "Los samis son un pueblo indígena. Su tierra, Sápmi, está en el norte de Finlandia, Suecia, Noruega y Rusia.",
       "items": [
         {
@@ -1530,8 +1533,8 @@
     }
   },
   "lohikeitto": {
-    "title": "Sopa de salmón finlandesa (lohikeitto): receta y dónde comerla",
-    "description": "El lohikeitto finlandés: salmón, papas, cebolla, pimienta de Jamaica y eneldo, normalmente con crema. Versión clara, caldo casero y dónde pedirlo en Laponia.",
+    "title": "Sopa de salmón finlandesa (lohikeitto). Receta y dónde comerla",
+    "description": "El lohikeitto finlandés. Salmón, papas, cebolla, pimienta de Jamaica y eneldo, normalmente con crema. Versión clara, caldo casero y dónde pedirlo en Laponia.",
     "teaser": "Salmón, papas y eneldo. Tres recetas y seis restaurantes de Laponia que sirven la sopa.",
     "hero": {
       "eyebrow": "Receta",
@@ -1548,7 +1551,8 @@
         "En cifras",
         "Dónde comerlo",
         "Preguntas"
-      ]
+      ],
+      "h1": "Sopa de salmón finlandesa (lohikeitto)"
     },
     "intro": {
       "lead": "El lohikeitto es comida casera habitual. En octubre de 2026 un plato costaba 12–19,80 € en los restaurantes de Laponia.",
@@ -1811,8 +1815,8 @@
     }
   },
   "poronkaristys": {
-    "title": "Poronkäristys: carne de reno salteada, receta de Laponia",
-    "description": "El poronkäristys es comida típica de Finlandia: reno laminado y dorado en mantequilla, con puré y arándanos rojos. Receta, versión al horno y precios.",
+    "title": "Poronkäristys. Carne de reno salteada, receta de Laponia",
+    "description": "El poronkäristys es comida típica de Finlandia. Reno en láminas finas dorado en mantequilla, con puré y arándanos rojos. Receta, versión al horno y precios.",
     "teaser": "Carne de reno en láminas finas, salteada en mantequilla y cocida a fuego lento hasta que queda tierna. Receta para la sartén y el horno.",
     "hero": {
       "eyebrow": "Receta",
@@ -1829,7 +1833,8 @@
         "En cifras",
         "Dónde comerlo",
         "Preguntas"
-      ]
+      ],
+      "h1": "Poronkäristys"
     },
     "intro": {
       "lead": "Solo necesita carne de reno, grasa, agua y sal. Antes se preparaba en los trabajos forestales y en las separaciones de renos.",
@@ -2082,14 +2087,14 @@
     }
   },
   "leipajuusto": {
-    "title": "Leipäjuusto, el queso finlandés que chirría: cuatro recetas",
-    "description": "El leipäjuusto es el queso finlandés horneado que chirría entre los dientes: caliente con mermelada de mora ártica, en el café o en ensalada. Cuatro recetas.",
-    "teaser": "Queso horneado que chirría entre los dientes. Cuatro recetas y cómo hacerlo con leche.",
+    "title": "Leipäjuusto, el queso finlandés que chirría. Cuatro recetas",
+    "description": "El leipäjuusto es el queso finlandés horneado que chirría entre los dientes. Caliente con mermelada de mora ártica, en el café o en ensalada. Cuatro recetas.",
+    "teaser": "Queso horneado que chirría entre los dientes. Cuatro recetas, una de ellas para hacerlo en casa.",
     "hero": {
       "eyebrow": "Receta",
       "title": "Leipäjuusto",
       "titleHighlight": "que chirría.",
-      "subtitle": "El leipäjuusto es un queso plano y horneado que chirría entre los dientes. Aquí tiene cuatro recetas y las instrucciones para hacerlo en casa.",
+      "subtitle": "El leipäjuusto es un queso plano y horneado que chirría entre los dientes. Aquí tiene cuatro recetas, una de ellas para hacerlo en casa.",
       "imageAlt": "Un leipäjuusto recién horneado con manchas tostadas en una bandeja de horno en Ristijärvi, Kainuu, en agosto de 2026",
       "primaryCta": "Ver recetas",
       "secondaryCta": "Todas las recetas",
@@ -2100,7 +2105,8 @@
         "En cifras",
         "Dónde encontrarlo",
         "Preguntas"
-      ]
+      ],
+      "h1": "Leipäjuusto"
     },
     "intro": {
       "lead": "El queso se hace con leche, se prensa hasta que queda plano y se hornea hasta que le salen manchas marrones.",
@@ -2364,7 +2370,7 @@
   },
   "modernLapland": {
     "title": "Cocina moderna de Laponia y New Nordic",
-    "description": "Cómo Laponia pasó del bufé de hotel a los menús degustación en una década: cinco técnicas New Nordic y los estilos de plato de la nueva cocina ártica.",
+    "description": "Cómo Laponia pasó del bufé de hotel a los menús degustación en una década. Cinco técnicas New Nordic y los emplatados de la nueva cocina ártica.",
     "hero": {
       "eyebrow": "Guía",
       "title": "Cocina moderna de Laponia",
@@ -2372,7 +2378,8 @@
       "subtitle": "Los cocineros usan el reno, el pescado de lago, las bayas y las hierbas de una forma nueva. Lea qué hay en el plato y dónde probarlo.",
       "imageAlt": "Postre de chocolate con frutos del bosque en un plato de cerámica estriado, en el Kieppi Kitchen & Bar de Saariselkä, octubre de 2026",
       "primaryCta": "Dónde comer",
-      "secondaryCta": "Ver recetas"
+      "secondaryCta": "Ver recetas",
+      "h1": "Cocina moderna de Laponia y New Nordic"
     },
     "intro": {
       "lead": "En Laponia hay ahora restaurantes pequeños donde el cocinero decide el menú. Tres cosas los ayudaron a empezar.",
@@ -2433,7 +2440,7 @@
     ],
     "techniques": {
       "kicker": "Palabras del menú",
-      "headline": "Cinco técnicas que aparecen en todos los menús degustación de Laponia.",
+      "headline": "Cinco palabras que puede ver en la carta",
       "lead": "New Nordic significa nueva cocina nórdica. En el menú puede ver estas palabras.",
       "items": [
         {
@@ -2476,7 +2483,7 @@
     }
   },
   "foragingGuide": {
-    "title": "Recolección en Laponia: bayas y setas",
+    "title": "Recolección en Laponia. Bayas y setas",
     "description": "Qué se puede recoger en Laponia y cuándo. Calendario de bayas y setas, derecho de acceso a la naturaleza y cinco setas que pueden ser mortales.",
     "hero": {
       "eyebrow": "Guía",
@@ -2485,7 +2492,8 @@
       "subtitle": "En Finlandia cualquiera puede recoger bayas y setas. Lea primero qué se puede recoger y con qué hay que tener cuidado.",
       "imageAlt": "Una mano manchada de bayas junto a un recipiente de arándanos recién recogidos en un bosque finlandés en julio",
       "primaryCta": "Ver excursiones guiadas",
-      "secondaryCta": "Ver recetas"
+      "secondaryCta": "Ver recetas",
+      "h1": "Recolección de bayas y setas en Laponia"
     },
     "intro": {
       "lead": "Recoger bayas y setas es habitual en Finlandia. Mucha gente va al bosque cada año.",
@@ -2563,7 +2571,7 @@
         "name": "Ortiga (Urtica dioica)",
         "season": "Mayo – agosto",
         "difficulty": "Fácil",
-        "location": "Bordes de los jardines y suelos ricos en nutrientes",
+        "location": "Suelos ricos y bordes de claros",
         "identification": "Hojas de borde dentado que irritan la piel.",
         "tips": "Recoja brotes jóvenes. Cocidos o secos, ya no irritan la piel.",
         "safety": "Use guantes. No recolecte junto a una carretera.",
@@ -2637,7 +2645,7 @@
         "Pescar con caña simple o en el hielo, con una sola caña, en la mayoría de los lagos. Si pesca con señuelo y tiene de 18 a 69 años, pague antes la tasa de gestión pesquera.",
         "Dormir en una tienda de campaña poco tiempo, siempre lejos de las casas. En los parques nacionales, solo en los lugares señalados.",
         "Bañarse y lavarse en lagos y ríos.",
-        "Ir por el hielo a pie y con esquís. Para la moto de nieve necesita una ruta o el permiso del dueño del terreno."
+        "Ir por el hielo a pie y con esquís. Para la moto de nieve necesita una ruta o el permiso del dueño del terreno. Salga al hielo solo cuando un guía local diga que aguanta."
       ],
       "cannotHeadline": "No puede",
       "cannot": [
@@ -2659,14 +2667,15 @@
   },
   "foodTours": {
     "title": "Tours gastronómicos en Laponia",
-    "description": "Tres tours gastronómicos en Laponia. Almuerzo con una familia de ganaderos de renos en Inari, restaurantes en Rovaniemi y bayas en Luosto. Reserve en línea.",
+    "description": "Tres rutas gastronómicas en Laponia. Almuerzo con una familia de criadores de renos en Inari, ruta de restaurantes en Rovaniemi y recogida de bayas en Luosto.",
     "hero": {
       "eyebrow": "Guía",
       "title": "Tours gastronómicos",
       "titleHighlight": "en Laponia",
       "subtitle": "Tres excursiones que puede reservar. Almuerzo con una familia de ganaderos de renos en Inari, ruta de restaurantes en Rovaniemi y salida de bayas en Luosto.",
       "imageAlt": "Muikku frito (corégono pequeño) sobre puré de patatas con pepinillo encurtido, remolacha en dados y una salsa para mojar, en el Riipisen Riistaravintola de Ruka, octubre de 2026",
-      "primaryCta": "Ver todo en GetYourGuide"
+      "primaryCta": "Ver todo en GetYourGuide",
+      "h1": "Tours gastronómicos en Laponia"
     },
     "intro": {
       "lead": "En estas excursiones probará comida local y conocerá a gente que vive en Laponia.",
@@ -2705,7 +2714,8 @@
           "Transporte desde el pueblo de Inari, 8 personas como máximo"
         ],
         "location": "Inari",
-        "season": "Todo el año"
+        "season": "Todo el año",
+        "duration": "4 horas"
       },
       {
         "name": "Tour gastronómico por Rovaniemi",
@@ -2718,7 +2728,8 @@
           "Guía en inglés"
         ],
         "location": "Rovaniemi",
-        "season": "Consulta el calendario de reservas"
+        "season": "Consulte el calendario de reservas",
+        "duration": "3,5 horas"
       },
       {
         "name": "Recogida de bayas en Luosto",
@@ -2731,7 +2742,8 @@
           "Puede que vea renos"
         ],
         "location": "Luosto",
-        "season": "Julio – octubre"
+        "season": "Julio – octubre",
+        "duration": "3 horas"
       }
     ],
     "imageLabels": {
@@ -2744,8 +2756,8 @@
     }
   },
   "michelinDining": {
-    "title": "Michelin en Finlandia 2026 y dónde comer en Laponia",
-    "description": "Los ocho restaurantes con estrella Michelin de Finlandia en 2026 y los tres de Laponia que merecen el viaje: horarios, plazos de reserva y qué pedir.",
+    "title": "Restaurantes Michelin en Finlandia y dónde comer en Laponia",
+    "description": "Los restaurantes con estrella Michelin de Finlandia y tres de Laponia que merecen el viaje. Horarios, plazos de reserva y qué pedir.",
     "hero": {
       "eyebrow": "Guía",
       "title": "Restaurantes Michelin",
@@ -2753,7 +2765,8 @@
       "subtitle": "En Finlandia hay ocho restaurantes con estrella Michelin. Seis están en Helsinki, uno en Turku y uno en Porvoo. En Laponia no hay ninguno, pero le hablamos de tres buenos restaurantes.",
       "imageAlt": "Salmón con eneldo en un plato de cerámica azul hecho a mano, en una mesa de terraza en Kuusamo, julio de 2026",
       "primaryCta": "Ver restaurantes con estrella",
-      "secondaryCta": "Tres restaurantes en Laponia"
+      "secondaryCta": "Tres restaurantes en Laponia",
+      "h1": "Restaurantes Michelin en Finlandia"
     },
     "michelin": {
       "kicker": "Guía MICHELIN Países Nórdicos 2026",
@@ -2917,7 +2930,8 @@
       "kicker": "Sobre LaplandFood",
       "headline": "Sobre LaplandFood",
       "lead": "De dónde vienen los ingredientes, qué se cocina en los hogares samis y dónde comer en Laponia. El sitio forma parte de la red LaplandVibes.",
-      "imageAlt": "Troncos de abedul ardiendo en un horno de leña de mampostería en una cabaña de Kemijärvi, octubre de 2026"
+      "imageAlt": "Troncos de abedul ardiendo en un horno de leña de mampostería en una cabaña de Kemijärvi, octubre de 2026",
+      "h1": "Sobre LaplandFood"
     },
     "why": {
       "headline": "Por qué existe este sitio.",

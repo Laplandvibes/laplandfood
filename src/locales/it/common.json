@@ -96,5 +96,23 @@
     "label": "Foto: ",
     "labelMany": "Foto: ",
     "modified": "modificata"
+  },
+  "ui": {
+    "onPage": "In questa pagina",
+    "inShort": "In breve",
+    "confused": "Si confonde con",
+    "poisonCall": "Chiami il centro antiveleni",
+    "keepAwake": "Tenga acceso lo schermo",
+    "awakeOn": "Lo schermo resta acceso",
+    "duration": "Durata",
+    "place": "Luogo",
+    "when": "Quando",
+    "booking": "Prenotazione",
+    "chooseSeason": "Scelga una stagione",
+    "now": "Adesso",
+    "prev": "Precedente",
+    "next": "Successivo",
+    "photoCredits": "Crediti fotografici",
+    "checked": "Verificato"
   }
 }

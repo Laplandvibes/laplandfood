@@ -96,5 +96,23 @@
     "label": "Photo: ",
     "labelMany": "Photos: ",
     "modified": "modified"
+  },
+  "ui": {
+    "onPage": "On this page",
+    "inShort": "In short",
+    "confused": "Easily confused with",
+    "poisonCall": "Call the Poison Information Centre",
+    "keepAwake": "Keep the screen on",
+    "awakeOn": "The screen stays on",
+    "duration": "Duration",
+    "place": "Place",
+    "when": "When",
+    "booking": "Booking",
+    "chooseSeason": "Choose a season",
+    "now": "Now",
+    "prev": "Previous",
+    "next": "Next",
+    "photoCredits": "Photo credits",
+    "checked": "Checked"
   }
 }

@@ -6,7 +6,8 @@
     "subhead": "Wat mensen in Lapland eten, waar de ingrediënten vandaan komen en hoe u de gerechten thuis maakt.",
     "imageAlt": "Een bord poronkäristys: dun geschaafd rendier op aardappelpuree met vossenbessen en augurk",
     "ctaPrimary": "Bekijk de recepten",
-    "ctaSecondary": "Ingrediënten van Lapland"
+    "ctaSecondary": "Ingrediënten van Lapland",
+    "h1": "Fins eten uit Lapland"
   },
   "newsletter": {
     "kicker": "De #LaplandVibes-nieuwsbrief",
@@ -45,8 +46,8 @@
     ]
   },
   "home": {
-    "title": "Eten in Lapland: zo eet het noorden",
-    "description": "Rendier, kruipbramen, beekridder en de Sami-tafel: een gids voor de eetcultuur van Fins Lapland, van plukbossen tot Michelinrestaurants.",
+    "title": "Fins eten, typische gerechten uit Lapland",
+    "description": "Rendier, kruipbramen, beekridder en de Sami-tafel. Een gids voor de eetcultuur van Fins Lapland, van plukbossen tot Michelinrestaurants.",
     "intro": {
       "kicker": "Over deze site",
       "headline": "Finse keuken, uitgelegd.",
@@ -162,8 +163,8 @@
     }
   },
   "localIngredients": {
-    "title": "Ingrediënten van Lapland: rendier, bessen, vis",
-    "description": "De Laplandse keuken in zes ingrediënten: rendier, kruipbramen, bos- en vossenbessen, meervis, wilde paddenstoelen en kruiden. Seizoenen, herkomst en smaak.",
+    "title": "Ingrediënten van Lapland. Rendier, bessen, vis",
+    "description": "De Laplandse keuken in zes ingrediënten. Rendier, kruipbramen, bos- en vossenbessen, meervis, wilde paddenstoelen en kruiden. Seizoenen, herkomst en smaak.",
     "hero": {
       "eyebrow": "Gids",
       "title": "Ingrediënten",
@@ -171,7 +172,8 @@
       "subtitle": "Rendier, vis, bessen, paddenstoelen en kruiden. U ziet wanneer alles vers is en hoe het wordt gebruikt.",
       "imageAlt": "Romige paddenstoelensoep met gebakken paddenstoelen erop en brood erbij, bij Riipisen Riistaravintola in Ruka, oktober 2026",
       "primaryCta": "Bessen en paddenstoelen",
-      "secondaryCta": "Bekijk de recepten"
+      "secondaryCta": "Bekijk de recepten",
+      "h1": "Ingrediënten van Lapland"
     },
     "intro": {
       "lead": "In Lapland wordt gekookt met een paar ingrediënten.",
@@ -179,7 +181,7 @@
         {
           "n": "01",
           "title": "Zes ingrediënten",
-          "body": "Rendier, vis uit het meer, bessen, paddenstoelen, kruiden en melk. Daarvan worden de meeste gerechten in Lapland gemaakt."
+          "body": "Rendier, kruipbramen, bessen uit het bos, vis, paddenstoelen en kruiden. Daarvan worden de meeste gerechten in Lapland gemaakt."
         },
         {
           "n": "02",
@@ -234,7 +236,7 @@
         "season": "Half juli tot begin augustus",
         "description": "Een oranje bes die op het veen groeit. Hij wordt met de hand geplukt en is daarom duur.",
         "nutritional": "Zuur, met een smaak van honing",
-        "uses": "Jam, nagerecht en likeur"
+        "uses": "Jam en nagerecht"
       }
     ],
     "labels": {
@@ -330,7 +332,7 @@
     }
   },
   "cloudberry": {
-    "title": "Kruipbraam: de bes die niemand kan kweken",
+    "title": "Kruipbraam. De bes die niemand kan kweken",
     "description": "Hoe de kruipbraam smaakt, wanneer het korte seizoen piekt, waarom kweken mislukt, wat een kilo kost in Rovaniemi en waar u hem proeft in Lapland.",
     "hero": {
       "eyebrow": "Bessengids",
@@ -346,9 +348,10 @@
         "Wie mag plukken",
         "Teelt",
         "Prijs",
-        "Jam en likeur",
+        "Jam en nagerecht",
         "Waar te proeven"
-      ]
+      ],
+      "h1": "Kruipbraam"
     },
     "intro": {
       "lead": "Aan elke stengel zit maar één bes, en die rijpt in een paar weken.",
@@ -448,11 +451,6 @@
           "imageAlt": "Een lepel zelfgemaakte kruipbramenjam, met hele bessen en pitjes"
         },
         {
-          "title": "Kruipbraamlikeur",
-          "body": "Kruipbraamlikeur is zoet. Men drinkt hem koud na het eten of giet hem over ijs.",
-          "imageAlt": "Twee flessen Chymos Lakka-kruipbraamlikeur op een zonnige vensterbank, met de zee op de achtergrond"
-        },
-        {
           "title": "Kruipbraamparfait",
           "body": "Parfait is een bevroren nagerecht. In veel restaurants in Lapland wordt het van kruipbramen gemaakt.",
           "imageAlt": "IJs met kruipbramen en een kantkoekje in een houten kuksa-beker in Abisko, Zweeds Lapland"
@@ -506,8 +504,8 @@
     }
   },
   "berries": {
-    "title": "Finse bessen: kruipbraam, blauwe bosbes, vossenbes en duindoorn",
-    "description": "De vier wilde bessen die het Finse eten bepalen: hoe elke bes smaakt, wanneer ze rijpt, waar ze groeit en hoe u ze plukt met het toegangsrecht tot de natuur.",
+    "title": "Finse bessen. Kruipbraam, blauwe bosbes, vossenbes en duindoorn",
+    "description": "De vier wilde bessen die het Finse eten bepalen. Hoe elke bes smaakt, wanneer ze rijpt, waar ze groeit en hoe u ze plukt met het toegangsrecht tot de natuur.",
     "hero": {
       "eyebrow": "Bessengids",
       "title": "Finse",
@@ -515,7 +513,8 @@
       "subtitle": "Kruipbraam, blauwe bosbes, vossenbes en duindoorn. Hoe ze smaken, wanneer ze rijp zijn en waar ze groeien.",
       "imageAlt": "Houten vlonderpaden over een open veen naar een kale fjäll in Salla, met laaghangende wolken erboven",
       "primaryCta": "Lees de plukgids",
-      "secondaryCta": "Alle ingrediënten"
+      "secondaryCta": "Alle ingrediënten",
+      "h1": "Finse bessen"
     },
     "intro": {
       "lead": "De bessen rijpen na elkaar, van juli tot oktober.",
@@ -635,7 +634,7 @@
           "name": "Noordse braam",
           "latin": "Rubus arcticus",
           "when": "Juli–augustus",
-          "body": "Een zeldzame, geurige bes. Er wordt likeur van gemaakt. In het wild vindt u hem zelden."
+          "body": "Een zeldzame, geurige bes. In het wild vindt u hem zelden."
         },
         {
           "name": "Rijsbes",
@@ -674,7 +673,7 @@
     }
   },
   "lingonberry": {
-    "title": "Vossenbes: de alledaagse wilde bes van Finland",
+    "title": "Vossenbes. De alledaagse wilde bes van Finland",
     "description": "Hoe vossenbessen smaken, wanneer het Finse seizoen loopt, waarom ze zonder suiker goed blijven, hoe ze verschillen van cranberry's en waar u ze in Lapland eet.",
     "hero": {
       "eyebrow": "Bessengids",
@@ -692,7 +691,8 @@
         "Prijs",
         "Jam en geplette bessen",
         "Waar te proeven"
-      ]
+      ],
+      "h1": "Vossenbes"
     },
     "intro": {
       "lead": "Vossenbessen groeien in droge dennenbossen in heel Finland. Ze worden gegeten bij pap en vlees.",
@@ -852,8 +852,8 @@
     }
   },
   "bilberry": {
-    "title": "Blauwe bosbes: de wilde blauwe bes van Finland",
-    "description": "Waarom de Finse blauwe bosbes geen gekweekte blauwe bes is: de smaak, het seizoen in Lapland, wat plukkers verdienen en hoe u ze eet, van taart tot soep.",
+    "title": "Blauwe bosbes. De wilde blauwe bes van Finland",
+    "description": "Waarom de Finse blauwe bosbes geen gekweekte blauwe bes is. De smaak, het seizoen in Lapland, wat plukkers verdienen en hoe u ze eet, van taart tot soep.",
     "hero": {
       "eyebrow": "Bessengids",
       "title": "Blauwe",
@@ -870,7 +870,8 @@
         "Prijs",
         "Taart en soep",
         "Waar te proeven"
-      ]
+      ],
+      "h1": "Blauwe bosbes"
     },
     "captions": {
       "taste": "Bosbessen geplukt in het bos bij Salla, augustus 2026",
@@ -1031,7 +1032,7 @@
     }
   },
   "seaBuckthorn": {
-    "title": "Duindoorn: de zuurste bes van Finland",
+    "title": "Duindoorn. De zuurste bes van Finland",
     "description": "Hoe duindoorn smaakt, waar hij wild groeit aan de Botnische Golf, wanneer hij rijpt, waarom hij tussen doorns geplukt wordt en wat Finnen ermee doen.",
     "hero": {
       "eyebrow": "Bessengids",
@@ -1049,7 +1050,8 @@
         "Vitamine C",
         "Sap en jam",
         "Waar te proeven"
-      ]
+      ],
+      "h1": "Duindoorn"
     },
     "intro": {
       "lead": "Duindoorn is een oranje, heel zure bes. Hij groeit aan een struik met doorns aan de zeekust.",
@@ -1206,8 +1208,8 @@
     }
   },
   "traditionalRecipes": {
-    "title": "Sami-eten: traditionele Laplandse recepten",
-    "description": "Vier gerechten uit de Samische keuken: bidos-rendierstoof, gahkku-platbrood, Sápmi-vissoep en bessenkissel. Volledige recepten en de acht-seizoenenkalender.",
+    "title": "Sami-eten. Traditionele Laplandse recepten",
+    "description": "Vier gerechten uit de Samische keuken. Bidos-rendierstoof, gahkku-platbrood, Sápmi-vissoep en bessenkissel. Volledige recepten en de acht-seizoenenkalender.",
     "hero": {
       "eyebrow": "Recepten",
       "title": "Sami-eten",
@@ -1215,7 +1217,8 @@
       "subtitle": "Vier gerechten die Samische gezinnen nog steeds maken. Met de recepten en een beetje achtergrond.",
       "imageAlt": "Een besneeuwde goahti, de traditionele Samische hut, tussen dennen in Inari in de maartzon",
       "primaryCta": "Bekijk de recepten",
-      "secondaryCta": "Nieuwe Laplandse keuken"
+      "secondaryCta": "Nieuwe Laplandse keuken",
+      "h1": "Sami-eten"
     },
     "intro": {
       "lead": "Deze gerechten worden nog steeds gemaakt, op gewone dagen en op feesten.",
@@ -1257,7 +1260,7 @@
     },
     "sapmi": {
       "kicker": "De Sami",
-      "headline": "Sápmi, een van Europa's oudste keukens.",
+      "headline": "Waar de Sámi wonen",
       "lead": "De Sami zijn een inheems volk. Hun thuisland Sápmi ligt in het noorden van Finland, Zweden, Noorwegen en Rusland.",
       "items": [
         {
@@ -1530,8 +1533,8 @@
     }
   },
   "lohikeitto": {
-    "title": "Finse zalmsoep (lohikeitto): recept en adressen in Lapland",
-    "description": "Zo maken Finnen lohikeitto: zalm, aardappel, ui, piment en dille, meestal met room. Ook de heldere versie met boter, eigen visbouillon en adressen in Lapland.",
+    "title": "Finse zalmsoep (lohikeitto). Recept en adressen in Lapland",
+    "description": "Zo maken Finnen lohikeitto. Zalm, aardappel, ui, piment en dille, meestal met room. Ook de heldere versie met boter, eigen visbouillon en adressen in Lapland.",
     "teaser": "Zalm, aardappelen en dille. Drie recepten en zes restaurants in Lapland die de soep serveren.",
     "hero": {
       "eyebrow": "Recept",
@@ -1548,7 +1551,8 @@
         "In cijfers",
         "Waar te eten",
         "Vragen"
-      ]
+      ],
+      "h1": "Finse zalmsoep (lohikeitto)"
     },
     "intro": {
       "lead": "Lohikeitto is een vertrouwd gerecht voor thuis. In oktober 2026 kostte een bord in restaurants in Lapland 12–19,80 euro.",
@@ -1811,8 +1815,8 @@
     }
   },
   "poronkaristys": {
-    "title": "Poronkäristys: recept voor gebakken rendiervlees uit Lapland",
-    "description": "Zo maken Finnen poronkäristys: dun geschaafd rendiervlees, in boter aangebraden, zacht gestoofd en op aardappelpuree met vossenbessen. Ook uit de oven.",
+    "title": "Poronkäristys. Recept voor gebakken rendiervlees uit Lapland",
+    "description": "Zo maken Finnen poronkäristys. Dun geschaafd rendiervlees, in boter aangebraden, zacht gestoofd en op aardappelpuree met vossenbessen. Ook uit de oven.",
     "teaser": "Dun gesneden rendier, in boter gebakken en gesudderd tot het mals is. Een recept voor de pan en de oven.",
     "hero": {
       "eyebrow": "Recept",
@@ -1829,7 +1833,8 @@
         "In cijfers",
         "Waar te eten",
         "Vragen"
-      ]
+      ],
+      "h1": "Poronkäristys"
     },
     "intro": {
       "lead": "U hebt alleen rendiervlees, vet, water en zout nodig. Vroeger werd het gerecht gemaakt bij het werk in het bos en bij de rendierscheiding.",
@@ -2082,14 +2087,14 @@
     }
   },
   "leipajuusto": {
-    "title": "Leipäjuusto: de Finse broodkaas die piept, met recepten",
-    "description": "Leipäjuusto is Finse piepkaas: broodkaas uit de oven, warm met kruipbraamjam, in de koffie of in een salade. Vier recepten en waarom hij piept.",
-    "teaser": "Een gebakken kaas die piept tussen uw tanden. Vier recepten en uitleg hoe u hem van melk maakt.",
+    "title": "Leipäjuusto. De Finse broodkaas die piept, met recepten",
+    "description": "Leipäjuusto is Finse piepkaas. Broodkaas uit de oven, warm met kruipbraamjam, in de koffie of in een salade. Vier recepten en waarom hij piept.",
+    "teaser": "Een gebakken kaas die piept tussen uw tanden. Vier recepten, waarvan een voor zelfgemaakte kaas.",
     "hero": {
       "eyebrow": "Recept",
       "title": "Leipäjuusto",
       "titleHighlight": "die piept.",
-      "subtitle": "Leipäjuusto (broodkaas) is een platte gebakken kaas die piept tussen uw tanden. Hier vindt u vier recepten en uitleg hoe u de kaas thuis maakt.",
+      "subtitle": "Leipäjuusto (broodkaas) is een platte gebakken kaas die piept tussen uw tanden. Hier vindt u vier recepten, waarvan een voor zelfgemaakte kaas.",
       "imageAlt": "Een vers gebakken leipäjuusto met bruine vlekken op een bakplaat in Ristijärvi, Kainuu, in augustus 2026",
       "primaryCta": "Bekijk de recepten",
       "secondaryCta": "Alle recepten",
@@ -2100,7 +2105,8 @@
         "In cijfers",
         "Waar te vinden",
         "Vragen"
-      ]
+      ],
+      "h1": "Leipäjuusto"
     },
     "intro": {
       "lead": "De kaas wordt van melk gemaakt, plat geperst en gebakken tot er bruine vlekken op zitten.",
@@ -2364,7 +2370,7 @@
   },
   "modernLapland": {
     "title": "Moderne Laplandse keuken en New Nordic",
-    "description": "Hoe Lapland in tien jaar van hotelbuffet naar chef-gedreven proefmenu’s ging: vijf New Nordic-technieken en de bordstijlen van de nieuwe Arctische keuken.",
+    "description": "Hoe Lapland in tien jaar van hotelbuffet naar proefmenu’s van topkoks ging. Vijf New Nordic-technieken en de bordstijlen van de nieuwe arctische keuken.",
     "hero": {
       "eyebrow": "Gids",
       "title": "Moderne Laplandse keuken",
@@ -2372,7 +2378,8 @@
       "subtitle": "Koks gebruiken rendier, vis uit het meer, bessen en kruiden op een nieuwe manier. Lees wat er op het bord ligt en waar u het kunt proeven.",
       "imageAlt": "Chocoladedessert met bosvruchten op een geribbeld keramisch bord bij Kieppi Kitchen & Bar in Saariselkä, oktober 2026",
       "primaryCta": "Waar te eten",
-      "secondaryCta": "Bekijk de recepten"
+      "secondaryCta": "Bekijk de recepten",
+      "h1": "Moderne Laplandse keuken en New Nordic"
     },
     "intro": {
       "lead": "In Lapland zijn er nu kleine restaurants waar de kok het menu bepaalt. Drie dingen hielpen ze op weg.",
@@ -2433,7 +2440,7 @@
     ],
     "techniques": {
       "kicker": "Woorden op de menukaart",
-      "headline": "Vijf technieken die op elk Laplands proefmenu opduiken.",
+      "headline": "Vijf woorden die u op de kaart kunt zien",
       "lead": "New Nordic betekent nieuwe keuken uit de Noordse landen. Op de kaart kunt u deze woorden tegenkomen.",
       "items": [
         {
@@ -2476,7 +2483,7 @@
     }
   },
   "foragingGuide": {
-    "title": "Plukken in Lapland: bessen en paddenstoelen",
+    "title": "Bessen plukken in Finland. Bessen en paddenstoelen in Lapland",
     "description": "Wat u in Lapland mag plukken en wanneer. Kalender voor bessen en paddenstoelen, het allemansrecht en vijf paddenstoelen die levensgevaarlijk kunnen zijn.",
     "hero": {
       "eyebrow": "Gids",
@@ -2485,7 +2492,8 @@
       "subtitle": "In Finland mag iedereen bessen en paddenstoelen plukken. Lees eerst wat u mag meenemen en waarvoor u moet oppassen.",
       "imageAlt": "Een door bessen gekleurde hand naast een bakje vers geplukte blauwe bosbessen in een Fins bos in juli",
       "primaryCta": "Bekijk tochten met een gids",
-      "secondaryCta": "Bekijk de recepten"
+      "secondaryCta": "Bekijk de recepten",
+      "h1": "Bessen plukken in Finland"
     },
     "intro": {
       "lead": "Bessen en paddenstoelen plukken is in Finland gewoon. Veel mensen gaan elk jaar het bos in.",
@@ -2563,7 +2571,7 @@
         "name": "Grote brandnetel (Urtica dioica)",
         "season": "Mei – augustus",
         "difficulty": "Makkelijk",
-        "location": "Randen van erven en voedselrijke grond",
+        "location": "Voedselrijke grond en randen van open plekken",
         "identification": "Getande bladeren die branden op de huid.",
         "tips": "Pluk jonge scheuten. Als u ze kookt of droogt, branden ze niet meer.",
         "safety": "Draag handschoenen. Pluk niet langs een weg.",
@@ -2637,7 +2645,7 @@
         "Vissen met één eenvoudige hengel en ijsvissen in de meeste meren. Vist u met kunstaas en bent u 18–69 jaar, betaal dan eerst de visserijbeheerheffing.",
         "Kort in een tent overnachten, als u ver van huizen blijft. In nationale parken alleen op aangewezen plekken.",
         "Zwemmen en u wassen in meren en rivieren.",
-        "Te voet en op ski’s over het ijs gaan. Voor een sneeuwscooter hebt u een route of toestemming van de grondeigenaar nodig."
+        "Te voet en op ski’s over het ijs gaan. Voor een sneeuwscooter hebt u een route of toestemming van de grondeigenaar nodig. Ga alleen het ijs op als een lokale gids zegt dat het houdt."
       ],
       "cannotHeadline": "U mag niet",
       "cannot": [
@@ -2659,14 +2667,15 @@
   },
   "foodTours": {
     "title": "Foodtours en eetbelevingen in Lapland",
-    "description": "Drie foodtours in Lapland. Lunch bij een rendierhoudersgezin in Inari, een restaurantronde in Rovaniemi en een bessentocht in Luosto. Boek online.",
+    "description": "Drie culinaire tochten in Lapland. Lunch bij een rendierhoudersfamilie in Inari, een restauranttour in Rovaniemi en bessen plukken in Luosto.",
     "hero": {
       "eyebrow": "Gids",
       "title": "Foodtours en eetbelevingen",
       "titleHighlight": "in Lapland",
       "subtitle": "Drie tours die u kunt boeken. Lunch bij een rendierhoudersgezin in Inari, een restaurantronde in Rovaniemi en een bessentocht in Luosto.",
       "imageAlt": "Gebakken kleine marenen op aardappelpuree met augurk, blokjes rode biet en een dipsaus bij Riipisen Riistaravintola in Ruka, oktober 2026",
-      "primaryCta": "Bekijk alles op GetYourGuide"
+      "primaryCta": "Bekijk alles op GetYourGuide",
+      "h1": "Foodtours en eetbelevingen in Lapland"
     },
     "intro": {
       "lead": "Op deze tours eet u lokaal eten en ontmoet u mensen die in Lapland wonen.",
@@ -2705,7 +2714,8 @@
           "Vervoer vanuit het dorp Inari, hoogstens 8 mensen"
         ],
         "location": "Inari",
-        "season": "Het hele jaar"
+        "season": "Het hele jaar",
+        "duration": "4 uur"
       },
       {
         "name": "Foodtour in Rovaniemi",
@@ -2718,7 +2728,8 @@
           "Begeleiding in het Engels"
         ],
         "location": "Rovaniemi",
-        "season": "Zie de boekingskalender"
+        "season": "Zie de boekingskalender",
+        "duration": "3,5 uur"
       },
       {
         "name": "Bessentocht in Luosto",
@@ -2731,7 +2742,8 @@
           "Misschien ziet u rendieren"
         ],
         "location": "Luosto",
-        "season": "Juli – oktober"
+        "season": "Juli – oktober",
+        "duration": "3 uur"
       }
     ],
     "imageLabels": {
@@ -2744,8 +2756,8 @@
     }
   },
   "michelinDining": {
-    "title": "Michelinsterren in Finland 2026 en waar u eet in Lapland",
-    "description": "Alle acht Michelinrestaurants van Finland in 2026 en de drie in Lapland die de rit waard zijn: openingstijden, reserveertermijnen en wat u bestelt.",
+    "title": "Michelinrestaurants in Finland en waar te eten in Lapland",
+    "description": "De Michelinrestaurants van Finland en drie restaurants in Lapland die de rit waard zijn. Openingstijden, reserveertermijnen en wat u bestelt.",
     "hero": {
       "eyebrow": "Gids",
       "title": "Michelinrestaurants",
@@ -2753,7 +2765,8 @@
       "subtitle": "Finland heeft acht restaurants met een Michelinster. Zes zijn er in Helsinki, één in Turku en één in Porvoo. In Lapland is er geen enkel, maar we vertellen over drie goede restaurants.",
       "imageAlt": "Zalm met dille op een handgemaakt blauw keramiek bord, op een terrastafel in Kuusamo, juli 2026",
       "primaryCta": "Bekijk de sterrenrestaurants",
-      "secondaryCta": "Drie restaurants in Lapland"
+      "secondaryCta": "Drie restaurants in Lapland",
+      "h1": "Michelinrestaurants in Finland"
     },
     "michelin": {
       "kicker": "MICHELIN Gids Noordse landen 2026",
@@ -2917,7 +2930,8 @@
       "kicker": "Over LaplandFood",
       "headline": "Over LaplandFood",
       "lead": "Waar de ingrediënten vandaan komen, wat Samische gezinnen koken en waar u in Lapland kunt eten. De site hoort bij het LaplandVibes-netwerk.",
-      "imageAlt": "Brandende berkenblokken in een gemetselde houtoven in een huisje in Kemijärvi, oktober 2026"
+      "imageAlt": "Brandende berkenblokken in een gemetselde houtoven in een huisje in Kemijärvi, oktober 2026",
+      "h1": "Over LaplandFood"
     },
     "why": {
       "headline": "Waarom deze site bestaat.",

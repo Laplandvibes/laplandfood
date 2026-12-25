@@ -6,7 +6,8 @@
     "subhead": "What people eat in Lapland, where the ingredients come from and how to cook the dishes at home.",
     "imageAlt": "A plate of poronkäristys: shaved reindeer on mashed potato with lingonberries and pickled cucumber",
     "ctaPrimary": "See the recipes",
-    "ctaSecondary": "Lapland ingredients"
+    "ctaSecondary": "Lapland ingredients",
+    "h1": "Finnish food from Lapland"
   },
   "newsletter": {
     "kicker": "The #LaplandVibes newsletter",
@@ -45,8 +46,8 @@
     ]
   },
   "home": {
-    "title": "Finnish Food: What Lapland Actually Eats",
-    "description": "Reindeer, cloudberries, Arctic char and the Sámi table: a field guide to Finnish Lapland’s food culture, from foraging forests to Michelin rooms.",
+    "title": "Finnish Food and Lapland Food, What the North Really Eats",
+    "description": "Reindeer, cloudberries, Arctic char and the Sámi table. A field guide to Finnish Lapland’s food culture, from foraging forests to Michelin rooms.",
     "intro": {
       "kicker": "About this site",
       "headline": "Finnish food, explained.",
@@ -162,8 +163,8 @@
     }
   },
   "localIngredients": {
-    "title": "Lapland Ingredients: Reindeer, Berries, Fish",
-    "description": "Six ingredients define Lapland’s kitchen: reindeer, cloudberries, bilberries & lingonberries, lake fish, wild mushrooms and herbs. Seasons, sourcing and taste.",
+    "title": "Lapland Ingredients. Reindeer, Berries, Fish",
+    "description": "Six ingredients define Lapland’s kitchen. Reindeer, cloudberries, bilberries, lingonberries, lake fish, wild mushrooms and herbs. Seasons, sourcing and taste.",
     "hero": {
       "eyebrow": "Guide",
       "title": "Lapland",
@@ -171,7 +172,8 @@
       "subtitle": "Reindeer, fish, berries, mushrooms and herbs. You see when each one is fresh and how it is used.",
       "imageAlt": "Creamy mushroom soup topped with fried mushrooms, with bread, at Riipisen Riistaravintola in Ruka, October 2026",
       "primaryCta": "Berries and mushrooms",
-      "secondaryCta": "See the recipes"
+      "secondaryCta": "See the recipes",
+      "h1": "Lapland ingredients"
     },
     "intro": {
       "lead": "Cooks in Lapland use only a few ingredients.",
@@ -179,7 +181,7 @@
         {
           "n": "01",
           "title": "Six ingredients",
-          "body": "Reindeer, lake fish, berries, mushrooms, herbs and milk. Most dishes in Lapland are made from these."
+          "body": "Reindeer, cloudberry, forest berries, fish, mushrooms and herbs. Most dishes in Lapland are made from these."
         },
         {
           "n": "02",
@@ -234,7 +236,7 @@
         "season": "Mid-July to early August",
         "description": "An orange berry that grows on bogs. It is picked by hand, so it is expensive.",
         "nutritional": "Sharp, with a taste of honey",
-        "uses": "Jam, desserts and liqueur"
+        "uses": "Jam and desserts"
       }
     ],
     "labels": {
@@ -330,7 +332,7 @@
     }
   },
   "cloudberry": {
-    "title": "Cloudberry: the wild berry nobody can farm",
+    "title": "Cloudberry, the Wild Berry Nobody Can Farm",
     "description": "What cloudberries taste like, when the short Lapland season peaks, why farming keeps failing, what a kilo costs in Rovaniemi and where to taste hilla.",
     "hero": {
       "eyebrow": "Berry guide",
@@ -346,9 +348,10 @@
         "Who may pick",
         "Farming",
         "Price",
-        "Jam and liqueur",
+        "Jam and desserts",
         "Where to taste"
-      ]
+      ],
+      "h1": "Cloudberry, the wild berry nobody can farm"
     },
     "intro": {
       "lead": "Each stem has only one berry, and it ripens within a few weeks.",
@@ -448,11 +451,6 @@
           "imageAlt": "A spoonful of homemade cloudberry jam, whole berries and seeds and all"
         },
         {
-          "title": "Cloudberry liqueur",
-          "body": "Cloudberry liqueur is sweet. People drink it cold after a meal or pour it over ice cream.",
-          "imageAlt": "Two bottles of Chymos Lakka cloudberry liqueur on a sunlit windowsill, with the sea behind"
-        },
-        {
           "title": "Cloudberry parfait",
           "body": "A parfait is a frozen dessert. Many restaurants in Lapland make it with cloudberries.",
           "imageAlt": "Ice cream with cloudberries and a lace biscuit in a wooden kuksa cup in Abisko, Swedish Lapland"
@@ -506,8 +504,8 @@
     }
   },
   "berries": {
-    "title": "Finnish Berries: Cloudberry, Bilberry, Lingonberry, Sea Buckthorn",
-    "description": "The four wild berries that define Finnish food: what each tastes like, when it ripens, where it grows and how to pick it under everyman's right.",
+    "title": "Finnish Berries. Cloudberry, Bilberry, Lingonberry and More",
+    "description": "The four wild berries that define Finnish food. What each tastes like, when it ripens, where it grows and how to pick it under everyman's right.",
     "hero": {
       "eyebrow": "Berry guide",
       "title": "Finnish",
@@ -515,7 +513,8 @@
       "subtitle": "Cloudberry, bilberry, lingonberry and sea buckthorn. What they taste like, when they ripen and where they grow.",
       "imageAlt": "Wooden duckboards leading across an open mire towards a bare fell at Salla, low cloud overhead",
       "primaryCta": "Read the picking guide",
-      "secondaryCta": "All ingredients"
+      "secondaryCta": "All ingredients",
+      "h1": "Finnish berries"
     },
     "intro": {
       "lead": "The berries ripen one after another from July to October.",
@@ -635,7 +634,7 @@
           "name": "Arctic bramble",
           "latin": "Rubus arcticus",
           "when": "July–August",
-          "body": "A rare, fragrant berry. It is used in liqueur. You seldom find it in the wild."
+          "body": "A rare, fragrant berry. You seldom find it in the wild."
         },
         {
           "name": "Bog bilberry",
@@ -674,7 +673,7 @@
     }
   },
   "lingonberry": {
-    "title": "Lingonberry: Finland's Everyday Wild Berry",
+    "title": "Lingonberry. Finland's Everyday Wild Berry",
     "description": "What lingonberries taste like, when the Finnish season runs, why they keep without sugar, how they differ from cranberries and where to eat them in Lapland.",
     "hero": {
       "eyebrow": "Berry guide",
@@ -692,7 +691,8 @@
         "Price",
         "Jam and crushed berries",
         "Where to taste"
-      ]
+      ],
+      "h1": "Lingonberry"
     },
     "intro": {
       "lead": "Lingonberries grow in dry pine forests all over Finland. People eat them with porridge and meat.",
@@ -852,7 +852,7 @@
     }
   },
   "bilberry": {
-    "title": "Bilberry: Finland's Wild Blueberry",
+    "title": "Bilberry. Finland's Wild Blueberry",
     "description": "Why the Finnish bilberry is not a blueberry, what it tastes like, when the Lapland season peaks, what pickers are paid, and how to eat it from pie to soup.",
     "hero": {
       "eyebrow": "Berry guide",
@@ -870,7 +870,8 @@
         "Price",
         "Pie and soup",
         "Where to taste"
-      ]
+      ],
+      "h1": "Bilberry. Finland's wild blueberry"
     },
     "captions": {
       "taste": "Bilberries picked in the forest at Salla, August 2026",
@@ -1031,7 +1032,7 @@
     }
   },
   "seaBuckthorn": {
-    "title": "Sea Buckthorn: Finland's Sourest Berry",
+    "title": "Sea Buckthorn. Finland's Sourest Berry",
     "description": "What sea buckthorn tastes like, where it grows wild along the Gulf of Bothnia, when it ripens, why it is picked among thorns and how Finns drink and cook it.",
     "hero": {
       "eyebrow": "Berry guide",
@@ -1049,7 +1050,8 @@
         "Vitamin C",
         "Juice and jam",
         "Where to taste"
-      ]
+      ],
+      "h1": "Sea buckthorn"
     },
     "intro": {
       "lead": "Sea buckthorn is an orange, very sour berry. It grows on a thorny bush by the sea.",
@@ -1206,8 +1208,8 @@
     }
   },
   "traditionalRecipes": {
-    "title": "Sámi Food & Traditional Lapland Recipes",
-    "description": "Four dishes from the Sámi kitchen: bidos reindeer stew, gahkku flatbread, Sápmi fish soup and wild-berry kissel. Full recipes and the eight-season calendar.",
+    "title": "Sámi Food and Traditional Lapland Recipes",
+    "description": "Four dishes from the Sámi kitchen. Bidos reindeer stew, gahkku flatbread, Sápmi fish soup and wild-berry kissel. Full recipes and the eight-season calendar.",
     "hero": {
       "eyebrow": "Recipes",
       "title": "Sámi food",
@@ -1215,7 +1217,8 @@
       "subtitle": "Four dishes that Sámi families still cook. You get the recipes and a little background.",
       "imageAlt": "A snow-covered goahti, the traditional Sámi hut, among pines in Inari in March sunshine",
       "primaryCta": "See the recipes",
-      "secondaryCta": "New food from Lapland"
+      "secondaryCta": "New food from Lapland",
+      "h1": "Sámi food and traditional Lapland recipes"
     },
     "intro": {
       "lead": "People still cook these dishes on weekdays and at celebrations.",
@@ -1257,7 +1260,7 @@
     },
     "sapmi": {
       "kicker": "The Sámi",
-      "headline": "Sápmi, one of Europe's oldest cuisines.",
+      "headline": "Where the Sámi live",
       "lead": "The Sámi are an Indigenous people. Their homeland, Sápmi, lies in the north of Finland, Sweden, Norway and Russia.",
       "items": [
         {
@@ -1530,8 +1533,8 @@
     }
   },
   "lohikeitto": {
-    "title": "Lohikeitto (Finnish Salmon Soup): Recipe and Where to Eat It",
-    "description": "How Finns make lohikeitto: salmon, potato, onion, allspice and dill, usually with cream. Plus a clear version, a fish stock and where to eat it in Lapland.",
+    "title": "Lohikeitto (Finnish Salmon Soup). Recipe and Where to Eat It",
+    "description": "How Finns make lohikeitto. Salmon, potato, onion, allspice and dill, usually with cream. Plus a clear version, a fish stock and where to eat it in Lapland.",
     "teaser": "Salmon, potato and dill. Three recipes and six restaurants in Lapland that serve it.",
     "hero": {
       "eyebrow": "Recipe",
@@ -1548,7 +1551,8 @@
         "In numbers",
         "Where to eat it",
         "Questions"
-      ]
+      ],
+      "h1": "Lohikeitto (Finnish salmon soup)"
     },
     "intro": {
       "lead": "Lohikeitto is everyday home food. In October 2026 a bowl cost €12–19.80 in Lapland's restaurants.",
@@ -1656,7 +1660,7 @@
     },
     "about": {
       "kicker": "What it is",
-      "headline": "Lapland's two salmon rivers",
+      "headline": "Lapland's two salmon rivers.",
       "p1": "We checked the menus of six restaurants in Lapland. At four the soup is creamy. Only Roka in Rovaniemi says where its salmon comes from. Its stock is made from salmon that Toni from the kitchen caught.",
       "p2": "The <strong>Tornionjoki</strong> runs on the border of Finland and Sweden. Baltic salmon swim up it to spawn. In summer 2025 about 45,000 salmon went up the river. In summer 2026 one angler could keep at most two.",
       "p3": "The <strong>Tenojoki</strong> runs on the border of Finland and Norway in Utsjoki. Salmon fishing is an important part of Sámi culture. The salmon declined fast, and fishing was banned in 2021. The ban was still in force in 2026. Only a few permits were given, to keep the Sámi fishing tradition alive.",
@@ -1811,8 +1815,8 @@
     }
   },
   "poronkaristys": {
-    "title": "Poronkäristys (Sautéed Reindeer): Recipe and Where to Eat It",
-    "description": "How Finns make poronkäristys: thin-shaved reindeer browned in butter, simmered soft and served on mashed potato with lingonberries. Oven method, prices.",
+    "title": "Poronkäristys (Sautéed Reindeer). Recipe and Where to Eat It",
+    "description": "How Finns make poronkäristys. Thin-shaved reindeer browned in butter, simmered soft and served on mashed potato with lingonberries. Oven method, prices.",
     "teaser": "Thinly sliced reindeer, fried in butter and simmered until tender. A recipe for the pan and the oven.",
     "hero": {
       "eyebrow": "Recipe",
@@ -1829,7 +1833,8 @@
         "In numbers",
         "Where to eat it",
         "Questions"
-      ]
+      ],
+      "h1": "Poronkäristys (sautéed reindeer)"
     },
     "intro": {
       "lead": "You need only reindeer, fat, water and salt. People used to cook it at logging camps and reindeer round-ups.",
@@ -2082,9 +2087,9 @@
     }
   },
   "leipajuusto": {
-    "title": "Leipäjuusto: Finnish Squeaky Cheese, How to Eat and Make It",
+    "title": "Leipäjuusto. Finnish Squeaky Cheese, How to Eat and Make It",
     "description": "Leipäjuusto is Finland's oven-browned squeaky cheese, eaten warm with cloudberry jam, in coffee or in salad. Four recipes, origins and why it squeaks.",
-    "teaser": "A baked cheese that squeaks when you bite it. Four recipes, and how to make it from milk.",
+    "teaser": "A baked cheese that squeaks when you bite it. Four recipes, one of them for making it at home from milk.",
     "hero": {
       "eyebrow": "Recipe",
       "title": "Leipäjuusto",
@@ -2100,7 +2105,8 @@
         "In numbers",
         "Where to find it",
         "Questions"
-      ]
+      ],
+      "h1": "Leipäjuusto"
     },
     "intro": {
       "lead": "The cheese is made from milk, pressed flat and baked until it has brown spots.",
@@ -2363,8 +2369,8 @@
     }
   },
   "modernLapland": {
-    "title": "Modern Lapland Cuisine & New Nordic Cooking",
-    "description": "How Lapland went from hotel buffets to chef-led tasting menus in a decade: five New Nordic techniques and plate styles that define the new Arctic kitchen.",
+    "title": "Modern Lapland Cuisine and New Nordic Cooking",
+    "description": "How Lapland went from hotel buffets to chef-led tasting menus in a decade. Five New Nordic techniques and plate styles that define the new Arctic kitchen.",
     "hero": {
       "eyebrow": "Guide",
       "title": "Modern Lapland cuisine",
@@ -2372,7 +2378,8 @@
       "subtitle": "Chefs use reindeer, lake fish, berries and herbs in new ways. Read what is on the plate and where to taste it.",
       "imageAlt": "Chocolate dessert with forest berries on a ridged ceramic plate at Kieppi Kitchen & Bar in Saariselkä, October 2026",
       "primaryCta": "Where to eat",
-      "secondaryCta": "See the recipes"
+      "secondaryCta": "See the recipes",
+      "h1": "Modern Lapland cuisine and New Nordic cooking"
     },
     "intro": {
       "lead": "Lapland now has small restaurants where the chef decides the menu. Three things helped them start.",
@@ -2433,7 +2440,7 @@
     ],
     "techniques": {
       "kicker": "Words on the menu",
-      "headline": "Five techniques that show up on every Lapland tasting menu.",
+      "headline": "Five words you may see on the menu",
       "lead": "New Nordic means new food from the Nordic countries. You may see these words on a menu.",
       "items": [
         {
@@ -2476,7 +2483,7 @@
     }
   },
   "foragingGuide": {
-    "title": "Lapland Foraging Guide: Berries & Mushrooms",
+    "title": "Foraging in Finland. A Lapland Guide to Berries and Mushrooms",
     "description": "What you may pick in Finland and when. A calendar for berries and mushrooms, everyone's rights, and five mushrooms that can be life-threatening.",
     "hero": {
       "eyebrow": "Guide",
@@ -2485,7 +2492,8 @@
       "subtitle": "In Finland anyone may pick berries and mushrooms. First read what you may take and what to watch out for.",
       "imageAlt": "A berry-stained hand beside a tub of freshly picked bilberries in a Finnish forest in July",
       "primaryCta": "See guided walks",
-      "secondaryCta": "See the recipes"
+      "secondaryCta": "See the recipes",
+      "h1": "Foraging in Finland"
     },
     "intro": {
       "lead": "Picking berries and mushrooms is common in Finland. Many people go to the forest every year.",
@@ -2637,7 +2645,7 @@
         "Fish with a simple rod or through the ice in most lakes. If you use a lure and are aged 18–69, pay the fisheries management fee first.",
         "Camp for a short time if you stay well away from houses. In national parks only at marked sites.",
         "Swim and wash in lakes and rivers.",
-        "Cross the ice on foot or on skis. For a snowmobile you need a route or the landowner's permission."
+        "Cross the ice on foot or on skis. For a snowmobile you need a route or the landowner's permission. Go on the ice only when a local guide says it will hold."
       ],
       "cannotHeadline": "You may not",
       "cannot": [
@@ -2658,7 +2666,7 @@
     }
   },
   "foodTours": {
-    "title": "Lapland Food Tours & Cooking Experiences",
+    "title": "Lapland Food Tours and Dining Experiences",
     "description": "Three food tours in Lapland. Lunch with a reindeer herding family in Inari, a restaurant tour in Rovaniemi and berry picking in Luosto. Book online.",
     "hero": {
       "eyebrow": "Guide",
@@ -2666,7 +2674,8 @@
       "titleHighlight": "and dining experiences",
       "subtitle": "Three tours you can book. Lunch with a reindeer herding family in Inari, a restaurant tour in Rovaniemi and berry picking in Luosto.",
       "imageAlt": "Fried vendace on mashed potato with pickled cucumber, diced beetroot and a dip at Riipisen Riistaravintola in Ruka, October 2026",
-      "primaryCta": "See all on GetYourGuide"
+      "primaryCta": "See all on GetYourGuide",
+      "h1": "Lapland food tours and dining experiences"
     },
     "intro": {
       "lead": "On these tours you eat local food and meet people who live in Lapland.",
@@ -2705,7 +2714,8 @@
           "Transport from Inari village, at most 8 people"
         ],
         "location": "Inari",
-        "season": "Year-round"
+        "season": "Year-round",
+        "duration": "4 hours"
       },
       {
         "name": "Rovaniemi food tour",
@@ -2718,7 +2728,8 @@
           "Guided in English"
         ],
         "location": "Rovaniemi",
-        "season": "See the booking calendar"
+        "season": "See the booking calendar",
+        "duration": "3.5 hours"
       },
       {
         "name": "Berry picking at Luosto",
@@ -2731,7 +2742,8 @@
           "You may see reindeer"
         ],
         "location": "Luosto",
-        "season": "July – October"
+        "season": "July – October",
+        "duration": "3 hours"
       }
     ],
     "imageLabels": {
@@ -2744,8 +2756,8 @@
     }
   },
   "michelinDining": {
-    "title": "Michelin stars in Finland 2026 and where to eat in Lapland",
-    "description": "All 8 Michelin-starred restaurants in Finland in 2026, plus the 3 Lapland rooms worth the drive: opening hours, booking windows and what to order.",
+    "title": "Michelin Star Restaurants in Finland, Where to Eat in Lapland",
+    "description": "The Michelin-starred restaurants in Finland, plus three Lapland dining rooms worth the drive. Opening hours, booking windows and what to order.",
     "hero": {
       "eyebrow": "Guide",
       "title": "Michelin star restaurants",
@@ -2753,11 +2765,12 @@
       "subtitle": "Finland has eight restaurants with a Michelin star. Six are in Helsinki, one in Turku and one in Porvoo. Lapland has none, but we tell you about three good restaurants there.",
       "imageAlt": "Salmon with dill on a handmade blue ceramic plate, on a terrace table in Kuusamo, July 2026",
       "primaryCta": "See the starred restaurants",
-      "secondaryCta": "Three restaurants in Lapland"
+      "secondaryCta": "Three restaurants in Lapland",
+      "h1": "Michelin star restaurants in Finland"
     },
     "michelin": {
       "kicker": "MICHELIN Guide Nordic Countries 2026",
-      "headline": "Finland's eight starred restaurants",
+      "headline": "Finland's eight starred restaurants.",
       "lead": "The latest list came out on 1 June 2026. Grön got its second star and Boreal its first. The list changes every year, so check it before you book.",
       "map": {
         "legendStars": "Starred restaurants 2026",
@@ -2917,7 +2930,8 @@
       "kicker": "About LaplandFood",
       "headline": "About LaplandFood",
       "lead": "Where the ingredients come from, what Sámi families cook and where to eat in Lapland. The site is part of the LaplandVibes network.",
-      "imageAlt": "Birch logs burning in a wood-fired masonry oven at a cabin in Kemijärvi, October 2026"
+      "imageAlt": "Birch logs burning in a wood-fired masonry oven at a cabin in Kemijärvi, October 2026",
+      "h1": "About LaplandFood"
     },
     "why": {
       "headline": "Why this site exists.",
@@ -2996,7 +3010,7 @@
       "footnote": "All LaplandVibes sites are listed at the bottom of the page."
     },
     "contact": {
-      "headline": "Get in touch",
+      "headline": "Get in touch.",
       "p1Prefix": "Ask, suggest or correct. Write to",
       "p1Suffix": ". We answer in Finnish or English.",
       "p2": "<strong>Did you spot a mistake?</strong> Tell us and we will correct it.",

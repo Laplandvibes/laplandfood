@@ -96,5 +96,23 @@
     "label": "Foto: ",
     "labelMany": "Fotos: ",
     "modified": "modificada"
+  },
+  "ui": {
+    "onPage": "En esta página",
+    "inShort": "En resumen",
+    "confused": "Se confunde con",
+    "poisonCall": "Llamar al centro de toxicología",
+    "keepAwake": "Mantener la pantalla encendida",
+    "awakeOn": "La pantalla sigue encendida",
+    "duration": "Duración",
+    "place": "Lugar",
+    "when": "Cuándo",
+    "booking": "Reserva",
+    "chooseSeason": "Elija una estación",
+    "now": "Ahora",
+    "prev": "Anterior",
+    "next": "Siguiente",
+    "photoCredits": "Créditos de las fotos",
+    "checked": "Comprobado"
   }
 }
