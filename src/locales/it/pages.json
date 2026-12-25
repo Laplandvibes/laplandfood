@@ -2557,7 +2557,7 @@
         "identification": "Porcino: cappello marrone, gambo bianco, sotto spugnoso. Lattario: forma a imbuto, lattice bianco al taglio.",
         "tips": "Essicchi subito dopo la raccolta. Impari prima a identificare al 100 %.",
         "safety": "Alcuni funghi sono mortali. Se non è sicuro, non lo mangi.",
-        "sustainability": "Tagli al piede, non danneggi il micelio sottostante."
+        "sustainability": "Lasci dove sono i funghi che non conosce."
       },
       {
         "name": "Ortica (Urtica dioica)",
@@ -2595,7 +2595,7 @@
       "items": [
         {
           "month": "Maggio",
-          "body": "La neve si ritira. Prime ortiche, prime giovani foglie di betulla, linfa di betulla (forata dal tronco e bevuta fresca, usata in sciroppo o fermentata). Freddo, ma l'anno della raccolta è iniziato."
+          "body": "La neve si scioglie e spuntano le prime ortiche. La linfa di betulla si può raccogliere solo con il permesso del proprietario del terreno."
         },
         {
           "month": "Giugno",

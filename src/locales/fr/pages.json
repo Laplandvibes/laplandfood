@@ -2557,7 +2557,7 @@
         "identification": "Cèpe : chapeau brun, pied blanc, dessous spongieux. Lactaire : forme d'entonnoir, latex laiteux à la coupe.",
         "tips": "Sécher immédiatement après cueillette. Apprenez à identifier à 100 % d'abord.",
         "safety": "Certains champignons sont mortels. Si vous n’êtes pas sûr, ne le mangez pas.",
-        "sustainability": "Couper au pied, ne pas abîmer le mycélium."
+        "sustainability": "Laissez sur place les champignons que vous ne connaissez pas."
       },
       {
         "name": "Ortie (Urtica dioica)",
@@ -2595,7 +2595,7 @@
       "items": [
         {
           "month": "Mai",
-          "body": "La neige recule. Premières orties, premières jeunes feuilles de bouleau, sève de bouleau (perforée du tronc et bue fraîche, utilisée en sirop ou fermentée). Froid, mais l'année de cueillette est lancée."
+          "body": "La neige fond et les premières orties sortent. La sève de bouleau ne se récolte qu’avec l’autorisation du propriétaire du terrain."
         },
         {
           "month": "Juin",
