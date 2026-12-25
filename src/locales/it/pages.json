@@ -152,7 +152,7 @@
         },
         {
           "question": "I visitatori possono raccogliere bacche e funghi in Finlandia?",
-          "answer": "Sì. Il diritto di accesso alla natura finlandese (jokamiehenoikeus) consente a chiunque, residente o visitatore, di raccogliere bacche, funghi ed erbe selvatiche quasi ovunque, boschi privati compresi. Prima di raccogliere, però, impari a riconoscere i funghi: nei boschi finlandesi crescono specie letali come l’amanita falloide e l’amanita virosa. Per la prima volta, un’escursione guidata di raccolta è l’ingresso più sicuro."
+          "answer": "Sì. Può raccogliere bacche e funghi nel bosco senza permesso. Mangi solo le specie che conosce con certezza, perché alcuni funghi sono mortali. Cominci con una guida."
         },
         {
           "question": "Quando è la stagione della mora artica in Lapponia?",
@@ -219,7 +219,7 @@
         "name": "Pesce di lago artico",
         "season": "Tutto l'anno · pesca sul ghiaccio in inverno",
         "description": "Pesci di laghi cristallini, coregone, luccio, persico, trota. La pesca sul ghiaccio è una tradizione invernale amata in tutta la Lapponia.",
-        "nutritional": "Omega-3, proteine, fosforo",
+        "nutritional": "Cuocere o congelare prima di mangiare",
         "uses": "Affumicatura, salatura, griglia, zuppa cremosa"
       },
       {
@@ -276,19 +276,19 @@
       ]
     },
     "fishDeep": {
-      "kicker": "Approfondimento · Pesce di lago",
+      "kicker": "Pesce di lago",
       "headline": "Perché la pesca sul ghiaccio dà il miglior pesce dell'anno.",
       "imageAlt": "Pesce affumicato con aioli su un piatto di gres grigio su un tavolo di pino al sole, su una terrazza a Kuusamo",
-      "p1": "La Lapponia si estende su circa 6.000 laghi, la maggior parte abbastanza puliti da poterne bere l'acqua durante un trekking di lunga distanza. I quattro pesci che contano in tavola sono il <strong>coregone (siika)</strong>, il <strong>luccio (hauki)</strong>, il <strong>persico (ahven)</strong> e la <strong>trota fario / salmerino artico (taimen / nieriä)</strong>. Tutti e quattro sono nativi, tutti e quattro vengono pescati in quantità commerciale sia da piccoli pescatori sia da appassionati di pesca sul ghiaccio, tutti e quattro compaiono in forme diverse nei menù della Lapponia.",
-      "p2": "La pesca sul ghiaccio, <em>pilkkiminen</em>, è più di un passatempo locale. È il metodo di pesca che dà il pesce di lago artico più saporito dell'anno. Ecco perché: in inverno, l'acqua del lago è al suo punto più freddo e limpido. Il metabolismo dei pesci rallenta, i depositi di grasso si rassodano e i parassiti muoiono (niente vettori d'acqua calda). La polpa di un coregone pescato sul ghiaccio a febbraio è più densa, più dolce e dal sapore più pulito dello stesso pesce pescato a luglio. Gli chef della Lapponia tarano i menù attorno a questo.",
-      "p3": "La tecnica in sé è semplice, perforare un foro attraverso 50–80 cm di ghiaccio, calare una piccola esca con un singolo amo, aspettare, ma richiede temperature spesso inferiori a −15 °C. L'approccio tradizionale prevedeva di coprire il foro tra una visita e l'altra perché non ghiacciasse di nuovo. Oggi la maggior parte usa tende isolate (un piccolo riparo da pesca è economico e cambia completamente l'esperienza).",
-      "p4Prefix": "In un menù: coregone leggermente affumicato (<em>graavisiika</em>) e uova di luccio su segale sono antipasti quotidiani in Lapponia. Una trota fario intera arrostita è il classico secondo. La zuppa di pesce sápmi (ricetta sulla",
+      "p1": "Nei laghi della Lapponia ci sono <strong>coregone (siika)</strong>, <strong>luccio (hauki)</strong>, <strong>pesce persico (ahven)</strong> e <strong>trota e salmerino (taimen, nieriä)</strong>. Chieda al ristorante da dove viene il pesce del giorno.",
+      "p2": "Il pesce è buono anche in inverno, quando l’acqua è fredda. Si ricordi di cuocerlo bene. Luccio, pesce persico e altri pesci di lago possono avere larve di tenia. Se mangia il pesce crudo o marinato, prima lo congeli per almeno 24 ore a −20 °C.",
+      "p3": "Per la pesca sul ghiaccio si fa un foro e si cala la lenza in acqua. Vada sul ghiaccio solo con una guida locale, perché dove c’è corrente è debole. Si resta seduti a lungo, quindi si vesta pesante.",
+      "p4Prefix": "Al ristorante può assaggiare coregone affumicato, uova di pesce o trota in padella. La ricetta della zuppa di pesce è sulla",
       "p4LinkLabel": "pagina ricette",
-      "p4Suffix": ") usa ciò che i pescatori hanno portato quella settimana.",
+      "p4Suffix": ".",
       "subheads": [
-        "Perché il pesce d'inverno è il più buono",
-        "Come funziona davvero la pesca sul ghiaccio",
-        "Nel piatto"
+        "Cuocere o congelare",
+        "Come si pesca sul ghiaccio",
+        "Al ristorante"
       ],
       "caption": "Pesce affumicato, aioli e pane di segale su una terrazza di Kuusamo, luglio 2026"
     },
@@ -588,7 +588,7 @@
         {
           "period": "Agosto",
           "title": "Mirtillo nero",
-          "body": "Arbusti di sottobosco ovunque: il mese in cui la Finlandia riempie i congelatori."
+          "body": "I mirtilli neri si trovano ovunque nei boschi. Molti li congelano per l’inverno."
         },
         {
           "period": "Settembre",
@@ -2446,7 +2446,7 @@
         },
         {
           "title": "Salatura a freddo & affumicatura a freddo",
-          "body": "La salatura con sale e zucchero (graavi) è secolare; l'affumicatura a freddo lo è ancora di più. Le cucine New Nordic combinano entrambe. Un graavisiika (coregone marinato) affumicato a freddo per 4 ore è l'apertura di pesce più servita nell'alta cucina della Lapponia. Il pesce è tecnicamente crudo e la consistenza è setosa."
+          "body": "Il pesce si condisce con sale e zucchero, e a volte si affumica anche a freddo. Resta crudo. Se lo prepara a casa, prima congeli il pesce per almeno 24 ore a −20 °C. Donne in gravidanza, anziani e persone con difese immunitarie basse non devono mangiare pesce marinato o affumicato a freddo senza scaldarlo."
         },
         {
           "title": "Guarnizioni dal bosco",
@@ -2477,7 +2477,7 @@
   },
   "foragingGuide": {
     "title": "Raccolta in Lapponia: bacche e funghi",
-    "description": "Il diritto di accesso alla natura permette di raccogliere bacche e funghi quasi ovunque in Finlandia.",
+    "description": "Che cosa si può raccogliere in Lapponia e quando. Calendario di bacche e funghi, diritto di accesso alla natura e cinque funghi che possono essere mortali.",
     "hero": {
       "eyebrow": "Guida 04 · Raccolta",
       "title": "La dispensa",
@@ -2509,7 +2509,7 @@
     },
     "alert": {
       "kicker": "Legga prima questo",
-      "body": "L'avvelenamento da funghi è reale e irreversibile. Se non riesce a identificare un fungo con certezza del 100 %, con l’aiuto di una guida o, meglio, di un esperto del posto, lo lasci stare. Per la prima uscita, prenoti una passeggiata guidata; un pomeriggio con una guida vale una stagione di tentativi."
+      "body": "Mangi solo funghi e piante che conosce con certezza. Alcuni sono mortali. La prima volta vada con una guida. Se sospetta un’intossicazione, chiami subito il centro antiveleni finlandese, 0800 147 111. Risponde 24 ore su 24."
     },
     "labels": {
       "where": "Dove cresce",
@@ -2526,7 +2526,7 @@
         "location": "Boschi di conifere e brughiere",
         "identification": "Arbusto basso, foglie ovali, bacche blu-nero scuro. Macchia dita e lingua di blu.",
         "tips": "Picco a metà agosto. Raccolga solo bacche pienamente mature.",
-        "safety": "Non si confonde con specie tossiche simili: sicuro da raccogliere.",
+        "safety": "Non lo confonda con l’uva di volpe (Paris quadrifolia), che è velenosa. Ha una sola bacca scura sopra quattro foglie.",
         "sustainability": "Non raccolga più di metà delle bacche di una stessa pianta."
       },
       {
@@ -2536,7 +2536,7 @@
         "location": "Pinete asciutte e brughiere",
         "identification": "Piccolo arbusto sempreverde, foglie lucide e rotonde, bacche rosso vivo in grappoli.",
         "tips": "Si conserva bene dopo una gelata. Attenda la maturazione completa.",
-        "safety": "Distinto da tutte le bacche velenose, facile da identificare.",
+        "safety": "Non lo confonda con il mughetto, la cui bacca rossa è velenosa. Il mughetto ha foglie grandi e morbide.",
         "sustainability": "Lasci indisturbate le piante giovani e piccole."
       },
       {
@@ -2546,7 +2546,7 @@
         "location": "Torbiere e paludi",
         "identification": "Pianta bassa, foglie a tre lobi, una sola bacca color ambra-arancio per stelo.",
         "tips": "Raccolga solo bacche pienamente mature. Deperibili, lavori subito.",
-        "safety": "Presente solo in terreno paludoso: faccia attenzione a dove mette i piedi.",
+        "safety": "In una torbiera si può sprofondare. Cammini da un ciuffo d'erba all'altro e dica a qualcuno dove va.",
         "sustainability": "Rarità artica. Prenda solo ciò che Le serve."
       },
       {
@@ -2556,7 +2556,7 @@
         "location": "Vecchie peccete e boschi misti",
         "identification": "Porcino: cappello marrone, gambo bianco, sotto spugnoso. Lattario: forma a imbuto, lattice bianco al taglio.",
         "tips": "Essicchi subito dopo la raccolta. Impari prima a identificare al 100 %.",
-        "safety": "CRITICO: confermi sempre l'identificazione prima di mangiare.",
+        "safety": "Alcuni funghi sono mortali. Se non è sicuro, non lo mangi.",
         "sustainability": "Tagli al piede, non danneggi il micelio sottostante."
       },
       {
@@ -2566,26 +2566,26 @@
         "location": "Terreno ricco, vicino a edifici e radure",
         "identification": "Foglie seghettate, urticano al contatto con pelle nuda.",
         "tips": "Raccolga i germogli giovani. L'effetto urticante scompare del tutto dopo essiccazione o cottura.",
-        "safety": "Usi guanti per la raccolta.",
+        "safety": "Usi i guanti. Non raccolga accanto a una strada.",
         "sustainability": "Raccolga solo le foglie più alte, lasci intatte le radici."
       }
     ],
     "mushroomSafety": {
-      "kicker": "Sicurezza dei funghi",
+      "kicker": "Funghi",
       "headline": "Lo legga prima di raccogliere un solo fungo.",
-      "p1": "La conversazione sulla sicurezza dei funghi in Finlandia è calma, precisa e senza compromessi. È il rischio più controllato nella cultura della raccolta. Nella maggior parte degli anni il Centro finlandese di informazione tossicologica gestisce qualche centinaio di chiamate legate ai funghi; gli avvelenamenti gravi sono rari; i rari decessi sono stati collegati all'amanita falloide (<em>Amanita phalloides</em>) e all'amanita virosa (<em>Amanita virosa</em>). Le due non si somigliano: l'amanita falloide è verde oliva, l'amanita virosa bianca candida.",
-      "p2": "<strong>L'amanita falloide e l'amanita virosa sono presenti nei boschi finlandesi.</strong> Entrambe sono mortali anche in piccole quantità, non esiste antidoto e la tossicità è ritardata (si sta bene per 6–24 ore, poi il fegato inizia a cedere). L'amanita virosa è bianca, sembra innocua e cresce in peccete e betulleti in tutto il paese, Lapponia inclusa. Diversi altri funghi finlandesi comuni sono gastrotossici, allucinogeni o semplicemente sgradevoli.",
-      "rulesIntro": "<strong>Le cinque regole che ogni raccoglitore finlandese segue:</strong>",
+      "p1": "In Finlandia crescono circa 50 funghi velenosi. Cinque di questi possono essere mortali anche in piccole quantità. Sono l’<strong>angelo distruttore</strong> (<em>Amanita virosa</em>), la <strong>tignosa verdognola</strong> (<em>Amanita phalloides</em>), il <strong>cortinario mortale</strong> (<em>Cortinarius rubellus</em>), la <strong>galerina velenosa</strong> (<em>Galerina marginata</em>) e la <strong>falsa spugnola</strong> (<em>Gyromitra esculenta</em>).",
+      "p2": "L’angelo distruttore è tutto bianco. Il cortinario mortale è bruno-rossastro e ha una gobba al centro del cappello. Entrambi crescono in tutta la Finlandia, anche in Lapponia. <strong>I sintomi arrivano tardi.</strong> Con l’angelo distruttore iniziano di solito dopo 6–24 ore. Con il cortinario mortale di norma iniziano solo dopo tre giorni. Se sospetta un’intossicazione, chiami subito il centro antiveleni finlandese, 0800 147 111. Conservi il fungo perché possa essere identificato.",
+      "rulesIntro": "<strong>Cinque regole</strong>",
       "rules": [
-        "Se non è certo al 100 % della specie, non al 90 %, non «sembra un porcino», non lo raccolga. Senza eccezioni.",
-        "Confronti con almeno due fonti indipendenti: una guida, un'app di identificazione come iNaturalist e idealmente un essere umano esperto.",
-        "Faccia attenzione a <em>tutto</em>: forma del cappello, lamelle o pori, anello del gambo, base del gambo (estragga sempre tutto, molte specie mortali si riconoscono dalla volva alla base), sporata, odore, dove cresce, su cosa.",
-        "Non giudichi mai un fungo da una sola angolazione. Porti il fungo intero a casa e ricontrolli con buona luce. Al minimo dubbio, lo butti.",
-        "Cuocia tutti i funghi selvatici prima di mangiarli, anche quelli tecnicamente commestibili crudi. È una convenzione finlandese più che una regola rigida, ma è ciò che fa ogni raccoglitore esperto."
+        "Se non è del tutto sicuro della specie, non mangi il fungo.",
+        "Mostri il fungo a qualcuno che conosce i funghi. Non si fidi di un’app del telefono.",
+        "Guardi il fungo intero. Il cappello, la parte sotto il cappello, il gambo e la sua base. Le amanite mortali hanno una volva alla base.",
+        "Tenga i funghi sconosciuti separati da quelli commestibili. Li ricontrolli tutti a casa con una buona luce.",
+        "Cuocia sempre i funghi. Molti sono velenosi da crudi. Il veleno di un fungo mortale non sparisce con la cottura."
       ],
-      "p4": "<strong>I quattro funghi che un principiante può imparare a riconoscere in sicurezza</strong> in un pomeriggio con una guida sono: porcino (<em>Boletus edulis</em>), falsa spugnola (<em>Gyromitra esculenta</em>, ma <strong>solo dopo due bolliture con cambio d'acqua</strong>; molti finlandesi Le diranno che è deliziosa, molti altri Le diranno di evitarla; entrambi hanno ragione), lattario delizioso (<em>Lactarius deliciosus</em>) e galletto (<em>Cantharellus cibarius</em>). Tra questi, porcino e galletto non hanno specie simili pericolose in Finlandia e sono i punti di partenza consigliati.",
-      "p5": "Se intende raccogliere funghi in Lapponia per la prima volta, lo faccia con qualcuno che già sa. Il rapporto costo-fiducia di una passeggiata guidata di 4 ore è imbattibile e in Lapponia le passeggiate sono di solito guidate da raccoglitori del posto, che questo mestiere l'hanno imparato in casa e non da un copione.",
-      "caption": "Falò a Salla, agosto 2026. Un'uscita guidata finisce di solito così.",
+      "p4": "<strong>Cominci dal porcino e dal finferlo.</strong> Chieda a una guida di mostrarglieli, insieme alle specie con cui si possono confondere. <strong>Non raccolga false spugnole.</strong> Contengono un veleno che può danneggiare il fegato.",
+      "p5": "Faccia la prima uscita per funghi con qualcuno che li conosce. In Lapponia ci sono guide locali.",
+      "caption": "Un fuoco a Salla, agosto 2026.",
       "imageAlt": "Fiamme che si alzano da ceppi di betulla in un fuoco da campo a Salla, con un bosco di abeti rossi e cielo azzurro dietro"
     },
     "calendar": {
@@ -2599,7 +2599,7 @@
         },
         {
           "month": "Giugno",
-          "body": "Picco delle erbe selvatiche, olmaria, achillea, angelica, acetosella. I primi verdi freschi dopo sette mesi. Alcune erbe precoci si essiccano per le tisane invernali."
+          "body": "È il momento delle erbe. Raccolga per esempio olmaria e ortiche. Non raccolga piante simili all’angelica o al cerfoglio selvatico, perché la cicuta acquatica, che è mortale, ha lo stesso aspetto."
         },
         {
           "month": "Inizio luglio",

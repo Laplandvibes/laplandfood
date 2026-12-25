@@ -152,7 +152,7 @@
         },
         {
           "question": "¿Pueden los visitantes recolectar bayas y setas en Finlandia?",
-          "answer": "Sí. El derecho de acceso universal finlandés (jokamiehenoikeus) permite a cualquiera, ciudadano o visitante, recoger bayas, setas y hierbas silvestres en casi cualquier terreno, incluidos los bosques privados. Eso sí, aprende a identificar las setas antes: en los bosques finlandeses crecen especies mortales como la oronja verde. Para la primera vez, un paseo de recolección guiado es la entrada más segura."
+          "answer": "Sí. Puede recoger bayas y setas en el bosque sin permiso. Coma solo las especies que conozca con seguridad, porque algunas setas son mortales. Empiece con un guía."
         },
         {
           "question": "¿Cuándo es la temporada de la mora ártica en Laponia?",
@@ -219,7 +219,7 @@
         "name": "Pescado de agua dulce ártica",
         "season": "Todo el año · pesca en hielo en invierno",
         "description": "Pescado de lagos cristalinos, corégono, lucio, perca, trucha. La pesca en hielo es una querida tradición invernal por toda Laponia.",
-        "nutritional": "Ácidos grasos omega-3, alto contenido en proteínas, fósforo",
+        "nutritional": "Cocinar o congelar antes de comer",
         "uses": "Ahumado, salado, a la parrilla, en sopas"
       },
       {
@@ -276,19 +276,19 @@
       ]
     },
     "fishDeep": {
-      "kicker": "A fondo · El pescado de lago",
+      "kicker": "Pescado de lago",
       "headline": "Por qué la pesca en hielo da el mejor pescado del año.",
       "imageAlt": "Pescado ahumado con alioli en un plato de gres gris sobre una mesa de pino soleada en una terraza de Kuusamo",
-      "p1": "Laponia se asienta sobre unos 6.000 lagos, la mayoría lo bastante limpios como para beber de ellos en una caminata larga. Los cuatro pescados que importan en el plato son el <strong>corégono (siika)</strong>, el <strong>lucio (hauki)</strong>, la <strong>perca (ahven)</strong> y la <strong>trucha común / salvelino ártico (taimen / nieriä)</strong>. Los cuatro son autóctonos, los cuatro se capturan en cantidad comercial tanto por pequeños pescadores como por aficionados a la pesca en hielo, y los cuatro aparecen de distintas formas en los menús de Laponia.",
-      "p2": "La pesca en hielo, <em>pilkkiminen</em>, es más que una afición local. Es el método de pesca que da el pescado de lago ártico más sabroso del año. La razón: en invierno el agua del lago está en su punto más frío y claro. El metabolismo de los peces se ralentiza, los depósitos de grasa se compactan y los parásitos mueren (sin vectores de aguas cálidas). La carne de un corégono pescado en el hielo en febrero es más densa, más dulce y de sabor más limpio que el mismo pescado capturado en julio. Los chefs de Laponia organizan sus menús a su alrededor.",
-      "p3": "La técnica en sí es sencilla, perforas un agujero con un berbiquí a través de 50–80 cm de hielo, dejas caer una pequeña pluma con un solo anzuelo y esperas, pero requiere temperaturas a menudo por debajo de los −15 °C. Tradicionalmente se tapaba el agujero entre visitas para que no volviera a helarse. Hoy la mayoría usa tiendas aislantes (un pequeño refugio de pesca en hielo es barato y cambia la experiencia por completo).",
-      "p4Prefix": "En el menú: el corégono ligeramente ahumado (<em>graavisiika</em>) y las huevas de lucio sobre pan de centeno son entrantes cotidianos de Laponia. Una trucha común asada entera es el plato principal clásico. La sopa de pescado de Sápmi (receta en la",
+      "p1": "En los lagos de Laponia hay <strong>corégono (siika)</strong>, <strong>lucio (hauki)</strong>, <strong>perca (ahven)</strong> y <strong>trucha y salvelino (taimen, nieriä)</strong>. Pregunte en el restaurante de dónde viene el pescado del día.",
+      "p2": "El pescado también está bueno en invierno, cuando el agua está fría. Recuerde cocinarlo bien. El lucio, la perca y otros peces de lago pueden tener larvas de tenia. Si come el pescado crudo o marinado, congélelo antes al menos 24 horas a −20 °C.",
+      "p3": "Para pescar en el hielo se perfora un agujero y se baja el sedal al agua. Salga al hielo solo con un guía local, porque donde hay corriente es débil. Estará mucho rato sentado, así que abríguese bien.",
+      "p4Prefix": "En un restaurante puede probar corégono ahumado, huevas o trucha a la sartén. La receta de la sopa de pescado está en la",
       "p4LinkLabel": "página de recetas",
-      "p4Suffix": ") usa lo que los pescadores hayan traído esa semana.",
+      "p4Suffix": ".",
       "subheads": [
-        "Por qué el pescado de invierno sabe mejor",
-        "Cómo funciona de verdad la pesca en hielo",
-        "En el plato"
+        "Cocinar o congelar",
+        "Así se pesca en el hielo",
+        "En el restaurante"
       ],
       "caption": "Pescado ahumado, alioli y pan de centeno en una terraza de Kuusamo, julio de 2026"
     },
@@ -588,7 +588,7 @@
         {
           "period": "Agosto",
           "title": "Arándano silvestre",
-          "body": "Matas de bosque por todas partes: el mes en que Finlandia llena sus congeladores."
+          "body": "Hay arándanos azules por todos los bosques. Mucha gente los congela para el invierno."
         },
         {
           "period": "Septiembre",
@@ -2446,7 +2446,7 @@
         },
         {
           "title": "Curado en frío y ahumado en frío",
-          "body": "El curado con sal y azúcar (graavi) tiene siglos; el ahumado en frío es aún más antiguo. Las cocinas nórdicas nuevas combinan ambos. Un graavisiika (corégono curado) ahumado en frío durante 4 horas es el entrante de pescado más servido en la alta cocina de Laponia. El pescado está técnicamente crudo y la textura es sedosa."
+          "body": "El pescado se condimenta con sal y azúcar, y a veces también se ahúma en frío. Queda crudo. Si lo prepara en casa, congele antes el pescado al menos 24 horas a −20 °C. Las embarazadas, las personas mayores y quienes tienen las defensas bajas no deben comer pescado marinado o ahumado en frío sin calentarlo."
         },
         {
           "title": "Guarnición recolectada",
@@ -2477,7 +2477,7 @@
   },
   "foragingGuide": {
     "title": "Recolección en Laponia: bayas y setas",
-    "description": "El derecho de todos permite recoger bayas y setas casi en cualquier lugar de Finlandia. Calendario mensual, setas seguras y las dos mortales que conocer.",
+    "description": "Qué se puede recoger en Laponia y cuándo. Calendario de bayas y setas, derecho de acceso a la naturaleza y cinco setas que pueden ser mortales.",
     "hero": {
       "eyebrow": "Guía 04 · Recolección",
       "title": "La despensa",
@@ -2509,7 +2509,7 @@
     },
     "alert": {
       "kicker": "Lee esto primero",
-      "body": "El envenenamiento por setas es real e irreversible. Si no puede identificar una seta con un 100 % de certeza, con una guía o, mejor aún, con un experto local, déjela en paz. Para su primera recolección, reserve un paseo guiado; una tarde con un guía vale más que una temporada de adivinanzas."
+      "body": "Coma solo setas y plantas que conozca con seguridad. Algunas son mortales. La primera vez, vaya con un guía. Si sospecha una intoxicación, llame de inmediato al centro de toxicología de Finlandia, 0800 147 111. Atiende las 24 horas."
     },
     "labels": {
       "where": "Dónde crece",
@@ -2526,7 +2526,7 @@
         "location": "Bosques de coníferas y brezales",
         "identification": "Arbusto bajo, hojas ovaladas, bayas azul-negruzcas. Tiñe de azul los dedos y la lengua.",
         "tips": "Punto álgido a mediados de agosto. Recoge solo bayas totalmente maduras.",
-        "safety": "No se puede confundir con parientes venenosos, segura para recoger.",
+        "safety": "No lo confunda con la uva de raposa (Paris quadrifolia), que es venenosa. Tiene una sola baya oscura sobre cuatro hojas.",
         "sustainability": "No recojas más de la mitad de las bayas de una misma planta."
       },
       {
@@ -2536,7 +2536,7 @@
         "location": "Pinares secos y brezales",
         "identification": "Pequeño arbusto perenne, hojas redondeadas y brillantes, bayas rojas vivas en racimos.",
         "tips": "Se conserva bien tras una helada. Espera a que esté totalmente maduro para recogerlo.",
-        "safety": "Inconfundible respecto a cualquier baya venenosa, fácil de identificar.",
+        "safety": "No lo confunda con el lirio de los valles, cuya baya roja es venenosa. Tiene hojas grandes y blandas.",
         "sustainability": "Deja intactas las plantas jóvenes y pequeñas."
       },
       {
@@ -2546,7 +2546,7 @@
         "location": "Turberas y marismas",
         "identification": "Planta de porte bajo, hojas trilobuladas, una sola baya color ámbar-anaranjado por tallo.",
         "tips": "Recoge solo bayas totalmente maduras. Perecedera, procésala rápido tras la recogida.",
-        "safety": "Solo se encuentra en terreno pantanoso, vigila dónde pisas.",
+        "safety": "En una turbera puede hundirse. Pase de mata en mata y diga a alguien adónde va.",
         "sustainability": "Rareza ártica. Coge solo lo que necesites."
       },
       {
@@ -2556,7 +2556,7 @@
         "location": "Abetales viejos y bosque mixto",
         "identification": "Boletus: sombrero marrón, pie blanco, parte inferior esponjosa. Níscalo: forma de embudo, savia lechosa al cortarlo.",
         "tips": "Sécalas justo tras recogerlas. Aprende primero a identificarlas con un 100 % de certeza.",
-        "safety": "CRÍTICO: confirma siempre la identificación antes de comer cualquier seta.",
+        "safety": "Algunas setas son mortales. Si no está seguro, no la coma.",
         "sustainability": "Corta por el pie, no dañes el micelio de debajo."
       },
       {
@@ -2566,26 +2566,26 @@
         "location": "Suelo rico en nutrientes, cerca de edificios y claros",
         "identification": "Hojas dentadas, escuece al contacto con la piel desnuda.",
         "tips": "Recoge los brotes tiernos. El efecto urticante desaparece por completo tras secarla o cocinarla.",
-        "safety": "Usa guantes al recogerla.",
+        "safety": "Use guantes. No recolecte junto a una carretera.",
         "sustainability": "Recoge solo las hojas superiores, deja las raíces intactas."
       }
     ],
     "mushroomSafety": {
-      "kicker": "Seguridad con las setas",
+      "kicker": "Setas",
       "headline": "Lee esto antes de recoger una sola seta.",
-      "p1": "La conversación sobre seguridad con las setas en Finlandia es serena, precisa e inflexible. Es el riesgo más controlado de la cultura de recolección. La mayoría de los años, el Centro de Información Toxicológica finlandés atiende unos pocos cientos de llamadas relacionadas con setas; los envenenamientos graves son raros; las escasas muertes se han vinculado a la oronja verde (<em>Amanita phalloides</em>) y al ángel destructor (<em>Amanita virosa</em>). No se parecen: una es verde oliva, el otro blanco puro.",
-      "p2": "<strong>La oronja verde y el ángel destructor están presentes en los bosques finlandeses.</strong> Ambos son mortales incluso en cantidades minúsculas, no hay antídoto y la toxicidad es diferida (se siente bien durante 6–24 horas y luego el hígado empieza a fallar). El ángel destructor es blanco, parece inofensivo y crece en abetales y abedulares de todo el país, incluida Laponia. Otras setas finlandesas comunes son gástricamente tóxicas, alucinógenas o simplemente desagradables.",
-      "rulesIntro": "<strong>Las cinco reglas que sigue todo recolector finlandés:</strong>",
+      "p1": "En Finlandia crecen unas 50 setas venenosas. Cinco de ellas pueden ser mortales incluso en pequeñas cantidades. Son el <strong>ángel destructor</strong> (<em>Amanita virosa</em>), la <strong>oronja verde</strong> (<em>Amanita phalloides</em>), el <strong>cortinario mortal</strong> (<em>Cortinarius rubellus</em>), la <strong>galerina rebordeada</strong> (<em>Galerina marginata</em>) y la <strong>falsa colmenilla</strong> (<em>Gyromitra esculenta</em>).",
+      "p2": "El ángel destructor es completamente blanco. El cortinario mortal es marrón rojizo y tiene un bulto en el centro del sombrero. Los dos crecen en toda Finlandia, también en Laponia. <strong>Los síntomas tardan en aparecer.</strong> Con el ángel destructor suelen empezar a las 6–24 horas. Con el cortinario mortal normalmente no empiezan hasta los tres días. Si sospecha una intoxicación, llame de inmediato al centro de toxicología de Finlandia, 0800 147 111. Guarde la seta para que puedan identificarla.",
+      "rulesIntro": "<strong>Cinco reglas</strong>",
       "rules": [
-        "Si no está 100 % seguro de la especie, no al 90 %, no \"parece un boletus\", no la recoja. No hay excepción a esta regla.",
-        "Coteja con al menos dos fuentes independientes: una guía, una app de identificación como iNaturalist y, a ser posible, un humano con experiencia.",
-        "Fíjate en <em>todo</em>: forma del sombrero, láminas o poros, anillo del pie, base del pie (arranca siempre la seta entera, muchas especies mortales se identifican por la volva de la base), esporada, olor, dónde crece, sobre qué crece.",
-        "Nunca recojas guiándote por un solo detalle. Lleva la seta entera a casa y vuelve a comprobarla con buena luz. Si algo es ambiguo, tírala.",
-        "Cocina todas las setas silvestres antes de comerlas, incluso las que técnicamente se pueden comer crudas. Esto es una convención finlandesa más que una regla estricta, pero es lo que hace todo recolector con experiencia."
+        "Si no está completamente seguro de la especie, no coma la seta.",
+        "Enseñe la seta a alguien que conozca las setas. No se fíe de una aplicación del móvil.",
+        "Mire la seta entera. El sombrero, la parte de abajo, el pie y la base del pie. Las amanitas mortales tienen una volva en la base.",
+        "Separe las setas desconocidas de las comestibles. Revíselas todas otra vez en casa con buena luz.",
+        "Cocine siempre las setas. Muchas son venenosas crudas. El veneno de una seta mortal no desaparece al cocerla."
       ],
-      "p4": "<strong>Las cuatro setas que un principiante puede aprender a identificar con seguridad</strong> en una sola tarde con una guía son: el boletus / cep (<em>Boletus edulis</em>), la falsa colmenilla (<em>Gyromitra esculenta</em>, pero <strong>solo tras escaldarla dos veces y desechar el agua</strong>; muchos finlandeses le dirán que está deliciosa, muchos otros le dirán que la evite por completo; ambos tienen razón), el níscalo (<em>Lactarius deliciosus</em>) y el rebozuelo (<em>Cantharellus cibarius</em>). De estas, el boletus y el rebozuelo no tienen parientes peligrosos en Finlandia y son los puntos de partida recomendados.",
-      "p5": "Si va a recoger setas en Laponia por primera vez, hágalo con alguien que ya sepa. La relación coste-confianza de un paseo guiado de 4 horas es imbatible, y en Laponia los paseos suelen dirigirlos recolectores locales que aprendieron esto en casa, no de un guion.",
-      "caption": "Hoguera en Salla, agosto de 2026. Así suele terminar una salida guiada.",
+      "p4": "<strong>Empiece por el boletus y el rebozuelo.</strong> Pida a un guía que se los enseñe, y también las especies con las que se pueden confundir. <strong>No recoja falsas colmenillas.</strong> Tienen un veneno que puede dañar el hígado.",
+      "p5": "Haga su primera salida a por setas con alguien que las conozca. En Laponia hay guías locales.",
+      "caption": "Una hoguera en Salla, agosto de 2026.",
       "imageAlt": "Llamas que se elevan de troncos de abedul en una fogata en Salla, con un bosque de piceas y cielo azul detrás"
     },
     "calendar": {
@@ -2599,7 +2599,7 @@
         },
         {
           "month": "Junio",
-          "body": "Las hierbas silvestres alcanzan su punto, ulmaria, milenrama, angélica, acedera. Los primeros verdes frescos tras siete meses. Algunas hierbas tempranas se secan para infusiones de invierno."
+          "body": "Es la época de las hierbas. Recoja, por ejemplo, reina de los prados y ortigas. No recoja plantas parecidas a la angélica o al perifollo silvestre, porque la cicuta acuática, que es mortal, tiene el mismo aspecto."
         },
         {
           "month": "Julio (principios)",

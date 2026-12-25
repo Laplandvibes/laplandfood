@@ -152,7 +152,7 @@
         },
         {
           "question": "Dürfen Besucher in Finnland Beeren und Pilze sammeln?",
-          "answer": "Ja. Das finnische Jedermannsrecht (jokamiehenoikeus) erlaubt jedem, auch Gästen, auf fast allem Land Beeren, Pilze und Wildkräuter zu sammeln, selbst in Privatwäldern. Lernen Sie aber vorher die Pilzbestimmung: In finnischen Wäldern wachsen tödliche Arten wie der Grüne Knollenblätterpilz. Für das erste Mal ist eine geführte Sammelwanderung der sicherste Einstieg."
+          "answer": "Ja. Beeren und Pilze dürfen Sie im Wald ohne Erlaubnis sammeln. Essen Sie nur Arten, die Sie sicher kennen, denn manche Pilze sind tödlich giftig. Fangen Sie mit einem Guide an."
         },
         {
           "question": "Wann ist Moltebeeren-Saison in Lappland?",
@@ -219,7 +219,7 @@
         "name": "Arktischer Süßwasserfisch",
         "season": "Ganzjährig · Eisangel-Saison im Winter",
         "description": "Fisch aus kristallklaren Seen, Felchen, Hecht, Barsch, Forelle. Eisangeln ist eine geliebte Wintertradition in ganz Lappland.",
-        "nutritional": "Omega-3-Fettsäuren, viel Eiweiß, Phosphor",
+        "nutritional": "Vor dem Essen garen oder einfrieren",
         "uses": "Räuchern, Salzen, Grillen, Fischsuppe"
       },
       {
@@ -277,19 +277,19 @@
       ]
     },
     "fishDeep": {
-      "kicker": "Tiefer Blick · Süßwasserfisch",
+      "kicker": "Fisch aus dem See",
       "headline": "Warum Eisangel-Fisch der beste des Jahres ist.",
       "imageAlt": "Räucherfisch mit Aioli auf einem grauen Steingutteller auf einem sonnigen Kieferntisch auf einer Terrasse in Kuusamo",
-      "p1": "Lappland hat etwa 6 000 Seen, die meisten von ihnen sauber genug, um auf einer langen Wanderung daraus zu trinken. Auf dem Teller sind vier Fische bedeutend: <strong>Felchen</strong>, <strong>Hecht</strong>, <strong>Barsch</strong> und <strong>Forelle / Saibling</strong>. Alle vier sind heimisch, alle vier werden kommerziell sowohl von Kleinfischern als auch von Eisanglern gefangen, alle vier erscheinen in unterschiedlichen Formen auf den Speisekarten Lapplands.",
-      "p2": "Eisangeln ist mehr als ein lokales Hobby. Es ist die Fangmethode, die den geschmackvollsten arktischen Süßwasserfisch des Jahres liefert. Hier der Grund: Im Winter ist die Wassertemperatur auf dem Tiefpunkt und die Klarheit am höchsten. Der Stoffwechsel der Fische verlangsamt sich, die Fettreserven verdichten sich und Parasiten sterben ab (keine Warmwasservektoren). Das Fleisch eines im Februar geangelten Felchens ist dichter, süßer und reiner im Geschmack als bei demselben Fisch im Juli. Die Köche Lapplands stimmen ihre Menüs entsprechend ab.",
-      "p3": "Die Technik selbst ist geradlinig: ein Loch durch 50–80 cm dickes Eis bohren, einen kleinen Jig mit einem Haken absenken, warten. Sie verlangt aber oft Temperaturen unter −15 °C. Traditionell deckte man das Loch zwischen den Besuchen ab, damit es nicht wieder zufror. Heute verwenden die meisten isolierte Zelte (ein kleiner Eisangel-Unterstand ist günstig und verändert das Erlebnis komplett).",
-      "p4Prefix": "Auf der Speisekarte: leicht geräucherter Felchen (<em>graavisiika</em>) und Hechtrogen auf Roggenbrot sind die alltäglichen Vorspeisen Lapplands. Ganz gebratene Forelle ist ein klassisches Hauptgericht. Die Sápmi-Fischsuppe (Rezept",
+      "p1": "In Lapplands Seen gibt es <strong>Felchen (siika)</strong>, <strong>Hecht (hauki)</strong>, <strong>Barsch (ahven)</strong> sowie <strong>Forelle und Saibling (taimen, nieriä)</strong>. Fragen Sie im Restaurant, woher der Fisch des Tages kommt.",
+      "p2": "Fisch schmeckt auch im Winter, wenn das Wasser kalt ist. Garen Sie ihn immer gut durch. Hecht, Barsch und andere Süßwasserfische können Bandwurmlarven enthalten. Wenn Sie Fisch roh oder gebeizt essen, frieren Sie ihn vorher mindestens 24 Stunden bei −20 °C ein.",
+      "p3": "Beim Eisangeln bohrt man ein Loch ins Eis und lässt die Schnur ins Wasser. Gehen Sie nur mit einem einheimischen Guide aufs Eis, denn wo Strömung ist, trägt es schlecht. Sie sitzen lange still, ziehen Sie sich also warm an.",
+      "p4Prefix": "Im Restaurant können Sie geräucherte Felchen, Rogen oder gebratene Forelle probieren. Das Rezept für die Fischsuppe finden Sie",
       "p4LinkLabel": "auf der Rezeptseite",
-      "p4Suffix": ") verwendet das, was die Fischer in dieser Woche gebracht haben.",
+      "p4Suffix": ".",
       "subheads": [
-        "Warum Winterfisch am besten schmeckt",
-        "So funktioniert das Eisangeln wirklich",
-        "Auf dem Teller"
+        "Garen oder einfrieren",
+        "So funktioniert Eisangeln",
+        "Im Restaurant"
       ],
       "caption": "Räucherfisch, Aioli und Roggenbrot auf einer Terrasse in Kuusamo, Juli 2026"
     },
@@ -589,7 +589,7 @@
         {
           "period": "August",
           "title": "Heidelbeere",
-          "body": "Waldsträucher überall: der Monat, in dem Finnland seine Gefriertruhen füllt."
+          "body": "Heidelbeeren wachsen überall in den Wäldern. Viele frieren sie für den Winter ein."
         },
         {
           "period": "September",
@@ -2447,7 +2447,7 @@
         },
         {
           "title": "Kaltsalzen und Kalträuchern",
-          "body": "Die Salz-Zucker-Beize (graavi) ist jahrhundertealt; der Kaltrauch noch älter. New-Nordic-Küchen verbinden beides. Graavi-Felchen, vier Stunden kaltgeräuchert, ist eine klassische Lappland-Fine-Dining-Vorspeise. Der Fisch ist technisch roh und die Textur seidig."
+          "body": "Der Fisch wird mit Salz und Zucker gewürzt und manchmal auch kalt geräuchert. Er bleibt roh. Wenn Sie ihn zu Hause zubereiten, frieren Sie den Fisch vorher mindestens 24 Stunden bei −20 °C ein. Schwangere, ältere Menschen und Personen mit schwachem Immunsystem sollten gebeizten oder kalt geräucherten Fisch nur erhitzt essen."
         },
         {
           "title": "Gesammelte Garnituren",
@@ -2478,7 +2478,7 @@
   },
   "foragingGuide": {
     "title": "Sammeln in Lappland: Beeren und Pilze",
-    "description": "Das Jedermannsrecht erlaubt Beeren- und Pilzesammeln fast überall in Finnland. Monatskalender, sichere Anfängerpilze und die zwei tödlichen Arten.",
+    "description": "Was Sie in Lappland sammeln dürfen und wann. Kalender für Beeren und Pilze, Jedermannsrecht und fünf Pilze, die lebensgefährlich sein können.",
     "hero": {
       "eyebrow": "Guide 04 · Sammeln",
       "title": "Die wilde",
@@ -2510,7 +2510,7 @@
     },
     "alert": {
       "kicker": "Lesen Sie das zuerst",
-      "body": "Pilzvergiftung ist real und nicht rückgängig zu machen. Wenn Sie einen Pilz nicht zu 100 % bestimmen können, mit Buch oder, besser, erfahrenen Einheimischen, lassen Sie ihn stehen. Für die erste Sammeltour buchen Sie eine geführte Tour; ein Nachmittag mit einem Guide erspart Ihnen eine ganze Saison des Ratens."
+      "body": "Essen Sie nur Pilze und Pflanzen, die Sie sicher kennen. Manche sind tödlich giftig. Gehen Sie beim ersten Mal mit einem Guide. Bei Verdacht auf eine Vergiftung rufen Sie sofort die finnische Giftnotrufzentrale an, 0800 147 111. Sie ist rund um die Uhr erreichbar."
     },
     "labels": {
       "where": "Wo es wächst",
@@ -2527,7 +2527,7 @@
         "location": "Nadelwälder und Heidelandschaften",
         "identification": "Niedriger Strauch, ovale Blätter, dunkelblauschwarze Beeren. Färbt Finger und Zunge blau.",
         "tips": "Höhepunkt Mitte August. Pflücken Sie nur vollreife Beeren.",
-        "safety": "Nicht mit giftigen Verwandten zu verwechseln, sicher zu sammeln.",
+        "safety": "Nicht mit der Einbeere verwechseln. Sie ist giftig und hat eine einzelne dunkle Beere über vier Blättern.",
         "sustainability": "Pflücken Sie höchstens die Hälfte der Beeren einer Pflanze."
       },
       {
@@ -2537,7 +2537,7 @@
         "location": "Trockene Kiefernwälder und Heidelandschaften",
         "identification": "Kleiner immergrüner Strauch, glänzende runde Blätter, leuchtend rote Beeren in Trauben.",
         "tips": "Hält sich gut nach Frost. Auf volle Reife warten.",
-        "safety": "Eindeutig von allen giftigen Beeren unterscheidbar, leicht zu bestimmen.",
+        "safety": "Nicht mit dem Maiglöckchen verwechseln. Seine rote Beere ist giftig. Maiglöckchen haben große, weiche Blätter.",
         "sustainability": "Lassen Sie junge und kleine Pflanzen in Ruhe."
       },
       {
@@ -2547,7 +2547,7 @@
         "location": "Moore und Sümpfe",
         "identification": "Niedrige Pflanze, dreilappige Blätter, eine bernsteinorange Beere pro Stiel.",
         "tips": "Nur vollreife Beeren pflücken. Verderblich, nach dem Pflücken zügig verarbeiten.",
-        "safety": "Wächst nur auf Moorboden, achten Sie auf den Tritt.",
+        "safety": "Im Moor können Sie einsinken. Gehen Sie von Grasbüschel zu Grasbüschel und sagen Sie jemandem, wohin Sie gehen.",
         "sustainability": "Arktische Rarität. Nehmen Sie nur, was Sie brauchen."
       },
       {
@@ -2557,7 +2557,7 @@
         "location": "Alte Fichten- und Mischwälder",
         "identification": "Steinpilz: brauner Hut, weißer Stiel, schwammartige Unterseite. Reizker: trichterförmig, milchiger Saft beim Anschnitt.",
         "tips": "Direkt nach dem Pflücken trocknen. Lernen Sie die Bestimmung zuerst zu 100 %.",
-        "safety": "KRITISCH: Vor dem Verzehr stets die Bestimmung absichern.",
+        "safety": "Manche Pilze sind tödlich giftig. Wenn Sie nicht sicher sind, essen Sie ihn nicht.",
         "sustainability": "Am Stiel abschneiden, das Myzel darunter nicht verletzen."
       },
       {
@@ -2567,26 +2567,26 @@
         "location": "Nährstoffreiche Böden, nahe Gebäuden und Lichtungen",
         "identification": "Gesägte Blätter, brennt bei Hautkontakt.",
         "tips": "Junge Triebe pflücken. Die Brennwirkung verschwindet beim Trocknen oder Kochen vollständig.",
-        "safety": "Beim Pflücken Handschuhe tragen.",
+        "safety": "Tragen Sie Handschuhe. Pflücken Sie nicht am Straßenrand.",
         "sustainability": "Nur die obersten Blätter pflücken, Wurzeln unangetastet lassen."
       }
     ],
     "mushroomSafety": {
-      "kicker": "Pilzsicherheit",
+      "kicker": "Pilze",
       "headline": "Lesen Sie das, bevor Sie einen einzigen Pilz pflücken.",
-      "p1": "Die Sicherheitsdebatte zu Pilzen ist in Finnland ruhig, präzise und unnachgiebig. Es ist das am sorgfältigsten gehandhabte Risiko der Sammelkultur. In den meisten Jahren bearbeitet die Giftnotrufzentrale einige hundert pilzbezogene Anrufe; schwere Vergiftungen sind selten; die seltenen Todesfälle werden mit dem Grünen Knollenblätterpilz (<em>Amanita phalloides</em>) und dem Weißen Knollenblätterpilz (<em>Amanita virosa</em>) in Verbindung gebracht. Die beiden sehen sich nicht ähnlich: der eine ist olivgrün, der andere reinweiß.",
-      "p2": "<strong>Beide Knollenblätterpilze kommen in finnischen Wäldern vor.</strong> Schon kleine Mengen sind tödlich, es gibt kein Gegenmittel, und die Vergiftung tritt verzögert ein (Ihnen geht es 6–24 Stunden gut, dann beginnt die Leber zu versagen). Der Weiße Knollenblätterpilz ist weiß, sieht harmlos aus und wächst in Fichten- und Birkenwäldern im ganzen Land, auch in Lappland. Mehrere andere häufige Pilze Finnlands sind magenreizend, halluzinogen oder schlicht unangenehm.",
-      "rulesIntro": "<strong>Fünf Regeln, die jeder finnische Sammler befolgt:</strong>",
+      "p1": "In Finnland wachsen etwa 50 giftige Pilzarten. Fünf davon können schon in kleinen Mengen lebensgefährlich sein. Das sind der <strong>Kegelhütige Knollenblätterpilz</strong> (<em>Amanita virosa</em>), der <strong>Grüne Knollenblätterpilz</strong> (<em>Amanita phalloides</em>), der <strong>Spitzgebuckelte Raukopf</strong> (<em>Cortinarius rubellus</em>), der <strong>Gifthäubling</strong> (<em>Galerina marginata</em>) und die <strong>Frühjahrslorchel</strong> (<em>Gyromitra esculenta</em>).",
+      "p2": "Der Kegelhütige Knollenblätterpilz ist ganz weiß. Der Spitzgebuckelte Raukopf ist rotbraun und hat in der Hutmitte einen Buckel. Beide wachsen in ganz Finnland, auch in Lappland. <strong>Die Symptome kommen spät.</strong> Beim Kegelhütigen Knollenblätterpilz beginnen sie meist nach 6–24 Stunden. Beim Spitzgebuckelten Raukopf beginnen sie gewöhnlich erst nach drei Tagen. Bei Verdacht auf eine Vergiftung rufen Sie sofort die finnische Giftnotrufzentrale an, 0800 147 111. Heben Sie den Pilz auf, damit er bestimmt werden kann.",
+      "rulesIntro": "<strong>Fünf Regeln</strong>",
       "rules": [
-        "Wenn Sie sich der Art nicht zu 100 % sicher sind, nicht zu 90 %, nicht „sieht aus wie ein Steinpilz“, pflücken Sie ihn nicht. Von dieser Regel gibt es keine Ausnahme.",
-        "Prüfen Sie mit mindestens zwei unabhängigen Quellen: einem Bestimmungsbuch, einer Bestimmungs-App wie iNaturalist und idealerweise einer erfahrenen Person.",
-        "Achten Sie auf <em>alles</em>: Hutform, Lamellen oder Poren, Ring am Stiel, Stielbasis (graben Sie immer den ganzen Pilz aus, viele tödliche Arten erkennt man an der Knolle), Sporenfarbe, Geruch, wo er wächst, woran er wächst.",
-        "Bestimmen Sie nie aus einer einzigen Perspektive. Nehmen Sie den ganzen Pilz mit nach Hause und prüfen Sie ihn bei gutem Licht erneut. Bei jeder Unsicherheit: wegwerfen.",
-        "Garen Sie alle Wildpilze vor dem Verzehr, auch jene, die technisch roh genießbar wären. Das ist finnischer Brauch, keine starre Regel, aber alle erfahrenen Sammler halten sich daran."
+        "Wenn Sie die Art nicht ganz sicher kennen, essen Sie den Pilz nicht.",
+        "Zeigen Sie den Pilz jemandem, der sich mit Pilzen auskennt. Verlassen Sie sich nicht auf eine Handy-App.",
+        "Sehen Sie sich den ganzen Pilz an. Hut, Hutunterseite, Stiel und Stielbasis. Tödliche Knollenblätterpilze haben an der Basis eine Hülle.",
+        "Halten Sie unbekannte Pilze von den essbaren getrennt. Prüfen Sie zu Hause alle noch einmal bei gutem Licht.",
+        "Garen Sie Pilze immer. Viele Pilze sind roh giftig. Das Gift eines tödlichen Pilzes verschwindet beim Kochen nicht."
       ],
-      "p4": "<strong>Vier Pilze, die ein Anfänger sicher bestimmen lernen kann</strong>, an einem Nachmittag mit dem Bestimmungsbuch, sind: Steinpilz (<em>Boletus edulis</em>), Frühjahrslorchel (<em>Gyromitra esculenta</em>, aber <strong>nur zweimal vorgekocht, das Wasser jeweils weggegossen</strong>; viele Finnen halten sie für köstlich, viele andere meiden sie ganz; beide haben recht), Edelreizker (<em>Lactarius deliciosus</em>) und Pfifferling (<em>Cantharellus cibarius</em>). Von diesen vieren haben nur Steinpilz und Pfifferling in Finnland keine gefährlichen Verwechslungsarten; sie sind die empfohlenen Einstiegspilze.",
-      "p5": "Wenn Sie zum ersten Mal in Lappland Pilze sammeln, tun Sie es mit jemandem, der sich auskennt. Das Kosten-Nutzen-Verhältnis einer geführten 4-Stunden-Tour ist unschlagbar, und in Lappland werden die Touren meist von einheimischen Sammlern geführt, die das zu Hause gelernt haben und nicht aus einem Skript.",
-      "caption": "Lagerfeuer in Salla, August 2026. So endet eine geführte Wanderung meistens.",
+      "p4": "<strong>Beginnen Sie mit Steinpilz und Pfifferling.</strong> Lassen Sie sich von einem Guide beide zeigen und auch die Arten, mit denen man sie verwechseln kann. <strong>Sammeln Sie keine Frühjahrslorcheln.</strong> Sie enthalten ein Gift, das die Leber schädigen kann.",
+      "p5": "Gehen Sie beim ersten Mal mit jemandem Pilze sammeln, der sich auskennt. In Lappland gibt es einheimische Guides.",
+      "caption": "Lagerfeuer in Salla, August 2026.",
       "imageAlt": "Flammen steigen von Birkenscheiten an einer Feuerstelle in Salla auf, dahinter Fichtenwald und blauer Himmel"
     },
     "calendar": {
@@ -2600,7 +2600,7 @@
         },
         {
           "month": "Juni",
-          "body": "Wildkräuter im Höchststand, Mädesüß, Schafgarbe, Engelwurz, Sauerampfer. Die ersten frischen Grünpflanzen nach sieben Monaten. Ein Teil der frühen Kräuter wird für den Wintertee getrocknet."
+          "body": "Zeit der Kräuter. Sammeln Sie zum Beispiel Mädesüß und Brennnesseln. Sammeln Sie keine Pflanzen, die wie Engelwurz oder Wiesenkerbel aussehen, denn der tödlich giftige Wasserschierling sieht genauso aus."
         },
         {
           "month": "Anfang Juli",

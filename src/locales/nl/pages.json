@@ -152,7 +152,7 @@
         },
         {
           "question": "Mogen bezoekers in Finland bessen en paddenstoelen plukken?",
-          "answer": "Ja. Het Finse allemansrecht (jokamiehenoikeus) laat iedereen, inwoner of bezoeker, bessen, paddenstoelen en wilde kruiden plukken op vrijwel alle grond, ook in privébossen. Leer wel eerst paddenstoelen herkennen: in Finse bossen groeien dodelijke soorten zoals de groene knolamaniet en de kleverige knolamaniet. Voor de eerste keer is een begeleide plukwandeling de veiligste start."
+          "answer": "Ja. U mag in het bos zonder toestemming bessen en paddenstoelen plukken. Eet alleen soorten die u zeker kent, want sommige paddenstoelen zijn dodelijk giftig. Begin met een gids."
         },
         {
           "question": "Wanneer is het kruipbraamseizoen in Lapland?",
@@ -219,7 +219,7 @@
         "name": "Arctische zoetwatervis",
         "season": "Het hele jaar · ijsvissen in de winter",
         "description": "Kristalheldere meervis, marene, snoek, baars, forel. IJsvissen is een geliefde wintertraditie in heel Lapland.",
-        "nutritional": "Omega-3, hoog eiwit, fosfor",
+        "nutritional": "Verhitten of invriezen voor het eten",
         "uses": "Roken, zouten, grillen, vissoep"
       },
       {
@@ -276,19 +276,19 @@
       ]
     },
     "fishDeep": {
-      "kicker": "Verdieping · Meervis",
+      "kicker": "Vis uit het meer",
       "headline": "Waarom ijsvissen de beste vis van het jaar oplevert.",
       "imageAlt": "Gerookte vis met aioli op een grijs stenen bord op een zonnige grenen tafel op een terras in Kuusamo",
-      "p1": "Lapland ligt op ruwweg 6.000 meren, de meeste schoon genoeg om uit te drinken tijdens een lange wandeling. De vier vissen die op het bord tellen zijn de <strong>marene (siika)</strong>, de <strong>snoek (hauki)</strong>, de <strong>baars (ahven)</strong> en de <strong>beekforel / beekridder (taimen / nieriä)</strong>. Alle vier zijn inheems, alle vier worden in commerciële hoeveelheden gevangen door zowel kleine vissers als ijsvisliefhebbers, en alle vier komen in verschillende vormen voor op Laplandse menukaarten.",
-      "p2": "IJsvissen, <em>pilkkiminen</em>, is meer dan een lokale hobby. Het is de visserijmethode die de smaakvolste Arctische meervis van het jaar oplevert. Dit is waarom: in de winter is het meerwater op zijn koudst en helderst. De stofwisseling van vissen vertraagt, vetdepots verstevigen en parasieten sterven (geen warmwatervectoren). Het vlees van een in februari onder het ijs gevangen marene is dichter, zoeter en zuiverder van smaak dan dezelfde vis in juli. Laplandse koks plannen hun menu's eromheen.",
-      "p3": "De techniek zelf is eenvoudig (boor een gat door 50–80 cm ijs, laat een kleine jig met één haak zakken, wacht), maar vraagt temperaturen die vaak onder −15 °C liggen. Traditioneel dekte men het gat tussen de bezoeken af, zodat het niet opnieuw dichtvroor. Tegenwoordig gebruiken de meeste mensen geïsoleerde tenten (een kleine ijsvistent is goedkoop en verandert de ervaring volledig).",
-      "p4Prefix": "Op een menu: licht gerookte marene (<em>graavisiika</em>) en snoekkuit op roggebrood zijn alledaagse Laplandse voorgerechten. Een hele gebraden beekforel is het klassieke hoofdgerecht. Samische vissoep (recept op de",
+      "p1": "In de meren van Lapland leven <strong>marene (siika)</strong>, <strong>snoek (hauki)</strong>, <strong>baars (ahven)</strong> en <strong>forel en beekridder (taimen, nieriä)</strong>. Vraag in het restaurant waar de vis van de dag vandaan komt.",
+      "p2": "Vis is ook in de winter lekker, als het water koud is. Vergeet niet om de vis goed te garen. Snoek, baars en andere vis uit het meer kunnen larven van de lintworm bevatten. Eet u de vis rauw of gemarineerd, vries hem dan eerst minstens 24 uur in bij −20 °C.",
+      "p3": "Bij ijsvissen boort u een gat in het ijs en laat u de lijn in het water zakken. Ga alleen met een lokale gids het ijs op, want waar stroming is, is het ijs zwak. U zit lang stil, dus kleed u warm aan.",
+      "p4Prefix": "In een restaurant kunt u gerookte marene, viskuit of gebakken forel proeven. Het recept voor vissoep staat op de",
       "p4LinkLabel": "receptenpagina",
-      "p4Suffix": ") gebruikt wat de vissers die week binnenbrachten.",
+      "p4Suffix": ".",
       "subheads": [
-        "Waarom wintervis het lekkerst is",
-        "Zo werkt ijsvissen echt",
-        "Op het bord"
+        "Garen of invriezen",
+        "Zo werkt ijsvissen",
+        "In het restaurant"
       ],
       "caption": "Gerookte vis, aioli en roggebrood op een terras in Kuusamo, juli 2026"
     },
@@ -588,7 +588,7 @@
         {
           "period": "Augustus",
           "title": "Blauwe bosbes",
-          "body": "Bosstruiken overal: de maand waarin Finland zijn vriezers vult."
+          "body": "Blauwe bosbessen groeien overal in de bossen. Veel mensen vriezen ze in voor de winter."
         },
         {
           "period": "September",
@@ -2446,7 +2446,7 @@
         },
         {
           "title": "Koud pekelen & koud roken",
-          "body": "Pekel met zout en suiker (graavi) is eeuwenoud; koud roken is nog ouder. New Nordic-keukens combineren beide. Een graavisiika (gepekelde marene) die 4 uur koud is gerookt is de meest geserveerde visopener in Laplands fine dining. De vis is technisch rauw en de textuur zijdezacht."
+          "body": "De vis wordt gekruid met zout en suiker en soms ook koud gerookt. De vis blijft rauw. Maakt u het thuis, vries de vis dan eerst minstens 24 uur in bij −20 °C. Zwangere vrouwen, ouderen en mensen met een zwakke weerstand mogen gemarineerde of koudgerookte vis niet eten zonder die te verhitten."
         },
         {
           "title": "Geplukte garnering",
@@ -2477,7 +2477,7 @@
   },
   "foragingGuide": {
     "title": "Plukken in Lapland: bessen en paddenstoelen",
-    "description": "Het allemansrecht laat u bijna overal in Finland bessen en paddenstoelen plukken. Maandkalender, veilige beginnerssoorten en de twee dodelijke.",
+    "description": "Wat u in Lapland mag plukken en wanneer. Kalender voor bessen en paddenstoelen, het allemansrecht en vijf paddenstoelen die levensgevaarlijk kunnen zijn.",
     "hero": {
       "eyebrow": "Gids 04 · Plukken",
       "title": "De wilde",
@@ -2509,7 +2509,7 @@
     },
     "alert": {
       "kicker": "Lees dit eerst",
-      "body": "Paddenstoelvergiftiging is echt en onomkeerbaar. Kunt u een paddenstoel niet met 100 % zekerheid herkennen (met een veldgids of, beter nog, met een ervaren plukker uit de streek), laat hem dan staan. Boek voor uw eerste pluk een begeleide wandeling; één middag met een gids is een heel seizoen gokken waard."
+      "body": "Eet alleen paddenstoelen en planten die u zeker kent. Sommige zijn dodelijk giftig. Ga de eerste keer met een gids. Vermoedt u een vergiftiging, bel dan meteen het Finse antigifcentrum, 0800 147 111. Het is dag en nacht bereikbaar."
     },
     "labels": {
       "where": "Waar hij groeit",
@@ -2526,7 +2526,7 @@
         "location": "Naaldbossen en heiden",
         "identification": "Lage struik, ovale bladeren, donkerblauwzwarte bessen. Kleurt vingers en tong blauw.",
         "tips": "Piek midden augustus. Pluk alleen volledig rijpe bessen.",
-        "safety": "Geen verwarring mogelijk met giftige dubbelgangers: veilig om te plukken.",
+        "safety": "Verwar hem niet met de eenbes. Die is giftig en heeft één donkere bes boven vier bladeren.",
         "sustainability": "Pluk niet meer dan de helft van de bessen van één plant."
       },
       {
@@ -2536,7 +2536,7 @@
         "location": "Droge dennenbossen en heiden",
         "identification": "Klein groenblijvend struikje, glanzende ronde bladeren, helderrode bessen in trossen.",
         "tips": "Bewaart goed na een vorstperiode. Wacht tot volledig rijp.",
-        "safety": "Goed te onderscheiden van alle giftige bessen, makkelijk te herkennen.",
+        "safety": "Verwar hem niet met het lelietje-van-dalen. De rode bes daarvan is giftig. Het lelietje-van-dalen heeft grote, zachte bladeren.",
         "sustainability": "Laat jonge, kleine plantjes ongemoeid."
       },
       {
@@ -2546,7 +2546,7 @@
         "location": "Venen en moerassen",
         "identification": "Lage plant, drielobbige bladeren, één amber-oranje bes per stengel.",
         "tips": "Pluk alleen volledig rijpe bessen. Bederfelijk, verwerk snel na plukken.",
-        "safety": "Alleen te vinden in moerasterrein, let op uw stappen.",
+        "safety": "In een veen kunt u wegzakken. Stap van pol naar pol en vertel iemand waar u heen gaat.",
         "sustainability": "Arctische zeldzaamheid. Neem alleen wat u nodig heeft."
       },
       {
@@ -2556,7 +2556,7 @@
         "location": "Oude sparrenbossen en gemengd bos",
         "identification": "Eekhoorntjesbrood: bruine hoed, witte steel, sponsachtige onderkant. Melkzwam: trechtervorm, melkachtig sap bij doorsnijden.",
         "tips": "Droog direct na het plukken. Leer eerst met 100 % zekerheid herkennen.",
-        "safety": "KRITIEK: bevestig altijd de identificatie voor consumptie.",
+        "safety": "Sommige paddenstoelen zijn dodelijk giftig. Weet u het niet zeker, eet hem dan niet.",
         "sustainability": "Snijd bij de steel, beschadig het mycelium eronder niet."
       },
       {
@@ -2566,26 +2566,26 @@
         "location": "Voedingsrijke bodem, bij gebouwen en open plekken",
         "identification": "Gezaagde bladeren, prikt bij contact met blote huid.",
         "tips": "Pluk jonge scheuten. Het brandende effect verdwijnt volledig na drogen of koken.",
-        "safety": "Gebruik handschoenen bij het plukken.",
+        "safety": "Draag handschoenen. Pluk niet langs een weg.",
         "sustainability": "Pluk alleen de bovenste blaadjes, laat de wortels intact."
       }
     ],
     "mushroomSafety": {
-      "kicker": "Paddenstoelveiligheid",
+      "kicker": "Paddenstoelen",
       "headline": "Lees dit voor u één paddenstoel plukt.",
-      "p1": "Het gesprek over paddenstoelveiligheid in Finland is rustig, precies en onverbiddelijk. Het is het meest gecontroleerde risico in de plukcultuur. In gemiddelde jaren handelt het Finse Vergiftigingsinformatiecentrum een paar honderd paddenstoelgerelateerde telefoontjes af; ernstige vergiftigingen zijn zeldzaam; de zeldzame sterfgevallen zijn in verband gebracht met de groene knolamaniet (<em>Amanita phalloides</em>) en de kleverige knolamaniet (<em>Amanita virosa</em>). De twee lijken niet op elkaar: de een is olijfgroen, de ander zuiver wit.",
-      "p2": "<strong>De groene knolamaniet en de kleverige knolamaniet zijn aanwezig in Finse bossen.</strong> Beide zijn dodelijk in piepkleine hoeveelheden, er is geen antidoot en de toxiciteit is vertraagd (u voelt zich 6 tot 24 uur prima, dan begint uw lever te falen). De kleverige knolamaniet is wit, ziet er onschuldig uit en groeit in sparren- en berkenbossen door het hele land, inclusief Lapland. Diverse andere veelvoorkomende Finse paddenstoelen zijn giftig voor maag en darmen, hallucinogeen of gewoon onaangenaam.",
-      "rulesIntro": "<strong>De vijf regels die elke Finse plukker volgt:</strong>",
+      "p1": "In Finland groeien ongeveer 50 giftige paddenstoelen. Vijf daarvan kunnen al in kleine hoeveelheden levensgevaarlijk zijn. Dat zijn de <strong>kleverige knolamaniet</strong> (<em>Amanita virosa</em>), de <strong>groene knolamaniet</strong> (<em>Amanita phalloides</em>), de <strong>fraaie gifgordijnzwam</strong> (<em>Cortinarius rubellus</em>), het <strong>bundelmosklokje</strong> (<em>Galerina marginata</em>) en de <strong>voorjaarskluifzwam</strong> (<em>Gyromitra esculenta</em>).",
+      "p2": "De kleverige knolamaniet is helemaal wit. De fraaie gifgordijnzwam is roodbruin en heeft een bult in het midden van de hoed. Beide groeien in heel Finland, ook in Lapland. <strong>De klachten komen laat.</strong> Bij de kleverige knolamaniet beginnen ze meestal na 6–24 uur. Bij de fraaie gifgordijnzwam beginnen ze gewoonlijk pas na drie dagen. Vermoedt u een vergiftiging, bel dan meteen het Finse antigifcentrum, 0800 147 111. Bewaar de paddenstoel, zodat die kan worden herkend.",
+      "rulesIntro": "<strong>Vijf regels</strong>",
       "rules": [
-        "Bent u niet 100 % zeker van de soort, niet 90 %, niet \"het lijkt op eekhoorntjesbrood\", pluk hem niet. Geen uitzonderingen.",
-        "Controleer met minstens twee onafhankelijke bronnen: een veldgids, een determinatie-app zoals iNaturalist, en idealiter een ervaren mens.",
-        "Let op <em>alles</em>: vorm van de hoed, plaatjes of poriën, ring op de steel, basis van de steel (graaf het altijd helemaal uit, veel dodelijke soorten herkent u aan het kommetje aan de basis), sporenafdruk, geur, waar hij groeit, waarop.",
-        "Beoordeel een paddenstoel nooit vanuit één hoek. Neem de hele paddenstoel mee naar huis en controleer opnieuw in goed licht. Bij twijfel: weggooien.",
-        "Kook alle wilde paddenstoelen voor consumptie, ook degene die technisch rauw eetbaar zijn. Dit is een Finse conventie meer dan een strikte regel, maar elke ervaren plukker doet het."
+        "Bent u niet helemaal zeker van de soort, eet de paddenstoel dan niet.",
+        "Laat de paddenstoel zien aan iemand die paddenstoelen kent. Vertrouw niet op een app op uw telefoon.",
+        "Bekijk de hele paddenstoel. De hoed, de onderkant van de hoed, de steel en de voet. Dodelijke amanieten hebben een beurs aan de voet.",
+        "Houd onbekende paddenstoelen apart van de eetbare. Controleer ze thuis allemaal nog eens bij goed licht.",
+        "Verhit paddenstoelen altijd. Veel soorten zijn rauw giftig. Het gif van een dodelijke paddenstoel verdwijnt niet door koken."
       ],
-      "p4": "<strong>De vier paddenstoelen die een beginner in één middag veilig kan leren herkennen</strong> met een veldgids zijn: eekhoorntjesbrood (<em>Boletus edulis</em>), valse morielje (<em>Gyromitra esculenta</em>, maar <strong>alleen na tweemaal blancheren met telkens nieuw water</strong>; veel Finnen zullen u zeggen dat hij heerlijk is, veel anderen zullen u zeggen hem te mijden; beide hebben gelijk), oranje melkzwam (<em>Lactarius deliciosus</em>) en cantharel (<em>Cantharellus cibarius</em>). Hiervan hebben eekhoorntjesbrood en cantharel geen gevaarlijke dubbelgangers in Finland en zijn de aanbevolen startpunten.",
-      "p5": "Gaat u voor het eerst paddenstoelen plukken in Lapland, doe dat met iemand die het al weet. De prijs/zekerheid-verhouding van een wandeling van 4 uur is onverslaanbaar, en in Lapland worden de wandelingen meestal geleid door lokale plukkers die dit thuis hebben geleerd, niet uit een script.",
-      "caption": "Kampvuur in Salla, augustus 2026. Zo eindigt een begeleide wandeling meestal.",
+      "p4": "<strong>Begin met eekhoorntjesbrood en de cantharel.</strong> Vraag een gids om ze te laten zien, en ook de soorten waarmee ze verward kunnen worden. <strong>Pluk geen voorjaarskluifzwammen.</strong> Er zit gif in dat de lever kan beschadigen.",
+      "p5": "Ga voor uw eerste paddenstoelentocht mee met iemand die paddenstoelen kent. In Lapland zijn lokale gidsen.",
+      "caption": "Een kampvuur in Salla, augustus 2026.",
       "imageAlt": "Vlammen die opstijgen uit berkenhout bij een kampvuur in Salla, met sparrenbos en blauwe lucht erachter"
     },
     "calendar": {
@@ -2599,7 +2599,7 @@
         },
         {
           "month": "Juni",
-          "body": "Piek van de wilde kruiden, moerasspirea, duizendblad, engelwortel, zuring. Het eerste verse groen na zeven maanden. Sommige vroege kruiden worden gedroogd voor winterthee."
+          "body": "De tijd van de kruiden. Pluk bijvoorbeeld moerasspirea en brandnetels. Pluk geen planten die op engelwortel of fluitenkruid lijken, want de dodelijk giftige waterscheerling ziet er net zo uit."
         },
         {
           "month": "Begin juli",

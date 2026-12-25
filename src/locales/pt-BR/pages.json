@@ -152,7 +152,7 @@
         },
         {
           "question": "Visitantes podem colher frutas e cogumelos na Finlândia?",
-          "answer": "Podem. O direito de todos (jokamiehenoikeus) permite que qualquer pessoa, moradora ou visitante, colha frutas silvestres, cogumelos e ervas em quase qualquer terreno, inclusive florestas particulares. Mas aprenda a identificar cogumelos antes: espécies letais como a amanita-verde (Amanita phalloides) crescem nas florestas finlandesas. Na primeira vez, um passeio guiado de coleta é a entrada mais segura."
+          "answer": "Sim. Você pode colher frutas silvestres e cogumelos na floresta sem autorização. Coma só as espécies que conhece com certeza, porque alguns cogumelos são mortais. Comece com um guia."
         },
         {
           "question": "Quando é a temporada de amora ártica na Lapônia?",
@@ -219,7 +219,7 @@
         "name": "Peixe de água doce ártica",
         "season": "O ano todo · pesca no gelo no inverno",
         "description": "Peixe de lagos cristalinos, coregono, lúcio, perca, truta. A pesca no gelo é uma querida tradição de inverno por toda a Lapônia.",
-        "nutritional": "Ácidos graxos ômega-3, alto teor de proteína, fósforo",
+        "nutritional": "Cozinhe ou congele antes de comer",
         "uses": "Defumação, salga, grelha, sopas"
       },
       {
@@ -276,19 +276,19 @@
       ]
     },
     "fishDeep": {
-      "kicker": "A fundo · O peixe de lago",
+      "kicker": "Peixe de lago",
       "headline": "Por que a pesca no gelo dá o melhor peixe do ano.",
       "imageAlt": "Peixe defumado com aioli em um prato de cerâmica cinza sobre uma mesa de pinho ensolarada em um terraço em Kuusamo",
-      "p1": "A Lapônia se assenta sobre cerca de 6.000 lagos, a maioria limpa o bastante para beber deles numa caminhada longa. Os quatro peixes que importam no prato são o <strong>coregono (siika)</strong>, o <strong>lúcio (hauki)</strong>, a <strong>perca (ahven)</strong> e a <strong>truta-marrom / salvelino-ártico (taimen / nieriä)</strong>. Os quatro são nativos, os quatro são pescados em quantidade comercial tanto por pequenos pescadores quanto por entusiastas da pesca no gelo, e os quatro aparecem de formas diferentes nos cardápios da Lapônia.",
-      "p2": "A pesca no gelo, <em>pilkkiminen</em>, é mais do que um hobby local. É o método de pesca que produz o peixe de lago ártico mais saboroso do ano. Eis o porquê: no inverno, a água do lago está no seu ponto mais frio e límpido. O metabolismo dos peixes desacelera, os depósitos de gordura firmam e os parasitas morrem (sem vetores de água quente). A carne de um coregono pescado no gelo em fevereiro é mais densa, mais doce e de gosto mais limpo do que o mesmo peixe capturado em julho. Os chefs da Lapônia organizam seus cardápios em torno disso.",
-      "p3": "A técnica em si é simples, você perfura um buraco com um trado através de 50–80 cm de gelo, solta uma pequena isca com um único anzol e espera, mas exige temperaturas muitas vezes abaixo de −15 °C. Tradicionalmente cobria-se o buraco entre as visitas para que ele não congelasse de novo. Hoje a maioria usa barracas isoladas (um pequeno abrigo de pesca no gelo é barato e muda a experiência por completo).",
-      "p4Prefix": "No cardápio: o coregono levemente defumado (<em>graavisiika</em>) e a ova de lúcio sobre centeio são entradas cotidianas da Lapônia. Uma truta-marrom assada inteira é o prato principal clássico. A sopa de peixe da Sápmi (receita na",
+      "p1": "Nos lagos da Lapônia há <strong>coregono (siika)</strong>, <strong>lúcio (hauki)</strong>, <strong>perca (ahven)</strong> e <strong>truta e salvelino (taimen, nieriä)</strong>. Pergunte ao restaurante de onde vem o peixe do dia.",
+      "p2": "O peixe também é bom no inverno, quando a água está fria. Lembre-se de cozinhá-lo bem. O lúcio, a perca e outros peixes de lago podem ter larvas de tênia. Se for comer o peixe cru ou curado, congele antes por pelo menos 24 horas a −20 °C.",
+      "p3": "Na pesca no gelo, faz-se um buraco e a linha desce até a água. Só vá para o gelo com um guia local, porque onde há correnteza o gelo é fraco. Você fica muito tempo parado, então vista roupas quentes.",
+      "p4Prefix": "Em um restaurante você pode provar coregono defumado, ovas ou truta frita. A receita da sopa de peixe está na",
       "p4LinkLabel": "página de receitas",
-      "p4Suffix": ") usa o que os pescadores trouxeram naquela semana.",
+      "p4Suffix": ".",
       "subheads": [
-        "Por que o peixe de inverno é o mais saboroso",
-        "Como funciona de verdade a pesca no gelo",
-        "No prato"
+        "Cozinhar ou congelar",
+        "Como funciona a pesca no gelo",
+        "No restaurante"
       ],
       "caption": "Peixe defumado, aioli e pão de centeio num terraço em Kuusamo, julho de 2026"
     },
@@ -588,7 +588,7 @@
         {
           "period": "Agosto",
           "title": "Mirtilo silvestre",
-          "body": "Arbustos de floresta por toda parte: o mês em que a Finlândia enche seus freezers."
+          "body": "Há mirtilos por toda a floresta. Muita gente congela para o inverno."
         },
         {
           "period": "Setembro",
@@ -2446,7 +2446,7 @@
         },
         {
           "title": "Cura a frio e defumação a frio",
-          "body": "A cura com sal e açúcar (graavi) tem séculos; a defumação a frio é ainda mais antiga. As cozinhas nórdicas novas combinam as duas. Um graavisiika (coregono curado) defumado a frio por 4 horas é a entrada de peixe mais servida na alta gastronomia da Lapônia. O peixe está tecnicamente cru e a textura é sedosa."
+          "body": "O peixe é temperado com sal e açúcar e às vezes também é defumado a frio. Ele continua cru. Se for preparar em casa, congele o peixe antes por pelo menos 24 horas a −20 °C. Gestantes, idosos e pessoas com imunidade baixa não devem comer peixe curado ou defumado a frio sem aquecer."
         },
         {
           "title": "Guarnição colhida",
@@ -2477,7 +2477,7 @@
   },
   "foragingGuide": {
     "title": "Colheita na Lapônia: frutas e cogumelos",
-    "description": "O direito de todos permite colher frutas e cogumelos em quase toda a Finlândia. Calendário mês a mês, cogumelos seguros e os dois letais a conhecer.",
+    "description": "O que se pode colher na Lapônia e quando. Calendário de frutas silvestres e cogumelos, direito de acesso à natureza e cinco cogumelos que podem ser mortais.",
     "hero": {
       "eyebrow": "Guia 04 · Colheita silvestre",
       "title": "A despensa",
@@ -2509,7 +2509,7 @@
     },
     "alert": {
       "kicker": "Leia isto primeiro",
-      "body": "O envenenamento por cogumelos é real e irreversível. Se você não consegue identificar um cogumelo com 100% de certeza, usando um guia ou, melhor, um especialista local, deixe-o em paz. Na sua primeira colheita, reserve uma caminhada guiada; uma tarde com um guia vale mais que uma estação inteira de adivinhações."
+      "body": "Coma só cogumelos e plantas que você conhece com certeza. Alguns são mortais. Na primeira vez, vá com um guia. Se suspeitar de intoxicação, ligue na hora para o centro de intoxicações da Finlândia, 0800 147 111. O atendimento é 24 horas."
     },
     "labels": {
       "where": "Onde cresce",
@@ -2526,7 +2526,7 @@
         "location": "Florestas de coníferas e charnecas",
         "identification": "Arbusto baixo, folhas ovais, frutas azul-escuras quase pretas. Tinge dedos e língua de azul.",
         "tips": "Auge da colheita em meados de agosto. Colha apenas frutas totalmente maduras.",
-        "safety": "Não pode ser confundido com parentes venenosos, seguro para colher.",
+        "safety": "Não confunda com a Paris quadrifolia, que é venenosa. Ela tem uma única frutinha escura acima de quatro folhas.",
         "sustainability": "Não colha mais que a metade das frutas de uma mesma planta."
       },
       {
@@ -2536,7 +2536,7 @@
         "location": "Pinheirais secos e charnecas",
         "identification": "Pequeno arbusto perene, folhas redondas e brilhantes, frutas vermelhas vivas em cachos.",
         "tips": "Conserva-se bem depois de uma geada. Espere a maturação total antes de colher.",
-        "safety": "Inconfundível em relação a frutas venenosas, fácil de identificar.",
+        "safety": "Não confunda com o lírio-do-vale, cuja frutinha vermelha é venenosa. Ele tem folhas grandes e macias.",
         "sustainability": "Deixe as plantas jovens e pequenas intactas."
       },
       {
@@ -2546,7 +2546,7 @@
         "location": "Pântanos e brejos",
         "identification": "Planta de porte baixo, folhas trilobadas, uma única fruta âmbar-alaranjada por haste.",
         "tips": "Colha apenas frutas totalmente maduras. Perecível, processe rápido após a colheita.",
-        "safety": "Encontrada só em terreno pantanoso, cuidado onde pisa.",
+        "safety": "Em uma turfeira você pode afundar. Passe de tufo em tufo e avise alguém aonde você vai.",
         "sustainability": "Raridade ártica. Pegue só o que precisar."
       },
       {
@@ -2556,7 +2556,7 @@
         "location": "Florestas antigas de abeto e mata mista",
         "identification": "Boleto: chapéu marrom, talo branco, parte de baixo esponjosa. Lactário: formato de funil, seiva leitosa ao cortar.",
         "tips": "Seque logo após colher. Aprenda a identificar com 100% de certeza primeiro.",
-        "safety": "CRÍTICO: sempre confirme a identificação antes de comer qualquer cogumelo.",
+        "safety": "Alguns cogumelos são mortais. Se não tiver certeza, não coma.",
         "sustainability": "Corte no talo, não danifique o micélio embaixo."
       },
       {
@@ -2566,26 +2566,26 @@
         "location": "Solo rico em nutrientes, perto de construções e clareiras",
         "identification": "Folhas serrilhadas, ardem na pele nua ao contato.",
         "tips": "Colha os brotos novos. O efeito urticante desaparece por completo após secar ou cozinhar.",
-        "safety": "Use luvas ao colher.",
+        "safety": "Use luvas. Não colha ao lado de uma estrada.",
         "sustainability": "Colha só as folhas do topo, deixe as raízes intactas."
       }
     ],
     "mushroomSafety": {
-      "kicker": "Segurança com cogumelos",
+      "kicker": "Cogumelos",
       "headline": "Leia isto antes de colher um único cogumelo.",
-      "p1": "A conversa sobre segurança com cogumelos na Finlândia é calma, precisa e implacável. É o risco mais controlado da cultura de colheita. Na maioria dos anos, o Centro de Informações Toxicológicas finlandês atende algumas centenas de ligações relacionadas a cogumelos; envenenamentos graves são raros; as raras mortes foram associadas à amanita-falóide (<em>Amanita phalloides</em>) e ao anjo-destruidor (<em>Amanita virosa</em>). Os dois não são parecidos: um é verde-oliva, o outro branco puro.",
-      "p2": "<strong>A amanita-falóide e o anjo-destruidor estão presentes nas florestas finlandesas.</strong> Ambos são letais mesmo em quantidades minúsculas, não há antídoto e a toxicidade é tardia (você se sente bem por 6 a 24 horas e depois o fígado começa a falhar). O anjo-destruidor é branco, parece inofensivo e cresce em florestas de abeto e bétula por todo o país, inclusive na Lapônia. Vários outros cogumelos finlandeses comuns são gastricamente tóxicos, alucinógenos ou simplesmente desagradáveis.",
-      "rulesIntro": "<strong>As cinco regras que todo coletor finlandês segue:</strong>",
+      "p1": "Na Finlândia crescem cerca de 50 cogumelos venenosos. Cinco deles podem ser mortais mesmo em pequena quantidade. São o <strong>anjo-destruidor</strong> (<em>Amanita virosa</em>), a <strong>cicuta-verde</strong> (<em>Amanita phalloides</em>), o <strong>cortinário-mortal</strong> (<em>Cortinarius rubellus</em>), a <strong>galerina-mortal</strong> (<em>Galerina marginata</em>) e a <strong>falsa-morchela</strong> (<em>Gyromitra esculenta</em>).",
+      "p2": "O anjo-destruidor é todo branco. O cortinário-mortal é marrom-avermelhado e tem uma saliência no meio do chapéu. Os dois crescem em toda a Finlândia, inclusive na Lapônia. <strong>Os sintomas demoram a aparecer.</strong> Com o anjo-destruidor, costumam começar depois de 6–24 horas. Com o cortinário-mortal, normalmente só começam depois de três dias. Se suspeitar de intoxicação, ligue na hora para o centro de intoxicações da Finlândia, 0800 147 111. Guarde o cogumelo para que possa ser identificado.",
+      "rulesIntro": "<strong>Cinco regras</strong>",
       "rules": [
-        "Se você não tem 100% de certeza da espécie, não 90%, não \"parece um boleto\", não colha. Não há exceção a esta regra.",
-        "Confira com pelo menos duas fontes independentes: um guia, um aplicativo de identificação como o iNaturalist e, de preferência, um humano experiente.",
-        "Preste atenção em <em>tudo</em>: formato do chapéu, lamelas ou poros, anel do talo, base do talo (sempre arranque o cogumelo inteiro, muitas espécies letais são identificadas pela volva na base), esporada, cheiro, onde cresce, sobre o que cresce.",
-        "Nunca colha guiado por um único detalhe. Leve o cogumelo inteiro para casa e confira de novo com boa luz. Se algo for ambíguo, jogue fora.",
-        "Cozinhe todos os cogumelos silvestres antes de comer, mesmo os que tecnicamente podem ser comidos crus. Isso é uma convenção finlandesa, não uma regra estrita, mas é o que todo coletor experiente faz."
+        "Se não tiver certeza absoluta da espécie, não coma o cogumelo.",
+        "Mostre o cogumelo a alguém que conhece cogumelos. Não confie em um aplicativo de celular.",
+        "Olhe o cogumelo inteiro. O chapéu, a parte de baixo, o pé e a base do pé. As amanitas mortais têm uma volva na base.",
+        "Separe os cogumelos desconhecidos dos comestíveis. Confira todos de novo em casa, com boa luz.",
+        "Cozinhe sempre os cogumelos. Muitos são venenosos crus. O veneno de um cogumelo mortal não sai com o cozimento."
       ],
-      "p4": "<strong>Os quatro cogumelos que um iniciante pode aprender a identificar com segurança</strong> em uma única tarde com um guia são: o boleto / cep (<em>Boletus edulis</em>), a falsa-morchela (<em>Gyromitra esculenta</em>, mas <strong>somente após escaldar duas vezes e descartar a água</strong>; muitos finlandeses vão dizer que é deliciosa, muitos outros vão dizer para evitá-la por completo; ambos têm razão), o lactário-delicioso (<em>Lactarius deliciosus</em>) e o cantarelo (<em>Cantharellus cibarius</em>). Desses, o boleto e o cantarelo não têm parentes perigosos na Finlândia e são os pontos de partida recomendados.",
-      "p5": "Se você vai colher cogumelos na Lapônia pela primeira vez, faça isso com alguém que já saiba. A relação custo-confiança de uma caminhada guiada de 4 horas é imbatível, e na Lapônia as caminhadas costumam ser conduzidas por coletores locais que aprenderam isso em casa, não em um roteiro.",
-      "caption": "Fogueira em Salla, agosto de 2026. É assim que um passeio guiado costuma terminar.",
+      "p4": "<strong>Comece pelo porcini e pela chanterelle.</strong> Peça a um guia que mostre os dois e também as espécies com que podem ser confundidos. <strong>Não colha falsas-morchelas.</strong> Elas têm um veneno que pode prejudicar o fígado.",
+      "p5": "Faça o primeiro passeio para colher cogumelos com alguém que os conheça. Na Lapônia há guias locais.",
+      "caption": "Uma fogueira em Salla, agosto de 2026.",
       "imageAlt": "Chamas sobem de toras de bétula em uma fogueira em Salla, com floresta de abetos e céu azul ao fundo"
     },
     "calendar": {
@@ -2599,7 +2599,7 @@
         },
         {
           "month": "Junho",
-          "body": "As ervas silvestres atingem o auge, ulmária, mil-folhas, angélica, azedinha. Os primeiros verdes frescos depois de sete meses. Algumas ervas iniciais são secas para chás de inverno."
+          "body": "É a época das ervas. Colha, por exemplo, ulmária e urtiga. Não colha plantas parecidas com a angélica ou o cerefólio-silvestre, porque a cicuta-aquática, que é mortal, tem a mesma aparência."
         },
         {
           "month": "Julho (início)",

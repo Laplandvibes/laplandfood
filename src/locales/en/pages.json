@@ -152,7 +152,7 @@
         },
         {
           "question": "Can visitors forage berries and mushrooms in Finland?",
-          "answer": "Yes. Finland's everyman's right (jokamiehenoikeus) lets anyone, citizen or visitor, pick berries, mushrooms and wild herbs on most land, including private forest. Learn mushroom identification before picking, though: deadly species like the death cap and destroying angel grow in Finnish forests. For first-timers, a guided foraging walk is the safest way in."
+          "answer": "Yes. You may pick berries and mushrooms in the forest without permission. Eat only kinds you know for sure, because some mushrooms are deadly. Start with a guide."
         },
         {
           "question": "When is cloudberry season in Lapland?",
@@ -219,7 +219,7 @@
         "name": "Arctic Freshwater Fish",
         "season": "Year-round · winter ice-fishing",
         "description": "Crystal-clear lake fish: whitefish, pike, perch, trout. Ice fishing is a beloved winter tradition across Lapland.",
-        "nutritional": "Omega-3 fatty acids, high protein, phosphorus",
+        "nutritional": "Cook or freeze before eating",
         "uses": "Smoking, salting, grilling, chowder"
       },
       {
@@ -276,19 +276,19 @@
       ]
     },
     "fishDeep": {
-      "kicker": "Deep dive · Lake fish",
+      "kicker": "Lake fish",
       "headline": "Why ice fishing produces the best fish of the year.",
       "imageAlt": "Smoked fish with aioli on a grey stoneware plate on a sunlit pine table on a Kuusamo terrace",
-      "p1": "Lapland sits on roughly 6,000 lakes, most of them clean enough to drink from on a long-distance hike. The four fish that matter on the plate are <strong>whitefish (siika)</strong>, <strong>pike (hauki)</strong>, <strong>perch (ahven)</strong>, and <strong>brown trout / Arctic char (taimen / nieriä)</strong>. All four are native, all four are caught in commercial quantity by both small fishermen and ice-fishing enthusiasts, all four show up in different forms on Lapland menus.",
-      "p2": "Ice fishing, <em>pilkkiminen</em>, is more than a local hobby. It is the fishing method that produces the most flavourful Arctic lake fish of the year. Here is why: in winter, lake water is at its coldest and clearest. Fish metabolisms slow down, fat deposits firm up, and parasites die off (no warm-water vectors). The flesh of an ice-caught whitefish in February is denser, sweeter, and cleaner-tasting than the same fish caught in July. Lapland chefs schedule their menus around it.",
-      "p3": "The technique itself is straightforward (auger a hole through 50–80 cm of ice, drop a small jig with a single hook, wait), but it requires temperatures often colder than −15 °C. The traditional approach was to cover the hole between visits so it did not freeze over again. Today most people use insulated tents (a small ice-fishing shelter is cheap and changes the experience completely).",
-      "p4Prefix": "On a menu: lightly smoked whitefish (<em>graavisiika</em>) and pike-roe-on-rye are everyday Lapland starters. A whole roasted brown trout is the classic main. Sápmi fish soup (recipe on the",
+      "p1": "Lapland's lakes hold <strong>whitefish (siika)</strong>, <strong>pike (hauki)</strong>, <strong>perch (ahven)</strong>, <strong>brown trout and Arctic char (taimen, nieriä)</strong>. Ask the restaurant where the fish of the day comes from.",
+      "p2": "Fish is good in winter too, when the water is cold. Remember to cook it through. Pike, perch and other lake fish can carry tapeworm larvae. If you eat fish raw or cured, freeze it first at −20 °C for at least 24 hours.",
+      "p3": "For ice fishing you drill a hole and drop a line into the water. Go on the ice only with a local guide, because it is weak where there is a current. You sit still for a long time, so dress warmly.",
+      "p4Prefix": "In a restaurant you can try smoked whitefish, roe or fried trout. The recipe for fish soup is on the",
       "p4LinkLabel": "recipes page",
-      "p4Suffix": ") uses whatever the fishermen brought in that week.",
+      "p4Suffix": ".",
       "subheads": [
-        "Why winter fish tastes best",
-        "How ice fishing actually works",
-        "On the plate"
+        "Cook it or freeze it",
+        "How ice fishing works",
+        "In a restaurant"
       ],
       "caption": "Smoked fish, aioli and rye on a Kuusamo terrace, July 2026"
     },
@@ -588,7 +588,7 @@
         {
           "period": "August",
           "title": "Bilberry",
-          "body": "Forest shrubs everywhere: the month Finland fills its freezers."
+          "body": "Bilberries are in forests everywhere. Many people freeze them for the winter."
         },
         {
           "period": "September",
@@ -2446,7 +2446,7 @@
         },
         {
           "title": "Cold curing & cold smoking",
-          "body": "Salt-and-sugar cure (graavi) is centuries old; cold smoke is centuries older. New Nordic kitchens combine both. A graavisiika (cured whitefish) cold-smoked for 4 hours is the most-served fish opener in Lapland fine dining. The fish is technically raw and the texture is silken."
+          "body": "Fish is cured with salt and sugar, and sometimes cold-smoked too. It stays raw. If you make it at home, freeze the fish first at −20 °C for at least 24 hours. If you are pregnant, elderly or have weak immunity, eat cured or cold-smoked fish only when heated."
         },
         {
           "title": "Foraged garnish",
@@ -2477,7 +2477,7 @@
   },
   "foragingGuide": {
     "title": "Lapland Foraging Guide: Berries & Mushrooms",
-    "description": "Finland’s everyman’s right lets you pick berries and mushrooms nearly anywhere. Month-by-month calendar, safe beginner mushrooms and the deadly two to know.",
+    "description": "What you may pick in Finland and when. A calendar for berries and mushrooms, everyone's rights, and five mushrooms that can be life-threatening.",
     "hero": {
       "eyebrow": "Guide 04 · Foraging",
       "title": "The wild",
@@ -2509,7 +2509,7 @@
     },
     "alert": {
       "kicker": "Read this first",
-      "body": "Mushroom poisoning is real and irreversible. If you cannot identify a mushroom with 100 % certainty (using a guidebook or, better, an experienced local), leave it alone. For your first forage, book a guided walk; one afternoon with a guide is worth a season of guessing."
+      "body": "Eat only mushrooms and plants you know for sure. Some are deadly. Go with a guide the first time. If you suspect poisoning, call the Poison Information Centre at once, 0800 147 111. It is open 24 hours."
     },
     "labels": {
       "where": "Where it grows",
@@ -2526,7 +2526,7 @@
         "location": "Coniferous forests and heathlands",
         "identification": "Low shrub, oval leaves, dark blue-black berries. Stains fingers and tongue blue.",
         "tips": "Peak picking in mid-August. Only harvest fully ripe berries.",
-        "safety": "Cannot be confused with poisonous look-alikes: safe to pick.",
+        "safety": "Do not confuse it with herb paris, which is poisonous. That plant has one dark berry above four leaves.",
         "sustainability": "Pick no more than half the berries on any one plant."
       },
       {
@@ -2536,7 +2536,7 @@
         "location": "Dry pine forests and heathlands",
         "identification": "Small evergreen shrub, shiny round leaves, bright red berries in clusters.",
         "tips": "Stores well after a frost. Wait until fully ripe before picking.",
-        "safety": "Distinct from all poisonous berries: easy to identify.",
+        "safety": "Do not confuse it with lily of the valley, whose red berries are poisonous. That plant has large, soft leaves.",
         "sustainability": "Leave young and small plants undisturbed."
       },
       {
@@ -2546,7 +2546,7 @@
         "location": "Bogs and marshland",
         "identification": "Low-growing plant, three-lobed leaves, single amber-orange berry per stem.",
         "tips": "Pick only fully ripe berries. Perishable: process quickly after picking.",
-        "safety": "Found only in boggy terrain, so watch your step.",
+        "safety": "You can sink into a bog. Step from tussock to tussock and tell someone where you are going.",
         "sustainability": "Arctic rarity. Take only what you need."
       },
       {
@@ -2556,7 +2556,7 @@
         "location": "Old spruce forests and mixed woodland",
         "identification": "Porcini: brown cap, white stem, spongy underside. Milkcap: funnel shape, milky sap when cut.",
         "tips": "Dry immediately after picking. Learn identification with 100 % certainty first.",
-        "safety": "CRITICAL: always confirm identification before eating any mushroom.",
+        "safety": "Some mushrooms are deadly. If you are not sure, do not eat it.",
         "sustainability": "Cut at the stem; do not damage the mycelium underneath."
       },
       {
@@ -2566,26 +2566,26 @@
         "location": "Nutrient-rich soil, near buildings and clearings",
         "identification": "Serrated leaves, stings bare skin on contact.",
         "tips": "Harvest young shoots. Stinging effect disappears completely after drying or cooking.",
-        "safety": "Use gloves when picking.",
+        "safety": "Wear gloves. Do not pick beside a road.",
         "sustainability": "Pick only the top leaves; leave the roots intact."
       }
     ],
     "mushroomSafety": {
-      "kicker": "Mushroom safety",
+      "kicker": "Mushrooms",
       "headline": "Read this before you pick a single mushroom.",
-      "p1": "The mushroom-safety conversation in Finland is calm, precise, and unforgiving. It is the most controlled risk in the foraging culture. Most years, the Finnish Poison Information Centre handles a few hundred mushroom-related calls; serious poisonings are rare; deaths, on the rare occasions they happen, have been linked to the death cap (<em>Amanita phalloides</em>) and the destroying angel (<em>Amanita virosa</em>). The two are not lookalikes: the death cap is olive-green, the destroying angel pure white.",
-      "p2": "<strong>The death cap and destroying angel are present in Finnish forests.</strong> Both are deadly even in tiny quantities: there is no antidote, and the toxicity is delayed (you feel fine for 6–24 hours, then your liver starts to fail). The destroying angel is white, looks innocuous, and grows in spruce and birch forests across the country including Lapland. Several other common Finnish mushrooms are gastrically toxic, hallucinogenic, or simply unpleasant.",
-      "rulesIntro": "<strong>The five rules every Finnish picker follows:</strong>",
+      "p1": "About 50 poisonous mushrooms grow in Finland. Five can be life-threatening even in small amounts. They are <strong>destroying angel</strong> (<em>Amanita virosa</em>), <strong>death cap</strong> (<em>Amanita phalloides</em>), <strong>deadly webcap</strong> (<em>Cortinarius rubellus</em>), <strong>funeral bell</strong> (<em>Galerina marginata</em>) and <strong>false morel</strong> (<em>Gyromitra esculenta</em>).",
+      "p2": "The destroying angel is completely white. The deadly webcap is reddish brown with a bump in the middle of the cap. Both grow all over Finland, including Lapland. <strong>The symptoms come late.</strong> With the destroying angel they usually start after 6–24 hours. With the deadly webcap they often start only after three days. If you suspect poisoning, call the Poison Information Centre at once, 0800 147 111. Keep the mushroom so that it can be identified.",
+      "rulesIntro": "<strong>Five rules</strong>",
       "rules": [
-        "If you are not 100 % certain of the species, not 90 %, not \"it looks like a porcini\", don't pick it. There is no exception to this rule.",
-        "Cross-check with at least two independent sources: a guidebook, an identification app such as iNaturalist, and ideally an experienced human.",
-        "Pay attention to <em>everything</em>: cap shape, gills or pores, stem ring, base of the stem (always dig the whole thing up; many deadly species are identified by the cup at the base), spore print, smell, where it's growing, what it's growing on.",
-        "Never judge a mushroom from a single angle. Carry the whole mushroom home and check again in good light. If anything is ambiguous, throw it out.",
-        "Cook all wild mushrooms before eating, even the ones that are technically edible raw. This is a Finnish convention rather than a strict rule, but it is what every experienced picker does."
+        "If you are not completely sure of the kind, do not eat the mushroom.",
+        "Show the mushroom to someone who knows mushrooms. Do not trust a phone app.",
+        "Look at the whole mushroom. The cap, the underside, the stem and its base. The deadly Amanitas have a cup at the base.",
+        "Keep unknown mushrooms apart from the ones you will eat. Check them all again at home in good light.",
+        "Always cook mushrooms. Many are poisonous raw. Cooking does not make a deadly mushroom safe."
       ],
-      "p4": "<strong>The four mushrooms a beginner can learn to identify safely</strong> in a single afternoon with a guidebook are: porcini / cep (<em>Boletus edulis</em>), false morel (<em>Gyromitra esculenta</em>, but <strong>only after parboiling twice and discarding the water</strong>; many Finns will tell you it is delicious, many others will tell you to avoid it entirely; both are right), saffron milk cap (<em>Lactarius deliciosus</em>), and chanterelle (<em>Cantharellus cibarius</em>). Of these, porcini and chanterelle have no dangerous look-alikes in Finland and are the recommended starting points.",
-      "p5": "If you are going to pick mushrooms in Lapland for the first time, do it with someone who already knows. The cost-to-confidence ratio of a 4-hour guided walk is hard to beat, and in Lapland the walks are usually led by local foragers who learned this at home rather than from a script.",
-      "caption": "A campfire in Salla, August 2026. A guided walk usually ends like this.",
+      "p4": "<strong>Start with ceps and chanterelles.</strong> Ask a guide to show you them and the kinds they can be confused with. <strong>Do not pick false morels.</strong> They contain a poison that can damage the liver.",
+      "p5": "Go on your first mushroom walk with someone who knows mushrooms. There are local guides in Lapland.",
+      "caption": "A campfire in Salla, August 2026.",
       "imageAlt": "Flames rising from birch logs at a campfire in Salla, spruce forest and blue sky behind"
     },
     "calendar": {
@@ -2599,7 +2599,7 @@
         },
         {
           "month": "June",
-          "body": "Wild herbs peak: meadowsweet, yarrow, angelica, sorrel. The first fresh greens after seven months. Some early herbs are dried for winter teas."
+          "body": "The time for herbs. Pick meadowsweet and nettles, for example. Do not pick plants that look like angelica or cow parsley, because deadly cowbane looks the same."
         },
         {
           "month": "July (early)",

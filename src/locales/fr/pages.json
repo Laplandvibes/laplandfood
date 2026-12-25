@@ -152,7 +152,7 @@
         },
         {
           "question": "Les visiteurs peuvent-ils cueillir baies et champignons en Finlande ?",
-          "answer": "Oui. Le droit d’accès à la nature finlandais (jokamiehenoikeus) permet à chacun, habitant ou visiteur, de cueillir baies, champignons et herbes sauvages sur la plupart des terres, forêts privées comprises. Apprenez toutefois à identifier les champignons avant de cueillir : des espèces mortelles comme l’amanite phalloïde poussent dans les forêts finlandaises. Pour une première fois, une sortie de cueillette guidée est l’entrée la plus sûre."
+          "answer": "Oui. Vous pouvez cueillir des baies et des champignons en forêt sans autorisation. Ne mangez que les espèces que vous connaissez avec certitude, car certains champignons sont mortels. Commencez avec un guide."
         },
         {
           "question": "Quand a lieu la saison de la plaquebière en Laponie ?",
@@ -219,7 +219,7 @@
         "name": "Poissons d'eau douce arctiques",
         "season": "Toute l'année · pêche sur glace en hiver",
         "description": "Poissons de lacs cristallins, corégone, brochet, perche, truite. La pêche sur glace est une tradition hivernale appréciée à travers toute la Laponie.",
-        "nutritional": "Oméga-3, riche en protéines, phosphore",
+        "nutritional": "À cuire ou à congeler avant de manger",
         "uses": "Fumage, salage, grillade, chaudrée"
       },
       {
@@ -276,19 +276,19 @@
       ]
     },
     "fishDeep": {
-      "kicker": "À fond · Poisson de lac",
+      "kicker": "Poisson de lac",
       "headline": "Pourquoi la pêche sur glace produit le meilleur poisson de l'année.",
       "imageAlt": "Du poisson fumé et de l'aïoli dans une assiette en grès gris sur une table en pin ensoleillée, sur une terrasse à Kuusamo",
-      "p1": "La Laponie compte environ 6 000 lacs, la plupart assez propres pour en boire l'eau lors d'une longue randonnée. Les quatre poissons qui comptent dans l'assiette sont le <strong>corégone (siika)</strong>, le <strong>brochet (hauki)</strong>, la <strong>perche (ahven)</strong> et la <strong>truite fario / omble chevalier (taimen / nieriä)</strong>. Tous quatre sont natifs, tous quatre sont pêchés en quantité commerciale à la fois par de petits pêcheurs et des amateurs de pêche sur glace, tous quatre apparaissent sous différentes formes sur les menus de Laponie.",
-      "p2": "La pêche sur glace, <em>pilkkiminen</em>, est plus qu'un passe-temps local. C'est la méthode qui produit le poisson de lac arctique le plus savoureux de l'année. Pourquoi : en hiver, l'eau du lac est à sa température la plus froide et la plus claire. Le métabolisme des poissons ralentit, les dépôts de graisse se raffermissent et les parasites meurent (pas de vecteurs d'eau chaude). La chair d'un corégone pêché sous glace en février est plus dense, plus sucrée et au goût plus net que celle du même poisson pêché en juillet. Les chefs de Laponie calent leurs menus dessus.",
-      "p3": "La technique elle-même est simple, percer un trou à travers 50-80 cm de glace, descendre un petit leurre avec un hameçon, attendre, mais elle exige des températures souvent inférieures à −15 °C. Traditionnellement, on couvrait le trou entre les visites pour qu'il ne regèle pas. Aujourd'hui, la plupart des gens utilisent des tentes isolées (un petit abri de pêche est bon marché et change complètement l'expérience).",
-      "p4Prefix": "À table : le corégone légèrement fumé (<em>graavisiika</em>) et les œufs de brochet sur pain de seigle sont les entrées quotidiennes de la Laponie. Une truite fario entière rôtie est le plat classique. La soupe de poisson sâme (recette sur la",
+      "p1": "Dans les lacs de Laponie, on trouve le <strong>corégone (siika)</strong>, le <strong>brochet (hauki)</strong>, la <strong>perche (ahven)</strong> ainsi que la <strong>truite et l’omble (taimen, nieriä)</strong>. Demandez au restaurant d’où vient le poisson du jour.",
+      "p2": "Le poisson est bon aussi en hiver, quand l’eau est froide. Pensez à bien le cuire. Le brochet, la perche et les autres poissons de lac peuvent contenir des larves de ténia. Si vous mangez le poisson cru ou mariné, congelez-le d’abord au moins 24 heures à −20 °C.",
+      "p3": "Pour la pêche sur glace, on perce un trou et on descend la ligne dans l’eau. N’allez sur la glace qu’avec un guide local, car elle est fragile là où il y a du courant. Vous restez longtemps immobile, habillez-vous donc chaudement.",
+      "p4Prefix": "Au restaurant, vous pouvez goûter du corégone fumé, des œufs de poisson ou de la truite poêlée. La recette de la soupe de poisson se trouve sur la",
       "p4LinkLabel": "page recettes",
-      "p4Suffix": ") utilise ce que les pêcheurs ont rapporté cette semaine-là.",
+      "p4Suffix": ".",
       "subheads": [
-        "Pourquoi le poisson d'hiver est le meilleur",
-        "Comment se pratique vraiment la pêche sur glace",
-        "Dans l'assiette"
+        "Cuire ou congeler",
+        "Comment se passe la pêche sur glace",
+        "Au restaurant"
       ],
       "caption": "Poisson fumé, aïoli et pain de seigle sur une terrasse de Kuusamo, juillet 2026"
     },
@@ -588,7 +588,7 @@
         {
           "period": "Août",
           "title": "Myrtille",
-          "body": "Des sous-bois partout : le mois où la Finlande remplit ses congélateurs."
+          "body": "Les myrtilles poussent partout dans les forêts. Beaucoup de gens en congèlent pour l’hiver."
         },
         {
           "period": "Septembre",
@@ -2446,7 +2446,7 @@
         },
         {
           "title": "Salaison à froid & fumage à froid",
-          "body": "Salaison sucre-sel (graavi) vieille de plusieurs siècles ; fumage à froid plus ancien encore. Les cuisines New Nordic combinent les deux. Un graavisiika (corégone mariné) fumé à froid 4 heures est l'ouverture poisson la plus servie sur les tables gastronomiques de Laponie. Le poisson est techniquement cru et la texture est soyeuse."
+          "body": "Le poisson est mariné dans le sel et le sucre, et parfois aussi fumé à froid. Il reste cru. Si vous le préparez chez vous, congelez d’abord le poisson au moins 24 heures à −20 °C. Les femmes enceintes, les personnes âgées et celles dont l’immunité est faible ne doivent pas manger de poisson mariné ou fumé à froid sans le chauffer."
         },
         {
           "title": "Garniture cueillie",
@@ -2477,7 +2477,7 @@
   },
   "foragingGuide": {
     "title": "Cueillette en Laponie : baies et champignons",
-    "description": "Le droit de tout un chacun permet de cueillir baies et champignons presque partout en Finlande. Calendrier mensuel, espèces sûres et les deux mortelles.",
+    "description": "Ce qu’on peut cueillir en Laponie et quand. Calendrier des baies et des champignons, droit d’accès à la nature et cinq champignons qui peuvent être mortels.",
     "hero": {
       "eyebrow": "Guide 04 · Cueillette",
       "title": "Le garde-manger",
@@ -2509,7 +2509,7 @@
     },
     "alert": {
       "kicker": "Lisez ceci en premier",
-      "body": "L'empoisonnement par champignon est réel et irréversible. Si vous ne pouvez pas identifier un champignon avec 100 % de certitude, au moyen d'un guide ou, mieux, d'un local expérimenté, laissez-le. Pour votre première sortie, réservez une balade guidée ; une après-midi avec un guide vaut une saison de devinettes."
+      "body": "Ne mangez que les champignons et les plantes que vous connaissez avec certitude. Certains sont mortels. La première fois, partez avec un guide. Si vous soupçonnez une intoxication, appelez tout de suite le centre antipoison finlandais au 0800 147 111. Il répond 24 heures sur 24."
     },
     "labels": {
       "where": "Où elle pousse",
@@ -2526,7 +2526,7 @@
         "location": "Forêts de conifères et landes",
         "identification": "Arbuste bas, feuilles ovales, baies bleu-noir foncé. Tache les doigts et la langue en bleu.",
         "tips": "Pic de cueillette mi-août. Ne récoltez que les baies pleinement mûres.",
-        "safety": "Pas de confusion possible avec des espèces toxiques, cueillette sûre.",
+        "safety": "Ne la confondez pas avec la parisette, qui est toxique. La parisette porte une seule baie foncée au-dessus de quatre feuilles.",
         "sustainability": "Ne prenez pas plus de la moitié des baies d'un même plant."
       },
       {
@@ -2536,7 +2536,7 @@
         "location": "Pinèdes sèches et landes",
         "identification": "Petit arbuste persistant, feuilles brillantes et arrondies, baies rouge vif en grappes.",
         "tips": "Se conserve bien après une gelée. Attendez la maturité complète.",
-        "safety": "Bien distincte des baies toxiques, facile à identifier.",
+        "safety": "Ne la confondez pas avec le muguet, dont la baie rouge est toxique. Le muguet a de grandes feuilles souples.",
         "sustainability": "Laissez tranquilles les jeunes et petits plants."
       },
       {
@@ -2546,7 +2546,7 @@
         "location": "Tourbières et marais",
         "identification": "Plante rase, feuilles à trois lobes, une seule baie ambre-orange par tige.",
         "tips": "Cueillez uniquement les baies pleinement mûres. Périssable, traitez vite.",
-        "safety": "Présente uniquement en terrain marécageux, attention où vous marchez.",
+        "safety": "On peut s'enfoncer dans une tourbière. Avancez de motte en motte et dites à quelqu'un où vous allez.",
         "sustainability": "Rareté arctique. Prenez seulement ce dont vous avez besoin."
       },
       {
@@ -2556,7 +2556,7 @@
         "location": "Vieilles pessières et forêts mixtes",
         "identification": "Cèpe : chapeau brun, pied blanc, dessous spongieux. Lactaire : forme d'entonnoir, latex laiteux à la coupe.",
         "tips": "Sécher immédiatement après cueillette. Apprenez à identifier à 100 % d'abord.",
-        "safety": "CRITIQUE : confirmez toujours l'identification avant de manger.",
+        "safety": "Certains champignons sont mortels. Si vous n’êtes pas sûr, ne le mangez pas.",
         "sustainability": "Couper au pied, ne pas abîmer le mycélium."
       },
       {
@@ -2566,26 +2566,26 @@
         "location": "Sols riches, près des bâtiments et clairières",
         "identification": "Feuilles dentelées, urticantes au contact de la peau nue.",
         "tips": "Cueillez les jeunes pousses. L'effet urticant disparaît totalement après séchage ou cuisson.",
-        "safety": "Utilisez des gants pour la cueillette.",
+        "safety": "Mettez des gants. Ne cueillez pas au bord d'une route.",
         "sustainability": "Cueillez seulement les feuilles du dessus, laissez les racines."
       }
     ],
     "mushroomSafety": {
-      "kicker": "Sécurité champignons",
+      "kicker": "Champignons",
       "headline": "À lire avant de cueillir un seul champignon.",
-      "p1": "La conversation sur la sécurité des champignons en Finlande est calme, précise et sans concession. C'est le risque le plus maîtrisé de la culture cueillette. Les années habituelles, le Centre finlandais d'information toxicologique gère quelques centaines d'appels liés aux champignons ; les empoisonnements graves sont rares ; les rares décès ont été liés à l'amanite phalloïde (<em>Amanita phalloides</em>) et à l'amanite vireuse (<em>Amanita virosa</em>). Les deux ne se ressemblent pas : l'une est vert olive, l'autre d'un blanc pur.",
-      "p2": "<strong>L'amanite phalloïde et l'amanite vireuse sont présentes dans les forêts finlandaises.</strong> Toutes deux sont mortelles même en petites quantités, il n'y a pas d'antidote et la toxicité est différée (vous vous sentez bien 6 à 24 heures, puis le foie commence à lâcher). L'amanite vireuse est blanche, paraît anodine et pousse en pessière et en bétulaie à travers le pays, y compris en Laponie. Plusieurs autres champignons finlandais communs sont gastro-toxiques, hallucinogènes ou simplement désagréables.",
-      "rulesIntro": "<strong>Les cinq règles que tout cueilleur finlandais suit :</strong>",
+      "p1": "Environ 50 champignons toxiques poussent en Finlande. Cinq d’entre eux peuvent être mortels même en petite quantité. Ce sont l’<strong>amanite vireuse</strong> (<em>Amanita virosa</em>), l’<strong>amanite phalloïde</strong> (<em>Amanita phalloides</em>), le <strong>cortinaire très élégant</strong> (<em>Cortinarius rubellus</em>), la <strong>galère marginée</strong> (<em>Galerina marginata</em>) et le <strong>gyromitre</strong> (<em>Gyromitra esculenta</em>).",
+      "p2": "L’amanite vireuse est entièrement blanche. Le cortinaire très élégant est brun-roux, avec une bosse au milieu du chapeau. Les deux poussent dans toute la Finlande, y compris en Laponie. <strong>Les symptômes viennent tard.</strong> Avec l’amanite vireuse, ils commencent en général après 6 à 24 heures. Avec le cortinaire très élégant, ils ne commencent d’habitude qu’au bout de trois jours. Si vous soupçonnez une intoxication, appelez tout de suite le centre antipoison finlandais au 0800 147 111. Gardez le champignon pour qu’on puisse l’identifier.",
+      "rulesIntro": "<strong>Cinq règles</strong>",
       "rules": [
-        "Si vous n'êtes pas certain à 100 % de l'espèce, pas 90 %, pas « ça ressemble à un cèpe », ne cueillez pas. Pas d'exception.",
-        "Recoupez avec au moins deux sources indépendantes : un guide, une application d'identification comme iNaturalist et idéalement un humain expérimenté.",
-        "Faites attention à <em>tout</em> : forme du chapeau, lames ou pores, anneau du pied, base du pied (déterrez toujours le tout, beaucoup d'espèces mortelles s'identifient par la volve à la base), sporée, odeur, où il pousse, sur quoi.",
-        "Ne cueillez jamais sous un seul angle. Rapportez le champignon entier à la maison et revérifiez à la lumière. Au moindre doute, jetez.",
-        "Cuisez tous les champignons sauvages avant de manger, même ceux techniquement comestibles crus. C'est une convention finlandaise plutôt qu'une règle stricte, mais c'est ce que fait tout cueilleur expérimenté."
+        "Si vous n’êtes pas tout à fait sûr de l’espèce, ne mangez pas le champignon.",
+        "Montrez le champignon à quelqu’un qui s’y connaît. Ne vous fiez pas à une application de téléphone.",
+        "Regardez tout le champignon. Le chapeau, le dessous du chapeau, le pied et la base du pied. Les amanites mortelles ont une volve à la base.",
+        "Séparez les champignons inconnus de ceux que vous mangerez. Vérifiez-les tous encore une fois chez vous, sous une bonne lumière.",
+        "Faites toujours cuire les champignons. Beaucoup sont toxiques crus. La cuisson n’enlève pas le poison d’un champignon mortel."
       ],
-      "p4": "<strong>Les quatre champignons qu'un débutant peut apprendre à identifier sans risque</strong> en une après-midi avec un guide sont : le cèpe (<em>Boletus edulis</em>), la fausse morille (<em>Gyromitra esculenta</em>, mais <strong>uniquement après deux ébouillantages successifs avec changement d'eau</strong> ; beaucoup de Finlandais vous diront qu'elle est délicieuse, d'autres vous diront de l'éviter ; les deux ont raison), le lactaire délicieux (<em>Lactarius deliciosus</em>) et la girolle (<em>Cantharellus cibarius</em>). Parmi eux, le cèpe et la girolle n'ont pas de sosie dangereux en Finlande et sont les points de départ recommandés.",
-      "p5": "Si vous comptez cueillir des champignons en Laponie pour la première fois, faites-le avec quelqu'un qui sait déjà. Le rapport coût/confiance d'une balade guidée de 4 heures est imbattable, et en Laponie les balades sont généralement menées par des cueilleurs locaux qui ont appris cela à la maison, pas dans un script.",
-      "caption": "Feu de camp à Salla, août 2026. C'est ainsi que finit généralement une sortie guidée.",
+      "p4": "<strong>Commencez par le cèpe et la girolle.</strong> Demandez à un guide de vous les montrer, ainsi que les espèces avec lesquelles on peut les confondre. <strong>Ne cueillez pas de gyromitres.</strong> Ils contiennent un poison qui peut abîmer le foie.",
+      "p5": "Pour votre première sortie, partez avec quelqu’un qui connaît les champignons. Il y a des guides locaux en Laponie.",
+      "caption": "Un feu de camp à Salla, août 2026.",
       "imageAlt": "Des flammes s'élèvent de bûches de bouleau sur un feu de camp à Salla, avec une forêt d'épicéas et un ciel bleu derrière"
     },
     "calendar": {
@@ -2599,7 +2599,7 @@
         },
         {
           "month": "Juin",
-          "body": "Apogée des herbes sauvages, reine-des-prés, achillée, angélique, oseille. La première verdure fraîche après sept mois. Quelques herbes précoces sont séchées pour les tisanes d'hiver."
+          "body": "Le temps des herbes. Cueillez par exemple de la reine-des-prés et des orties. Ne cueillez pas de plantes qui ressemblent à l’angélique ou au cerfeuil sauvage, car la ciguë aquatique, mortelle, leur ressemble."
         },
         {
           "month": "Début juillet",

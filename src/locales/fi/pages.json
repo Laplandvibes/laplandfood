@@ -152,7 +152,7 @@
         },
         {
           "question": "Saavatko matkailijat poimia marjoja ja sieniä Suomessa?",
-          "answer": "Kyllä. Jokamiehenoikeus antaa jokaiselle, myös vierailijalle, luvan poimia marjoja, sieniä ja luonnonyrttejä lähes kaikkialla, myös yksityismetsissä. Opettele kuitenkin sienten tunnistus ennen poimimista: Suomen metsissä kasvaa tappavan myrkyllisiä lajeja kuten kavalakärpässieni ja valkokärpässieni. Ensikertalaiselle opastettu sieniretki on turvallisin tapa aloittaa."
+          "answer": "Saavat. Marjoja ja sieniä saa poimia metsästä ilman lupaa. Syö vain lajeja, jotka tunnet varmasti, sillä osa sienistä on tappavan myrkyllisiä. Aloita oppaan kanssa."
         },
         {
           "question": "Milloin on hillasesonki Lapissa?",
@@ -219,7 +219,7 @@
         "name": "Arktinen makean veden kala",
         "season": "Ympäri vuoden · talven pilkkikausi",
         "description": "Kristallinkirkkaiden järvien kalat, siika, hauki, ahven, taimen. Pilkkiminen on rakas talviperinne ympäri Lappia.",
-        "nutritional": "Omega-3-rasvahappoja, paljon proteiinia, fosforia",
+        "nutritional": "Kypsennä tai pakasta ennen syömistä",
         "uses": "Savustus, suolaus, grillaus, kalakeitto"
       },
       {
@@ -277,19 +277,19 @@
       ]
     },
     "fishDeep": {
-      "kicker": "Syvällinen tarkastelu · Järvikala",
+      "kicker": "Järvikala",
       "headline": "Miksi pilkkikala on vuoden parasta kalaa.",
       "imageAlt": "Savukalaa ja aiolia harmaalla kivitavaralautasella aurinkoisella mäntypöydällä terassilla Kuusamossa",
-      "p1": "Lapissa on noin 6 000 järveä, useimmat niistä riittävän puhtaita juotavaksi pitkällä vaelluksella. Lautasella merkittävät neljä kalaa ovat <strong>siika</strong>, <strong>hauki</strong>, <strong>ahven</strong> ja <strong>taimen / nieriä</strong>. Kaikki neljä ovat kotoperäisiä, kaikkia neljää saadaan kaupallisesti sekä pien­kalastajilta että pilkkijöiltä, kaikki neljä ilmestyvät eri muodoissa Lapin ruokalistoille.",
-      "p2": "Pilkkiminen on enemmän kuin paikallinen harrastus. Se on kalastusmenetelmä, joka tuottaa vuoden maukkainta arktista järvikalaa. Tässä syy: talvella järviveden lämpö­tila on alimmillaan ja kirkkaus suurimmillaan. Kalojen aineen­vaihdunta hidastuu, rasva­varastot tiivistyvät ja loiset kuolevat (ei lämpimän veden vektoreita). Helmikuussa pilkityn siian liha on tiheämpää, makeampaa ja puhtaamman makuista kuin saman kalan heinä­kuussa. Lapin kokit ajoittavat menut sen mukaan.",
-      "p3": "Tekniikka itsessään on suora­viivainen, pora reikä 50–80 cm:n jään läpi, pudota pieni jigi yhdellä koukulla, odota, mutta vaatii usein alle −15 °C lämpötiloja. Perinteisesti reikä peitettiin käyntien välillä, jottei se jäätyisi uudelleen umpeen. Nykyään useimmat käyttävät eristettyjä telttoja (pieni pilkki­suoja on edullinen ja muuttaa kokemuksen täysin).",
-      "p4Prefix": "Ruokalistalla: kevyesti savustettu siika (<em>graavisiika</em>) ja haukimäti ruisleivällä ovat Lapin arki­alkuruokia. Kokonaisena paahdettu taimen on klassinen pää­ruoka. Sápmi­kalakeitto (resepti",
+      "p1": "Lapin järvissä on <strong>siikaa</strong>, <strong>haukea</strong>, <strong>ahventa</strong>, <strong>taimenta ja nieriää</strong>. Kysy ravintolasta, mistä päivän kala tulee.",
+      "p2": "Kala on hyvää myös talvella, kun vesi on kylmää. Muista kypsentää se kunnolla. Hauessa, ahvenessa ja muussa järvikalassa voi olla lapamadon toukkia. Jos syöt kalan raakana tai graavattuna, pakasta se ensin vähintään vuorokaudeksi −20 asteeseen.",
+      "p3": "Pilkkiessä jäähän porataan reikä, ja siima lasketaan veteen. Mene jäälle vain paikallisen oppaan kanssa, sillä virtapaikoissa jää on heikkoa. Istut paikallasi pitkään, joten pue lämpimästi.",
+      "p4Prefix": "Ravintolassa voit maistaa savustettua siikaa, mätiä tai paistettua taimenta. Kalakeiton ohje on",
       "p4LinkLabel": "reseptisivulla",
-      "p4Suffix": ") käyttää sitä, mitä kalastajat toivat tällä viikolla.",
+      "p4Suffix": ".",
       "subheads": [
-        "Miksi talvikala maistuu parhaalta",
-        "Näin pilkkiminen oikeasti toimii",
-        "Lautasella"
+        "Kypsennä tai pakasta",
+        "Näin pilkitään",
+        "Ravintolassa"
       ],
       "caption": "Savukalaa, aiolia ja ruisleipää kuusamolaisella terassilla, heinäkuu 2026"
     },
@@ -589,7 +589,7 @@
         {
           "period": "Elokuu",
           "title": "Mustikka",
-          "body": "Metsän varvikot kaikkialla: kuukausi, jona Suomi täyttää pakastimensa."
+          "body": "Mustikkaa on metsissä kaikkialla. Moni pakastaa sitä talveksi."
         },
         {
           "period": "Syyskuu",
@@ -2447,7 +2447,7 @@
         },
         {
           "title": "Kylmä­suolaus ja kylmä­savustus",
-          "body": "Suola–sokeri-suolaus (graavi) on vuosi­satoja vanha; kylmä­savu vielä vanhempi. New Nordic -keittiöt yhdistävät molemmat. Graavisiika kylmäsavustettuna 4 tuntia on Lapin fine dining -aloitus­annoksen klassikko. Kala on teknisesti raakaa ja koostumus silkkistä."
+          "body": "Kala maustetaan suolalla ja sokerilla, ja joskus se myös savustetaan kylmässä. Kala jää raa'aksi. Jos teet sitä kotona, pakasta kala ensin vähintään vuorokaudeksi −20 asteeseen. Raskaana olevien, vanhusten ja heikosti vastustuskykyisten ei pidä syödä graavattua tai kylmäsavustettua kalaa kuumentamatta."
         },
         {
           "title": "Keräillyt koristelut",
@@ -2478,7 +2478,7 @@
   },
   "foragingGuide": {
     "title": "Lapin keräilyopas: marjat ja sienet",
-    "description": "Jokamiehenoikeudella marjaan ja sieneen lähes missä vain: kuukausikalenteri, neljä varmaa aloittelijan sientä ja kaksi tappavan myrkyllistä jotka pitää tuntea.",
+    "description": "Mitä Lapissa saa poimia ja milloin. Marjojen ja sienten kalenteri, jokaisenoikeudet ja viisi sientä, jotka voivat olla hengenvaarallisia.",
     "hero": {
       "eyebrow": "Opas 04 · Keräily",
       "title": "Villi",
@@ -2510,7 +2510,7 @@
     },
     "alert": {
       "kicker": "Lue tämä ensin",
-      "body": "Sienimyrkytys on totta ja peruuttamatonta. Jos et pysty tunnistamaan sientä 100 %:n varmuudella, opaskirjan tai mieluiten kokenei­den paikallisten avulla, anna sen olla. Ensimmäiselle keräily­retkelle varaa opastettu kierros; yksi iltapäivä oppaan kanssa korvaa koko kauden arvailut."
+      "body": "Syö vain sieniä ja kasveja, jotka tunnet varmasti. Osa on tappavan myrkyllisiä. Lähde ensimmäisellä kerralla oppaan kanssa. Jos epäilet myrkytystä, soita heti Myrkytystietokeskukseen, 0800 147 111. Numero on auki ympäri vuorokauden."
     },
     "labels": {
       "where": "Missä kasvaa",
@@ -2527,7 +2527,7 @@
         "location": "Havumetsät ja kanervikot",
         "identification": "Matala pensas, soikeat lehdet, tumman sinimustat marjat. Värjää sormet ja kielen siniseksi.",
         "tips": "Huippuaika elokuun puolivälissä. Poimi vain täysin kypsiä marjoja.",
-        "safety": "Ei sekoitettavissa myrkyllisiin lähilajeihin, turvallinen poimittavaksi.",
+        "safety": "Älä sekoita sudenmarjaan. Se on myrkyllinen. Siinä on yksi tumma marja neljän lehden päällä.",
         "sustainability": "Älä poimi enempää kuin puolet yhden kasvin marjoista."
       },
       {
@@ -2537,7 +2537,7 @@
         "location": "Kuivat mäntymetsät ja kanervikot",
         "identification": "Pieni ikivihreä pensas, kiiltävät pyöreät lehdet, kirkkaan punaiset marjat ryppäissä.",
         "tips": "Säilyy hyvin pakkasen jälkeen. Odota täydellistä kypsyyttä.",
-        "safety": "Erottuu kaikista myrkyllisistä marjoista, helppo tunnistaa.",
+        "safety": "Älä sekoita kieloon. Sen punainen marja on myrkyllinen. Kielolla on suuret, pehmeät lehdet.",
         "sustainability": "Jätä nuoret ja pienet kasvit rauhaan."
       },
       {
@@ -2547,7 +2547,7 @@
         "location": "Suot ja rämeet",
         "identification": "Matala kasvi, kolmiliuskaiset lehdet, yksi meripihkan­oranssi marja varta kohti.",
         "tips": "Poimi vain täysin kypsiä marjoja. Pilaantuva, käsittele nopeasti poiminnan jälkeen.",
-        "safety": "Esiintyy vain suoperäisellä maastolla, varo askeleitasi.",
+        "safety": "Suolla voi upota. Kulje mättäiltä toiselle ja kerro jollekin, minne menet.",
         "sustainability": "Arktinen harvinaisuus. Ota vain mitä tarvitset."
       },
       {
@@ -2557,7 +2557,7 @@
         "location": "Vanhat kuusimetsät ja sekapuumetsät",
         "identification": "Herkkutatti: ruskea lakki, valkoinen jalka, alapinnassa pillit. Rousku: suppilon­muotoinen, maitomainen mehu kun leikataan.",
         "tips": "Kuivaa heti poiminnan jälkeen. Opettele tunnistus 100 %:n varmuudella ensin.",
-        "safety": "KRIITTINEN: vahvista aina tunnistus ennen sienen syömistä.",
+        "safety": "Osa sienistä on tappavan myrkyllisiä. Jos et ole varma, älä syö.",
         "sustainability": "Leikkaa varresta, älä vaurioita maanalaista rihmastoa."
       },
       {
@@ -2567,26 +2567,26 @@
         "location": "Ravinteikas maaperä, lähellä rakennuksia ja aukeita paikkoja",
         "identification": "Sahalaitaiset lehdet, polttaa paljasta ihoa kosketuksesta.",
         "tips": "Poimi nuoret versot. Polttava vaikutus häviää kokonaan kuivatuksessa tai keittämisessä.",
-        "safety": "Käytä hanskoja poimiessasi.",
+        "safety": "Käytä hanskoja. Älä poimi tien vierestä.",
         "sustainability": "Poimi vain ylimmät lehdet, jätä juuret koskemattomiksi."
       }
     ],
     "mushroomSafety": {
-      "kicker": "Sienien turvallisuus",
+      "kicker": "Sienet",
       "headline": "Lue tämä ennen kuin poimit yhdenkään sienen.",
-      "p1": "Sienien turvallisuus­keskustelu Suomessa on rauhallinen, tarkka ja anteeksiantamaton. Se on keräily­kulttuurin tarkimmin hallittu riski. Useimpina vuosina Myrkytyskeskus käsittelee muutaman sadan sieniin liittyvää puhelua; vakavat myrkytykset ovat harvinaisia; harvat kuolemat on yhdistetty kavalakärpässieneen (<em>Amanita phalloides</em>) ja valkokärpässieneen (<em>Amanita virosa</em>). Ne eivät ole toistensa näköisiä: kavalakärpässieni on oliivinvihreä, valkokärpässieni puhtaan valkoinen.",
-      "p2": "<strong>Kavalakärpässieni ja valkokärpässieni esiintyvät Suomen metsissä.</strong> Molemmat ovat tappavia jo pieninä määrinä, vastalääkettä ei ole, ja myrkyllisyys on viiveellä alkavaa (olosi on hyvä 6–24 tuntia, sitten maksasi alkaa pettää). Valkokärpässieni on valkoinen, näyttää viattomalta ja kasvaa kuusi- ja koivumetsissä koko maassa, Lappi mukaan lukien. Useat muut Suomen yleiset sienet ovat vatsa­myrkyllisiä, hallusinogeenisia tai yksinkertaisesti epämiellyttäviä.",
-      "rulesIntro": "<strong>Viisi sääntöä, joita jokainen suomalainen sienestäjä noudattaa:</strong>",
+      "p1": "Suomessa kasvaa noin 50 myrkyllistä sientä. Viisi niistä voi olla hengenvaarallinen jo pieninä määrinä. Ne ovat <strong>valkokärpässieni</strong> (<em>Amanita virosa</em>), <strong>kavalakärpässieni</strong> (<em>Amanita phalloides</em>), <strong>suippumyrkkyseitikki</strong> (<em>Cortinarius rubellus</em>), <strong>myrkkynääpikkä</strong> (<em>Galerina marginata</em>) ja <strong>korvasieni</strong> (<em>Gyromitra esculenta</em>).",
+      "p2": "Valkokärpässieni on kokonaan valkoinen. Suippumyrkkyseitikki on punaruskea, ja sen lakin keskellä on kohouma. Molemmat kasvavat koko Suomessa, myös Lapissa. <strong>Oireet tulevat myöhässä.</strong> Valkokärpässienen oireet alkavat yleensä 6–24 tunnin kuluttua. Suippumyrkkyseitikin oireet alkavat tavallisesti vasta kolmen päivän päästä. Jos epäilet myrkytystä, soita heti Myrkytystietokeskukseen, 0800 147 111. Säästä sieni tunnistamista varten.",
+      "rulesIntro": "<strong>Viisi sääntöä</strong>",
       "rules": [
-        "Jos et ole 100 %:n varma lajista et 90 %, et \"näyttää herkkutatilta\", älä poimi sitä. Tähän sääntöön ei ole poikkeusta.",
-        "Tarkista vähintään kahdesta riippumattomasta lähteestä: opaskirja, tunnistussovellus kuten iNaturalist ja mieluiten kokenut ihminen.",
-        "Kiinnitä huomiota <em>kaikkeen</em>: lakin muoto, heltat tai pillit, jalan rengas, jalan tyvi (kaiva aina koko sieni ylös, monet tappavat lajit tunnistetaan tyven kupasta), itiöjälki, haju, missä se kasvaa, mitä päällä se kasvaa.",
-        "Älä koskaan poimi yhdestä näkökulmasta. Vie koko sieni kotiin ja tarkista uudelleen hyvässä valossa. Jos jokin on epäselvää, heitä pois.",
-        "Kypsennä kaikki villisienet ennen syömistä, jopa ne jotka ovat teknisesti syötäviä raakana. Tämä on suomalainen tapa, ei tiukka sääntö, mutta sitä tekevät kaikki kokeneet poimijat."
+        "Jos et ole täysin varma lajista, älä syö sientä.",
+        "Näytä sieni ihmiselle, joka tuntee sienet. Älä luota puhelimen sovellukseen.",
+        "Katso koko sieni. Lakki, lakin alapuoli, jalka ja jalan tyvi. Kärpässienen tunnistaa tyven tupesta.",
+        "Pidä tuntemattomat sienet erillään syötävistä. Tarkista kaikki uudelleen kotona hyvässä valossa.",
+        "Kypsennä sienet aina. Moni sieni on raakana myrkyllinen. Tappavan sienen myrkky ei lähde keittämällä."
       ],
-      "p4": "<strong>Neljä sientä, jotka aloittelija voi oppia tunnistamaan turvallisesti</strong> yhden iltapäivän aikana opaskirjalla, ovat: herkkutatti (<em>Boletus edulis</em>), korvasieni (<em>Gyromitra esculenta</em>, mutta <strong>vain kahdesti esikeitettynä ja vesi heitettynä pois</strong>; monet suomalaiset sanovat sen olevan herkullinen, monet toiset välttävät sitä kokonaan; molemmat ovat oikeassa), männynleppärousku (<em>Lactarius deliciosus</em>) ja kantarelli (<em>Cantharellus cibarius</em>). Näistä herkkutatilla ja kantarellilla ei ole vaarallisia lähilajeja Suomessa, ja ne ovat suositeltuja aloitus­kohteita.",
-      "p5": "Jos olet poimimassa sieniä Lapissa ensimmäistä kertaa, tee se jonkun kanssa, joka osaa jo. 4 tunnin opastetun retken hinta-hyötysuhde on lyömätön, ja Lapissa retkiä vetävät tyypillisesti paikalliset keräilijät, jotka ovat oppineet tämän kotona eivätkä käsikirjoituksesta.",
-      "caption": "Nuotio Sallassa, elokuu 2026. Opastettu retki päättyy yleensä tähän.",
+      "p4": "<strong>Aloita herkkutatista ja kantarellista.</strong> Pyydä opasta näyttämään ne ja lajit, joihin ne voi sekoittaa. <strong>Älä poimi korvasieniä.</strong> Niissä on myrkkyä, joka voi vaurioittaa maksaa.",
+      "p5": "Lähde ensimmäiselle sieniretkelle jonkun kanssa, joka tuntee sienet. Lapissa on paikallisia oppaita.",
+      "caption": "Nuotio Sallassa, elokuu 2026.",
       "imageAlt": "Liekit nousevat koivuhaloista nuotiolla Sallassa, taustalla kuusimetsää ja sininen taivas"
     },
     "calendar": {
@@ -2600,7 +2600,7 @@
         },
         {
           "month": "Kesäkuu",
-          "body": "Villiyrtit parhaimmillaan, mesiangervo, siankärsämö, väinönputki, suolaheinä. Ensimmäiset tuoreet vihreät seitsemän kuukauden jälkeen. Osa varhaisista yrteistä kuivataan talven teehen."
+          "body": "Yrttien aika. Poimi esimerkiksi mesiangervoa ja nokkosta. Älä poimi putkikasveja, sillä tappavan myrkyllinen myrkkykeiso näyttää samalta."
         },
         {
           "month": "Heinäkuu (alku)",

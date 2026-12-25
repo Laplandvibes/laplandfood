@@ -152,7 +152,7 @@
         },
         {
           "question": "Får besökare plocka bär och svamp i Finland?",
-          "answer": "Ja. Finlands allemansrätt (jokamiehenoikeus) låter vem som helst, medborgare eller besökare, plocka bär, svamp och vilda örter på nästan all mark, inklusive privat skog. Lär dig känna igen svamp innan du plockar, dock: dödliga arter som lömsk flugsvamp och vit flugsvamp växer i finska skogar. För första gången är en guidad plockningsvandring det säkraste sättet."
+          "answer": "Ja. Bär och svamp får du plocka i skogen utan tillstånd. Ät bara arter som du är helt säker på, för en del svampar är dödligt giftiga. Börja med en guide."
         },
         {
           "question": "När är hjortronsäsongen i Lappland?",
@@ -219,7 +219,7 @@
         "name": "Arktisk insjöfisk",
         "season": "Året runt · pimpelfiske på vintern",
         "description": "Kristallklar insjöfisk: sik, gädda, abborre, öring. Pimpelfiske är en älskad vintertradition i hela Lappland.",
-        "nutritional": "Omega-3-fettsyror, högt proteininnehåll, fosfor",
+        "nutritional": "Tillaga eller frys före servering",
         "uses": "Rökning, saltning, grillning, fisksoppa"
       },
       {
@@ -276,19 +276,19 @@
       ]
     },
     "fishDeep": {
-      "kicker": "Fördjupning · Insjöfisk",
+      "kicker": "Insjöfisk",
       "headline": "Varför pimpelfiske ger årets bästa fisk.",
       "imageAlt": "Rökt fisk med aioli på en grå stengodstallrik på ett solbelyst furubord på en terrass i Kuusamo",
-      "p1": "Lappland vilar på ungefär 6 000 sjöar, de flesta rena nog att dricka ur under en långvandring. De fyra fiskar som betyder något på tallriken är <strong>sik (siika)</strong>, <strong>gädda (hauki)</strong>, <strong>abborre (ahven)</strong> och <strong>öring / röding (taimen / nieriä)</strong>. Alla fyra är inhemska, alla fyra fångas i kommersiell mängd av både småfiskare och pimpelfiskeentusiaster, alla fyra dyker upp i olika former på menyerna i Lappland.",
-      "p2": "Pimpelfiske, <em>pilkkiminen</em>, är mer än en lokal hobby. Det är fiskemetoden som ger årets mest smakrika arktiska insjöfisk. Så här: på vintern är sjövattnet som kallast och klarast. Fiskens ämnesomsättning saktar ner, fettdepåerna stelnar och parasiter dör bort (inga varmvattenvektorer). Köttet från en pimplad sik i februari är fastare, sötare och renare i smaken än samma fisk fångad i juli. Kockarna i Lappland planerar sina menyer efter det.",
-      "p3": "Tekniken i sig är enkel: borra ett hål genom 50–80 cm is, släpp ner ett litet pirk med en enda krok, vänta, men den kräver temperaturer som ofta är kallare än −15 °C. Traditionellt täckte man hålet mellan besöken så att det inte frös igen. I dag använder de flesta isolerade tält (ett litet pimpeltält är billigt och förändrar upplevelsen helt).",
-      "p4Prefix": "På en meny: lättrökt sik (<em>graavisiika</em>) och gäddrom på rågbröd är vardagsförrätter i Lappland. En helstekt öring är den klassiska huvudrätten. Sápmi-fisksoppa (recept på",
+      "p1": "I Lapplands sjöar finns <strong>sik (siika)</strong>, <strong>gädda (hauki)</strong>, <strong>abborre (ahven)</strong> samt <strong>öring och röding (taimen, nieriä)</strong>. Fråga restaurangen var dagens fisk kommer ifrån.",
+      "p2": "Fisken är god även på vintern när vattnet är kallt. Kom ihåg att tillaga den ordentligt. Gädda, abborre och annan insjöfisk kan ha larver av binnikemask. Om du äter fisken rå eller gravad ska du först frysa den i minst ett dygn i −20 grader.",
+      "p3": "Vid pimpelfiske borrar man ett hål i isen och släpper ner linan i vattnet. Gå ut på isen bara med en lokal guide, för där det är strömt är isen svag. Du sitter stilla länge, så klä dig varmt.",
+      "p4Prefix": "På restaurang kan du smaka rökt sik, rom eller stekt öring. Receptet på fisksoppa finns på",
       "p4LinkLabel": "receptsidan",
-      "p4Suffix": ") använder det fiskarna fått in den veckan.",
+      "p4Suffix": ".",
       "subheads": [
-        "Varför vinterfisken smakar bäst",
-        "Så fungerar pimpelfisket",
-        "På tallriken"
+        "Tillaga fisken eller frys in den",
+        "Så går pimpelfiske till",
+        "På restaurang"
       ],
       "caption": "Rökt fisk, aioli och rågbröd på en terrass i Kuusamo, juli 2026"
     },
@@ -588,7 +588,7 @@
         {
           "period": "Augusti",
           "title": "Blåbär",
-          "body": "Skogsris överallt: månaden då Finland fyller sina frysar."
+          "body": "Blåbär finns överallt i skogarna. Många fryser in dem till vintern."
         },
         {
           "period": "September",
@@ -2446,7 +2446,7 @@
         },
         {
           "title": "Kallgravning och kallrökning",
-          "body": "Grav med salt och socker (graavi) är hundraårig; kallrök är ännu äldre. Nynordiska kök kombinerar båda. En graavisiika (gravad sik) kallrökt i 4 timmar är den vanligaste fiskförrätten i Lapplands fine dining. Fisken är tekniskt sett rå och konsistensen är silkeslen."
+          "body": "Fisken kryddas med salt och socker, och ibland kallröks den också. Fisken förblir rå. Om du gör det hemma ska du först frysa fisken i minst ett dygn i −20 grader. Gravida, äldre och personer med nedsatt immunförsvar ska inte äta gravad eller kallrökt fisk utan att hetta upp den."
         },
         {
           "title": "Plockad garnering",
@@ -2477,7 +2477,7 @@
   },
   "foragingGuide": {
     "title": "Plocka i Lappland: bär och svamp",
-    "description": "Allemansrätten låter dig plocka bär och svamp nästan var som helst i Finland. Månadskalender, säkra nybörjarsvampar och de två dödliga att känna till.",
+    "description": "Vad du får plocka i Lappland och när. En kalender för bär och svamp, allemansrätten och fem svampar som kan vara livsfarliga.",
     "hero": {
       "eyebrow": "Guide 04 · Plockning",
       "title": "Det vilda",
@@ -2509,7 +2509,7 @@
     },
     "alert": {
       "kicker": "Läs det här först",
-      "body": "Svampförgiftning är verklig och oåterkallelig. Om du inte kan artbestämma en svamp med 100 % säkerhet, med en svampbok eller, ännu bättre, en erfaren lokalbo, låt den vara. För din första tur, boka en guidad vandring; en eftermiddag med en guide är värd en hel säsong av gissningar."
+      "body": "Ät bara svampar och växter som du är helt säker på. En del är dödligt giftiga. Gå med en guide första gången. Om du misstänker förgiftning, ring genast finländska Giftinformationscentralen, 0800 147 111. Numret är öppet dygnet runt."
     },
     "labels": {
       "where": "Var den växer",
@@ -2526,7 +2526,7 @@
         "location": "Barrskogar och hedar",
         "identification": "Låg buske, ovala blad, mörkt blåsvarta bär. Färgar fingrar och tunga blå.",
         "tips": "Bäst att plocka i mitten av augusti. Plocka bara fullmogna bär.",
-        "safety": "Kan inte förväxlas med giftiga lookalikes, säkert att plocka.",
+        "safety": "Förväxla inte med ormbär. Det är giftigt. Det har ett enda mörkt bär ovanför fyra blad.",
         "sustainability": "Plocka inte mer än hälften av bären på en och samma planta."
       },
       {
@@ -2536,7 +2536,7 @@
         "location": "Torra tallskogar och hedar",
         "identification": "Liten vintergrön buske, blanka runda blad, klarröda bär i klasar.",
         "tips": "Håller bra efter en frost. Vänta tills de är fullmogna innan du plockar.",
-        "safety": "Skiljer sig från alla giftiga bär, lätt att känna igen.",
+        "safety": "Förväxla inte med liljekonvalj. Dess röda bär är giftigt. Liljekonvaljen har stora, mjuka blad.",
         "sustainability": "Lämna unga och små plantor ifred."
       },
       {
@@ -2546,7 +2546,7 @@
         "location": "Myrar och kärr",
         "identification": "Lågväxande planta, treflikiga blad, ett enda bärnstensorange bär per stjälk.",
         "tips": "Plocka bara fullmogna bär. Ömtåliga, ta hand om dem snabbt efter plockning.",
-        "safety": "Finns bara i myrterräng, se var du sätter fötterna.",
+        "safety": "På en myr kan du sjunka ner. Gå från tuva till tuva och berätta för någon vart du går.",
         "sustainability": "En arktisk raritet. Ta bara det du behöver."
       },
       {
@@ -2556,7 +2556,7 @@
         "location": "Gamla granskogar och blandskog",
         "identification": "Karljohan: brun hatt, vit fot, svampig undersida. Riska: trattform, mjölkig saft vid snitt.",
         "tips": "Torka direkt efter plockning. Lär dig artbestämma med 100 % säkerhet först.",
-        "safety": "AVGÖRANDE: bekräfta alltid arten innan du äter någon svamp.",
+        "safety": "En del svampar är dödligt giftiga. Om du inte är säker, ät den inte.",
         "sustainability": "Skär av vid foten, skada inte mycelet under."
       },
       {
@@ -2566,26 +2566,26 @@
         "location": "Näringsrik jord, nära byggnader och gläntor",
         "identification": "Sågtandade blad, bränns på bar hud vid beröring.",
         "tips": "Skörda unga skott. Brännkänslan försvinner helt efter torkning eller kokning.",
-        "safety": "Använd handskar när du plockar.",
+        "safety": "Använd handskar. Plocka inte bredvid en väg.",
         "sustainability": "Plocka bara de översta bladen, lämna rötterna orörda."
       }
     ],
     "mushroomSafety": {
-      "kicker": "Svampsäkerhet",
+      "kicker": "Svamp",
       "headline": "Läs det här innan du plockar en enda svamp.",
-      "p1": "Samtalet om svampsäkerhet i Finland är lugnt, exakt och obevekligt. Det är den mest kontrollerade risken i plockningskulturen. De flesta år hanterar Giftinformationscentralen i Finland några hundra svamprelaterade samtal; allvarliga förgiftningar är sällsynta; de sällsynta dödsfallen har kopplats till lömsk flugsvamp (<em>Amanita phalloides</em>) och vit flugsvamp (<em>Amanita virosa</em>). De två liknar inte varandra: den ena är olivgrön, den andra helvit.",
-      "p2": "<strong>Lömsk flugsvamp och vit flugsvamp finns i finska skogar.</strong> Båda är dödliga även i små mängder, det finns inget motgift och giftverkan är fördröjd (du mår bra i 6–24 timmar, sedan börjar levern svikta). Vit flugsvamp är vit, ser harmlös ut och växer i gran- och björkskogar i hela landet, inklusive Lappland. Flera andra vanliga finska svampar är magtoxiska, hallucinogena eller helt enkelt obehagliga.",
-      "rulesIntro": "<strong>De fem regler varje finsk plockare följer:</strong>",
+      "p1": "I Finland växer ungefär 50 giftiga svampar. Fem av dem kan vara livsfarliga redan i små mängder. De är <strong>vit flugsvamp</strong> (<em>Amanita virosa</em>), <strong>lömsk flugsvamp</strong> (<em>Amanita phalloides</em>), <strong>toppig giftspindling</strong> (<em>Cortinarius rubellus</em>), <strong>gifthätting</strong> (<em>Galerina marginata</em>) och <strong>stenmurkla</strong> (<em>Gyromitra esculenta</em>).",
+      "p2": "Vit flugsvamp är helt vit. Toppig giftspindling är rödbrun och har en puckel mitt på hatten. Båda växer i hela Finland, även i Lappland. <strong>Symtomen kommer sent.</strong> Efter vit flugsvamp börjar de oftast efter 6–24 timmar. Efter toppig giftspindling börjar de vanligtvis först efter tre dygn. Om du misstänker förgiftning, ring genast finländska Giftinformationscentralen, 0800 147 111. Spara svampen så att den kan artbestämmas.",
+      "rulesIntro": "<strong>Fem regler</strong>",
       "rules": [
-        "Är du inte 100 % säker på arten, inte 90 %, inte \"den ser ut som en karljohan\", plocka den inte. Det finns inget undantag från den regeln.",
-        "Dubbelkolla med minst två oberoende källor: en svampbok, en identifieringsapp som iNaturalist och helst en erfaren människa.",
-        "Lägg märke till <em>allt</em>: hattens form, skivor eller porer, ring på foten, fotbasen (gräv alltid upp hela svampen, många dödliga arter känns igen på strumpan vid basen), sporavtryck, lukt, var den växer, vad den växer på.",
-        "Plocka aldrig utifrån en enda vinkel. Ta med hela svampen hem och kontrollera igen i bra ljus. Är något tvetydigt, släng den.",
-        "Tillaga all vild svamp innan du äter den, även de som tekniskt sett går att äta råa. Det är en finsk konvention snarare än en strikt regel, men det är vad varje erfaren plockare gör."
+        "Om du inte är helt säker på arten, ät inte svampen.",
+        "Visa svampen för någon som kan svamp. Lita inte på en mobilapp.",
+        "Titta på hela svampen. Hatten, hattens undersida, foten och fotens bas. En dödlig flugsvamp känns igen på strumpan vid basen.",
+        "Håll okända svampar åtskilda från de ätliga. Kontrollera alla en gång till hemma i bra ljus.",
+        "Tillaga alltid svamp. Många svampar är giftiga råa. Giftet i en dödlig svamp försvinner inte när den kokas."
       ],
-      "p4": "<strong>De fyra svampar en nybörjare kan lära sig känna igen säkert</strong> på en enda eftermiddag med en svampbok är: karljohan (<em>Boletus edulis</em>), stenmurkla (<em>Gyromitra esculenta</em>, men <strong>bara efter förvällning två gånger med bortkastat kokvatten</strong>; många finländare säger att den är utsökt, många andra säger att man ska undvika den helt; båda har rätt), läcker riska (<em>Lactarius deliciosus</em>) och kantarell (<em>Cantharellus cibarius</em>). Av dessa har karljohan och kantarell inga farliga lookalikes i Finland och är de rekommenderade utgångspunkterna.",
-      "p5": "Ska du plocka svamp i Lappland för första gången, gör det med någon som redan kan. En 4-timmars guidad vandrings förhållande mellan kostnad och trygghet är oslagbart, och i Lappland leds vandringarna oftast av lokala plockare som lärt sig detta hemma, inte ur ett manus.",
-      "caption": "Lägereld i Salla, augusti 2026. Så slutar en guidad tur oftast.",
+      "p4": "<strong>Börja med karljohan och kantarell.</strong> Be en guide visa dem och de arter som de kan förväxlas med. <strong>Plocka inte stenmurklor.</strong> De innehåller ett gift som kan skada levern.",
+      "p5": "Gå på din första svamptur med någon som kan svamp. I Lappland finns lokala guider.",
+      "caption": "En lägereld i Salla, augusti 2026.",
       "imageAlt": "Lågor stiger ur björkved i en lägereld i Salla, granskog och blå himmel bakom"
     },
     "calendar": {
@@ -2599,7 +2599,7 @@
         },
         {
           "month": "juni",
-          "body": "Vilda örter är som bäst, älggräs, röllika, kvanne, syra. De första färska bladen efter sju månader. En del tidiga örter torkas till vinterteer."
+          "body": "Örternas tid. Plocka till exempel älgört och nässlor. Plocka inte växter som liknar kvanne eller hundkäx, för den dödligt giftiga sprängörten ser likadan ut."
         },
         {
           "month": "juli (början)",
