@@ -24,7 +24,7 @@
   },
   "sisters": {
     "kicker": "Leggi anche",
-    "headline": "Mangi, beva, faccia tardi.",
+    "headline": "Ristoranti, bar e vita notturna",
     "subhead": "In queste guide trova ristoranti, bar e locali notturni.",
     "visitLabel": "Visiti",
     "items": [
@@ -50,7 +50,7 @@
     "description": "Renna, more artiche, salmerino artico e la tavola sami. Una guida alla cultura gastronomica della Lapponia finlandese, dal bosco ai ristoranti Michelin.",
     "intro": {
       "kicker": "Questo sito",
-      "headline": "La cucina finlandese, spiegata.",
+      "headline": "Che cosa trova qui",
       "p1": "Spieghiamo che cosa si mangia in Lapponia e perché. Qui trova ingredienti, ricette, ristoranti e consigli per raccogliere bacche e funghi.",
       "p2Prefix": "Per prenotare",
       "p2Em": "un tavolo",
@@ -102,7 +102,7 @@
       }
     ],
     "cultureKicker": "Contesto",
-    "cultureHeadline": "Quattro cose che rendono la cucina finlandese finlandese.",
+    "cultureHeadline": "Quattro cose da sapere sulla cucina finlandese",
     "cultureLead": "Queste pagine aiutano a capire perché il cibo è così com’è.",
     "culture": [
       {
@@ -128,13 +128,13 @@
     ],
     "summer": {
       "kicker": "In estate",
-      "headline": "La finestra gastronomica del sole di mezzanotte.",
+      "headline": "Che cosa assaggiare in estate",
       "lead": "All’inizio dell’estate ci sono erbe nuove e pesce di lago. Il camemoro matura da metà luglio e il mirtillo nero dopo.",
       "cta": "Vedi che cosa è fresco →"
     },
     "faq": {
       "eyebrow": "Buono a sapersi",
-      "headline": "Le domande che tutti fanno per prime.",
+      "headline": "Domande frequenti",
       "lead": "Risposte brevi e un link alla guida.",
       "stillPrefix": "Non ha trovato la risposta? Scriva a ",
       "stillSuffix": ".",
@@ -245,7 +245,7 @@
     },
     "reindeerDeep": {
       "kicker": "Renna",
-      "headline": "Come una renna finisce su un piatto della Lapponia.",
+      "headline": "Da dove viene la carne di renna",
       "imageAlt": "Una renna con il collare riposa sulla ghiaia vicino a Ylläs, le corna ancora coperte di velluto, un pendio erboso dietro",
       "p1": "In Finlandia ci sono circa 180.000 renne e circa 4.200 proprietari. Le renne sono allevate in 54 cooperative di allevatori. Si trovano in Lapponia e nel nord dell’Ostrobotnia settentrionale e del Kainuu.",
       "p2": "Le renne girano libere nei boschi e sui fjäll. In inverno scavano nella neve per trovare i licheni, in estate mangiano erba e foglie e in autunno funghi. In estate si marchiano i piccoli, e in autunno si radunano le renne.",
@@ -265,7 +265,7 @@
     },
     "cloudberryDeep": {
       "kicker": "Camemoro",
-      "headline": "La bacca che nessuno riesce a coltivare.",
+      "headline": "Perché il camemoro non si coltiva",
       "imageAlt": "Vaschette di camemori freschi in vendita nella piazza del mercato di Helsinki sotto un cartello scritto a mano, camemori freschi della Lapponia",
       "p1": "Il camemoro in sami settentrionale si chiama <em>luomi</em>. Cresce nelle torbiere di Finlandia, Svezia, Norvegia, Russia e Nord America. Il posto migliore è una torbiera aperta dove c’è acqua.",
       "p2": "Si è provato a coltivare il camemoro, ma è difficile. Solo una parte delle piante fa bacche, e il gelo spesso distrugge i fiori. Per questo quasi tutti i camemori si raccolgono in natura.",
@@ -279,7 +279,7 @@
     },
     "fishDeep": {
       "kicker": "Pesce di lago",
-      "headline": "Perché la pesca sul ghiaccio dà il miglior pesce dell'anno.",
+      "headline": "Pesce sotto il ghiaccio",
       "imageAlt": "Pesce affumicato con aioli su un piatto di gres grigio su un tavolo di pino al sole, su una terrazza a Kuusamo",
       "p1": "Nei laghi della Lapponia ci sono <strong>coregone (siika)</strong>, <strong>luccio (hauki)</strong>, <strong>pesce persico (ahven)</strong> e <strong>trota e salmerino (taimen, nieriä)</strong>. Chieda al ristorante da dove viene il pesce del giorno.",
       "p2": "Il pesce è buono anche in inverno, quando l’acqua è fredda. Si ricordi di cuocerlo bene. Luccio, pesce persico e altri pesci di lago possono avere larve di tenia. Se mangia il pesce crudo o marinato, prima lo congeli per almeno 24 ore a −20 °C.",
@@ -303,7 +303,7 @@
     },
     "everymansRight": {
       "kicker": "Diritto di accesso alla natura",
-      "headline": "Il quadro legale che rende possibile tutto questo.",
+      "headline": "Il diritto di accesso alla natura in breve",
       "p1": "In Finlandia chiunque può camminare nel bosco e raccogliere bacche, funghi e fiori. Non serve un permesso. Nella maggior parte dei laghi si può pescare con canna semplice e sul ghiaccio. Si può anche campeggiare per poco tempo, ma non vicino alle case.",
       "p2": "È vietato accendere fuochi sul terreno altrui senza permesso. È vietato prendere muschio o licheni e danneggiare gli alberi. È vietato raccogliere piante protette.",
       "ctaPrimary": "Leggi la guida alla raccolta",
@@ -311,7 +311,7 @@
     },
     "nextSteps": {
       "kicker": "Poi",
-      "headline": "Dove va a finire.",
+      "headline": "Prosegua da qui",
       "items": [
         {
           "title": "Ai fornelli",
@@ -383,7 +383,7 @@
     },
     "season": {
       "kicker": "Stagione",
-      "headline": "Quattro settimane d'ambra.",
+      "headline": "Come matura il camemoro",
       "lead": "Il momento dipende dal tempo. Chieda alla gente del posto a che punto sono le bacche.",
       "phases": [
         {
@@ -405,7 +405,7 @@
     },
     "rights": {
       "kicker": "Diritto di accesso alla natura",
-      "headline": "Può raccogliere chiunque. Anche Lei.",
+      "headline": "Chi può raccogliere il camemoro",
       "p1": "In Finlandia chiunque può raccogliere camemori senza permesso, anche chi è in viaggio. È il diritto di accesso alla natura, in finlandese <em>jokaisenoikeus</em>. Non vale nei giardini privati e in alcune riserve naturali.",
       "p2": "Raccolga solo le bacche mature. Cammini sulle passerelle o da un ciuffo d’erba all’altro, perché in una torbiera umida si può sprofondare. Porti con sé il telefono e dica a qualcuno dove va.",
       "ctaPrimary": "Leggi le regole",
@@ -413,7 +413,7 @@
     },
     "whyWild": {
       "kicker": "Coltivazione",
-      "headline": "Perché nessuno riesce a coltivarla.",
+      "headline": "Perché il camemoro non si coltiva",
       "imageAlt": "Fiori bianchi di camemoro su una torbiera aperta all'inizio di giugno, la fase sensibile al gelo che decide il raccolto",
       "p1": "Il camemoro ha piante femminili e piante maschili. Solo quelle femminili fanno bacche.",
       "p2": "La pianta cresce lentamente e ha bisogno di una torbiera umida e acida. È difficile ricrearla in un campo.",
@@ -422,7 +422,7 @@
     },
     "price": {
       "kicker": "Prezzo",
-      "headline": "Quanto costa un chilo.",
+      "headline": "Quanto costa il camemoro",
       "lead": "A ottobre 2026 in Finlandia si chiedevano circa 20–25 € al chilo. Al mercato il prezzo può essere più alto.",
       "facts": [
         {
@@ -442,7 +442,7 @@
     },
     "products": {
       "kicker": "Che cosa si fa con il camemoro",
-      "headline": "Così la Lapponia conserva la stagione.",
+      "headline": "Come si conserva il camemoro",
       "lead": "La maggior parte delle bacche si congela o si cuoce per farne confettura.",
       "items": [
         {
@@ -459,7 +459,7 @@
     },
     "where": {
       "kicker": "Dove assaggiarla",
-      "headline": "Incontrare la hilla in Lapponia.",
+      "headline": "Dove assaggiare il camemoro",
       "lead": "Tre modi semplici.",
       "ways": [
         {
@@ -483,7 +483,7 @@
     },
     "nextSteps": {
       "kicker": "Prosegua da qui",
-      "headline": "Dove porta tutto questo.",
+      "headline": "Prosegua da qui",
       "items": [
         {
           "title": "Raccolga da sé",
@@ -652,7 +652,7 @@
     },
     "nextSteps": {
       "kicker": "Prosegua",
-      "headline": "Dove porta tutto questo.",
+      "headline": "Prosegua da qui",
       "items": [
         {
           "title": "Raccolga da sé",
@@ -724,7 +724,7 @@
     },
     "season": {
       "kicker": "Stagione",
-      "headline": "La stagione lunga e indulgente.",
+      "headline": "Come matura il mirtillo rosso",
       "lead": "Il mirtillo rosso matura a fine agosto. Si può raccogliere fino a ottobre.",
       "phases": [
         {
@@ -746,7 +746,7 @@
     },
     "rights": {
       "kicker": "Diritto di accesso alla natura",
-      "headline": "Ne raccolga quanti riesce a portare.",
+      "headline": "Chi può raccogliere il mirtillo rosso",
       "p1": "In Finlandia chiunque può raccogliere mirtilli rossi senza permesso, anche nel bosco di altri. È il diritto di accesso alla natura, in finlandese <em>jokaisenoikeus</em>.",
       "p2": "Non entri nei giardini privati o nei campi. Le bacche si possono raccogliere anche con un pettine per bacche. Lo tiri piano, per non spezzare i rametti.",
       "ctaPrimary": "Leggi le regole",
@@ -754,7 +754,7 @@
     },
     "versus": {
       "kicker": "Mirtillo rosso o cranberry",
-      "headline": "Stessa famiglia, un'altra torbiera.",
+      "headline": "In che cosa è diverso dal cranberry",
       "p1": "Le due bacche sono parenti. Il mirtillo rosso cresce nelle pinete asciutte e il cranberry nelle torbiere umide.",
       "p2": "Il mirtillo rosso è piccolo e sodo. Il cranberry finlandese, <em>karpalo</em>, è il mirtillo palustre. È più grande, più morbido e ancora più acido. Il succo di cranberry dei negozi si fa spesso con cranberry americani.",
       "p3": "Il cranberry di solito si cuoce con lo zucchero. Il mirtillo rosso si può mangiare anche crudo, se lo si schiaccia e si aggiunge un po’ di zucchero.",
@@ -762,7 +762,7 @@
     },
     "price": {
       "kicker": "Prezzo",
-      "headline": "Economico al chilo, impagabile nel vasetto.",
+      "headline": "Quanto costa il mirtillo rosso",
       "lead": "Nel 2025 ai raccoglitori sono stati pagati 1,90 € al chilo per i mirtilli rossi. Per i camemori sono stati pagati 13,85 €. Il mirtillo rosso è stato la bacca selvatica più venduta, con 9,5 milioni di chili.",
       "facts": [
         {
@@ -782,7 +782,7 @@
     },
     "products": {
       "kicker": "Che cosa si fa con il mirtillo rosso",
-      "headline": "Come la Finlandia mangia i suoi mirtilli rossi.",
+      "headline": "Come si mangia il mirtillo rosso",
       "lead": "I mirtilli rossi si mettono in conserva in autunno e si mangiano in inverno.",
       "items": [
         {
@@ -804,7 +804,7 @@
     },
     "where": {
       "kicker": "Dove assaggiarlo",
-      "headline": "Incontrare la puolukka in Lapponia.",
+      "headline": "Dove assaggiare il mirtillo rosso",
       "lead": "Quasi tutti i ristoranti servono mirtilli rossi.",
       "ways": [
         {
@@ -828,7 +828,7 @@
     },
     "nextSteps": {
       "kicker": "Prosegua",
-      "headline": "Dove porta tutto questo.",
+      "headline": "Prosegua da qui",
       "items": [
         {
           "title": "Raccolga da sé",
@@ -907,7 +907,7 @@
     },
     "season": {
       "kicker": "Stagione",
-      "headline": "Agosto appartiene al mirtillo nero.",
+      "headline": "Come matura il mirtillo nero",
       "lead": "Nel sud della Finlandia il mirtillo nero matura a luglio. In Lapponia il periodo migliore è agosto.",
       "phases": [
         {
@@ -929,7 +929,7 @@
     },
     "rights": {
       "kicker": "Diritto di accesso alla natura",
-      "headline": "Chiunque può raccogliere. Sì, anche Lei.",
+      "headline": "Chi può raccogliere il mirtillo nero",
       "p1": "In Finlandia chiunque può raccogliere mirtilli neri senza permesso, anche nel bosco di altri. È il diritto di accesso alla natura, in finlandese <em>jokaisenoikeus</em>.",
       "p2": "Non entri nei giardini privati o nei campi. Usi il pettine per bacche con delicatezza, per non spezzare i rametti.",
       "ctaPrimary": "Leggi le regole",
@@ -937,7 +937,7 @@
     },
     "versus": {
       "kicker": "Mirtillo nero o coltivato",
-      "headline": "Non è la stessa bacca.",
+      "headline": "In che cosa è diverso dal mirtillo coltivato",
       "p1": "In Finlandia entrambi si chiamano mustikka. Sono parenti, ma sono bacche diverse. Il mirtillo nero è <em>Vaccinium myrtillus</em> e il mirtillo coltivato è <em>Vaccinium corymbosum</em>.",
       "p2": "Il mirtillo nero è piccolo e scuro anche dentro. Il mirtillo coltivato è più grande e più sodo, cresce in grappoli e dentro è chiaro.",
       "p3": "Per questo la torta di mirtilli finlandese è blu scuro. Se vuole farla a casa all’estero, in negozio chieda mirtilli neri selvatici surgelati.",
@@ -946,7 +946,7 @@
     },
     "price": {
       "kicker": "Prezzo",
-      "headline": "La bacca selvatica commercialmente più importante della Finlandia.",
+      "headline": "Quanto costa il mirtillo nero",
       "lead": "Nel 2025 ai raccoglitori sono stati pagati 2,39 € al chilo per i mirtilli neri.",
       "facts": [
         {
@@ -966,7 +966,7 @@
     },
     "products": {
       "kicker": "Che cosa si fa con il mirtillo nero",
-      "headline": "Come la Finlandia mangia i suoi mirtilli neri.",
+      "headline": "Come si mangia il mirtillo nero",
       "lead": "Ad agosto i mirtilli neri si mangiano freschi, nel resto dell’anno si prendono dal congelatore.",
       "items": [
         {
@@ -987,7 +987,7 @@
     },
     "where": {
       "kicker": "Dove assaggiarlo",
-      "headline": "Incontrare la mustikka in Lapponia.",
+      "headline": "Dove assaggiare il mirtillo nero",
       "lead": "Ad agosto i mirtilli neri sono nel bosco. Nel resto dell’anno ordini la torta o la zuppa.",
       "ways": [
         {
@@ -1011,7 +1011,7 @@
     },
     "nextSteps": {
       "kicker": "Prosegua",
-      "headline": "Dove porta tutto questo.",
+      "headline": "Prosegua da qui",
       "items": [
         {
           "title": "Raccolga da sé",
@@ -1083,7 +1083,7 @@
     },
     "season": {
       "kicker": "Stagione",
-      "headline": "Maturo quando la costa diventa grigia.",
+      "headline": "Come matura l’olivello spinoso",
       "lead": "L’olivello spinoso selvatico matura a settembre e a ottobre.",
       "phases": [
         {
@@ -1105,7 +1105,7 @@
     },
     "rights": {
       "kicker": "Diritto di accesso alla natura",
-      "headline": "Arbusti selvatici sì, giardini no.",
+      "headline": "Chi può raccogliere l’olivello spinoso",
       "p1": "L’olivello spinoso selvatico si può raccogliere sulla riva senza permesso. È vietato raccoglierlo nei giardini privati e nelle coltivazioni.",
       "p2": "Non spezzi i rami. È vietato. Usi guanti spessi, perché le spine sono lunghe.",
       "ctaPrimary": "Leggi le regole",
@@ -1113,7 +1113,7 @@
     },
     "versus": {
       "kicker": "Raccolta",
-      "headline": "La bacca che si difende.",
+      "headline": "Perché l’olivello spinoso è difficile da raccogliere",
       "p1": "Le bacche sono ben attaccate al ramo e si rompono facilmente. Tra una e l’altra ci sono spine lunghe.",
       "p2": "I coltivatori tagliano i rami e li congelano. Le bacche ghiacciate si staccano facilmente. Per questo l’olivello spinoso si vende per lo più come succo, purea e confettura.",
       "p3": "Solo le piante femminili fanno bacche. Per questo alcuni arbusti sulla riva sono vuoti.",
@@ -1122,7 +1122,7 @@
     },
     "price": {
       "kicker": "Vitamina C",
-      "headline": "Perché i finlandesi lo chiamano il loro agrume.",
+      "headline": "Quanta vitamina C contiene l’olivello spinoso",
       "lead": "Cento grammi di bacche ne contengono circa 100–400 milligrammi. La quantità varia molto.",
       "facts": [
         {
@@ -1142,7 +1142,7 @@
     },
     "products": {
       "kicker": "Che cosa si fa con l’olivello spinoso",
-      "headline": "Come la Finlandia usa la sua bacca più acida.",
+      "headline": "Come si usa l’olivello spinoso",
       "lead": "Quasi tutto l’olivello spinoso in vendita è coltivato.",
       "items": [
         {
@@ -1163,7 +1163,7 @@
     },
     "where": {
       "kicker": "Dove assaggiarlo",
-      "headline": "Incontrare il tyrni in Finlandia.",
+      "headline": "Dove assaggiare l’olivello spinoso",
       "lead": "L’olivello spinoso si trova nei negozi e nei ristoranti di tutta la Finlandia.",
       "ways": [
         {
@@ -1186,7 +1186,7 @@
     },
     "nextSteps": {
       "kicker": "Prosegua",
-      "headline": "Dove porta tutto questo.",
+      "headline": "Prosegua da qui",
       "items": [
         {
           "title": "Raccolga da sé",
@@ -1241,7 +1241,7 @@
     },
     "context": {
       "kicker": "Contesto",
-      "headline": "Perché le ricette sono fatte così.",
+      "headline": "Come si cucinava una volta",
       "items": [
         {
           "title": "Una pentola, un fuoco piccolo",
@@ -1400,7 +1400,7 @@
     ],
     "seasons": {
       "kicker": "L’anno sami",
-      "headline": "Otto stagioni, otto dispense.",
+      "headline": "Che cosa si mangia in ogni stagione",
       "p1": "I sami dividono l’anno in otto parti, secondo quello che fanno le renne e quello che cresce in natura.",
       "p2": "I nomi sono in sami settentrionale. Le date sono indicative, perché ogni anno è diverso.",
       "items": [
@@ -1456,7 +1456,7 @@
     },
     "revival": {
       "kicker": "Il cibo sami oggi",
-      "headline": "Perché le ricette stanno tornando.",
+      "headline": "Piatti antichi al ristorante",
       "p1": "Il cibo sami si è sempre preparato in casa. Nei ristoranti è stato a lungo difficile da trovare.",
       "p2": "Negli anni 2000 gli chef nordici hanno cominciato a usare erbe, pesce affumicato e bacche fermentate. In Lapponia gli stessi ingredienti si usano da molto tempo.",
       "p3": "A Inari il Restaurant Aanaar cucina con renne, pesci ed erbe della zona. L’organizzazione Slow Food tutela due cibi sami. Sono il <em>suovas</em>, carne di renna affumicata, e il <em>gurpi</em>, carne macinata di renna affumicata.",
@@ -1469,7 +1469,7 @@
     },
     "methods": {
       "kicker": "Prima dei fornelli",
-      "headline": "Quattro metodi tradizionali di cottura.",
+      "headline": "Quattro modi antichi di cuocere",
       "lead": "Si usano ancora a casa, in escursione e nei ristoranti.",
       "items": [
         {
@@ -1491,14 +1491,14 @@
       ]
     },
     "ctaStrip": {
-      "headline": "Lo cucini a casa o se lo faccia insegnare di persona.",
+      "headline": "Cucini a casa o segua un corso",
       "tours": "Tour gastronomici",
       "ingredients": "Ingredienti",
       "modern": "Nuova cucina della Lapponia"
     },
     "faq": {
       "kicker": "Domande frequenti",
-      "headline": "Tre domande che si fanno sulla cucina sami.",
+      "headline": "Domande frequenti sulla cucina sami",
       "items": [
         {
           "question": "Che cos'è la cucina sami?",
@@ -1687,7 +1687,7 @@
     },
     "facts": {
       "kicker": "In cifre",
-      "headline": "Il lohikeitto e i suoi fiumi, dati alla mano.",
+      "headline": "Il lohikeitto e i fiumi del salmone in cifre",
       "lead": "La fonte di ogni numero è indicata nel suo riquadro.",
       "items": [
         {
@@ -1763,7 +1763,7 @@
     },
     "faq": {
       "kicker": "Domande frequenti",
-      "headline": "Le domande che si fanno sul lohikeitto.",
+      "headline": "Domande frequenti sul lohikeitto",
       "items": [
         {
           "question": "Che cosa si mette nel lohikeitto?",
@@ -1793,7 +1793,7 @@
     },
     "nextSteps": {
       "kicker": "Prosegua",
-      "headline": "Dove porta tutto questo.",
+      "headline": "Prosegua da qui",
       "items": [
         {
           "title": "Altre ricette",
@@ -1881,7 +1881,7 @@
             "Abbassi il fuoco e metta il coperchio. Lasci cuocere piano finché la carne è tenera. La coscia cuoce in 10–30 minuti, la spalla più lentamente. Se la padella si asciuga, aggiunga acqua.",
             "Assaggi, aggiunga pepe a piacere e serva su purè di patate con mirtilli rossi e cetrioli sottaceto."
           ],
-          "tip": "Il grasso di renna dà più sapore del burro. Usi poche spezie. Hannu Lahtela, allevatore di renne di Salla, lo dice così. «La renna deve sapere di renna.»",
+          "tip": "Il grasso di renna dà più sapore del burro. Usi poche spezie.",
           "imageAlt": "Un piatto di poronkäristys: renna a scaglie su purè di patate con mirtilli rossi e cetrioli sottaceto"
         },
         {
@@ -2035,7 +2035,7 @@
     },
     "faq": {
       "kicker": "Domande frequenti",
-      "headline": "Le domande che si fanno sul poronkäristys.",
+      "headline": "Domande frequenti sul poronkäristys",
       "items": [
         {
           "question": "Quanto tempo deve cuocere il poronkäristys?",
@@ -2065,7 +2065,7 @@
     },
     "nextSteps": {
       "kicker": "Prosegua",
-      "headline": "Dove porta tutto questo.",
+      "headline": "Prosegua da qui",
       "items": [
         {
           "title": "Scopri il mirtillo rosso",
@@ -2293,7 +2293,7 @@
     },
     "where": {
       "kicker": "Dove trovarlo",
-      "headline": "Come procurarsi il leipäjuusto.",
+      "headline": "Dove trovare il leipäjuusto",
       "lead": "Si vende nei supermercati di tutta la Finlandia.",
       "items": [
         {
@@ -2317,7 +2317,7 @@
     },
     "faq": {
       "kicker": "Domande frequenti",
-      "headline": "Le domande che si fanno sul leipäjuusto.",
+      "headline": "Domande frequenti sul leipäjuusto",
       "items": [
         {
           "question": "Perché il leipäjuusto cigola?",
@@ -2347,7 +2347,7 @@
     },
     "nextSteps": {
       "kicker": "Prosegua",
-      "headline": "Dove porta tutto questo.",
+      "headline": "Prosegua da qui",
       "items": [
         {
           "title": "Scopri il camemoro",
@@ -2401,7 +2401,7 @@
       ]
     },
     "dishesKicker": "Esempi",
-    "dishesHeadline": "La Lapponia moderna nel piatto.",
+    "dishesHeadline": "Quattro piatti moderni",
     "dishLabels": {
       "technique": "Metodo",
       "from": "Piatto tradizionale",
@@ -2465,7 +2465,7 @@
       ]
     },
     "stayNear": {
-      "headline": "Soggiorni vicino alle cucine.",
+      "headline": "Dorma vicino ai ristoranti",
       "lead": "Ci sono buoni ristoranti a Rovaniemi, Inari, Levi e Saariselkä. Scelga un hotel da cui può andare a mangiare a piedi.",
       "ctaPrimary": "Hotel a Rovaniemi",
       "ctaSecondary": "Vedi i tour gastronomici"
@@ -2597,7 +2597,7 @@
     },
     "calendar": {
       "kicker": "Calendario",
-      "headline": "Mese per mese, cosa c'è nel bosco.",
+      "headline": "Che cosa si trova nel bosco ogni mese",
       "lead": "In Lapponia si può raccogliere da maggio a ottobre. Il tempo cambia le date ogni anno.",
       "items": [
         {
@@ -2659,7 +2659,7 @@
       "closing": "Se si muove con attenzione, pulisce dopo il Suo passaggio e resta fuori dai giardini privati, nel bosco è il benvenuto."
     },
     "guideCta": {
-      "headline": "Un pomeriggio con una guida risparmia una stagione di tentativi.",
+      "headline": "Vada nel bosco con una guida",
       "lead": "Una guida mostra che cosa si può mangiare e che cosa no. Prezzo e programma sono nella pagina di prenotazione.",
       "cta": "Vedi le escursioni guidate"
     }
@@ -2727,7 +2727,7 @@
           "Guida in inglese"
         ],
         "location": "Rovaniemi",
-        "season": "Consulti il calendario delle prenotazioni",
+        "season": "vedi le date",
         "duration": "3,5 ore"
       },
       {
@@ -2844,7 +2844,7 @@
     },
     "lapland": {
       "kicker": "In Lapponia",
-      "headline": "Dove si mangia meglio in Lapponia.",
+      "headline": "Tre ristoranti in Lapponia",
       "lead": "Questi ristoranti non hanno una stella Michelin. Cucinano con ingredienti locali. Abbiamo controllato gli orari sui siti dei ristoranti il 25 dicembre 2026. I punteggi sono degli utenti di Google.",
       "labels": {
         "rating": "Valutazione Google",
@@ -2933,12 +2933,12 @@
       "h1": "Chi è LaplandFood"
     },
     "why": {
-      "headline": "Perché esiste questo sito.",
+      "headline": "Perché facciamo questo sito",
       "p1": "Scriviamo in modo breve e chiaro. Diciamo i nomi degli ingredienti e dei ristoranti e mostriamo le fonti.",
       "p3": "<strong>Dopo qualche pagina sa che cosa vale la pena assaggiare in Lapponia e dove.</strong>"
     },
     "cover": {
-      "headline": "Di che cosa parliamo.",
+      "headline": "Di che cosa scriviamo",
       "lead": "Sei guide. Può leggerle nell’ordine che preferisce.",
       "items": [
         {
@@ -3001,7 +3001,7 @@
     },
     "network": {
       "kicker": "La rete",
-      "headline": "Dove trovare ciò di cui questo sito non parla.",
+      "headline": "Gli altri nostri siti",
       "lead": "Qui parliamo di cibo. Ristoranti, bar e locali notturni hanno i propri siti.",
       "diningBody": "Ristoranti, orari e link per prenotare un tavolo.",
       "barsBody": "Bar, birrifici, bar di ghiaccio e pub.",

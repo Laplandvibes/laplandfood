@@ -24,7 +24,7 @@
   },
   "sisters": {
     "kicker": "Lesen Sie auch",
-    "headline": "Essen, trinken, lange wach bleiben.",
+    "headline": "Restaurants, Bars und Nachtleben",
     "subhead": "In diesen Ratgebern finden Sie Restaurants, Bars und Nachtclubs.",
     "visitLabel": "Besuchen",
     "items": [
@@ -50,7 +50,7 @@
     "description": "Rentier, Moltebeeren, Saibling und die samische Tafel. Ein Wegweiser durch Lapplands Esskultur, vom Beerenwald bis in die Michelin-Küche.",
     "intro": {
       "kicker": "Über diese Seite",
-      "headline": "Finnisches Essen, erklärt.",
+      "headline": "Was Sie hier finden",
       "p1": "Wir erklären, was man in Lappland isst und warum. Sie finden Zutaten, Rezepte, Restaurants und Tipps zum Sammeln von Beeren und Pilzen.",
       "p2Prefix": "Wenn Sie",
       "p2Em": "einen Tisch reservieren",
@@ -102,7 +102,7 @@
       }
     ],
     "cultureKicker": "Hintergrund",
-    "cultureHeadline": "Vier Dinge, die finnisches Essen finnisch machen.",
+    "cultureHeadline": "Vier Dinge über finnisches Essen",
     "cultureLead": "Diese Texte helfen zu verstehen, warum das Essen so ist, wie es ist.",
     "culture": [
       {
@@ -128,13 +128,13 @@
     ],
     "summer": {
       "kicker": "Im Sommer",
-      "headline": "Das Geschmacksfenster der Mitternachtssonne.",
+      "headline": "Was man im Sommer probieren kann",
       "lead": "Im Frühsommer gibt es neue Kräuter und Fisch aus dem See. Moltebeeren reifen ab Mitte Juli, danach kommen die Heidelbeeren.",
       "cta": "Sehen, was frisch ist →"
     },
     "faq": {
       "eyebrow": "Gut zu wissen",
-      "headline": "Die häufigsten Fragen.",
+      "headline": "Häufige Fragen",
       "lead": "Kurze Antworten und ein Link zum Ratgeber.",
       "stillPrefix": "Keine Antwort gefunden? Schreiben Sie an ",
       "stillSuffix": ".",
@@ -245,7 +245,7 @@
     },
     "reindeerDeep": {
       "kicker": "Rentier",
-      "headline": "Wie das Rentier auf den Teller in Lappland kommt.",
+      "headline": "Woher das Rentierfleisch kommt",
       "imageAlt": "Ein Rentier mit Halsband ruht auf Kies bei Ylläs, das Geweih noch im Bast, dahinter ein grasbewachsener Hang",
       "p1": "In Finnland gibt es etwa 180.000 Rentiere. Sie gehören etwa 4.200 Besitzern. Gehalten werden sie in 54 Rentierzuchtgenossenschaften. Diese liegen in Lappland und in den nördlichen Teilen von Nordösterbotten und Kainuu.",
       "p2": "Rentiere laufen frei durch die Wälder und über die Fjälls. Im Winter graben sie unter dem Schnee nach Flechten, im Sommer fressen sie Gras und Blätter und im Herbst Pilze. Im Sommer werden die Kälber markiert, und im Herbst treibt man die Rentiere zusammen.",
@@ -265,7 +265,7 @@
     },
     "cloudberryDeep": {
       "kicker": "Moltebeere",
-      "headline": "Die Beere, die niemand kultivieren kann.",
+      "headline": "Warum Moltebeeren nicht angebaut werden",
       "imageAlt": "Becher mit frischen Moltebeeren zum Verkauf auf dem Marktplatz in Helsinki unter einem handgeschriebenen Schild: frische Moltebeeren aus Lappland",
       "p1": "Auf Nordsamisch heißt die Moltebeere <em>luomi</em>. Sie wächst in Mooren in Finnland, Schweden, Norwegen, Russland und Nordamerika. Der beste Ort ist ein offenes Moor mit Wasser.",
       "p2": "Man hat versucht, Moltebeeren anzubauen, aber das ist schwierig. Nur ein Teil der Pflanzen trägt Beeren, und Frost vernichtet oft die Blüten. Deshalb werden fast alle Moltebeeren in der Natur gepflückt.",
@@ -280,7 +280,7 @@
     },
     "fishDeep": {
       "kicker": "Fisch aus dem See",
-      "headline": "Warum Eisangel-Fisch der beste des Jahres ist.",
+      "headline": "Fisch unter dem Eis",
       "imageAlt": "Räucherfisch mit Aioli auf einem grauen Steingutteller auf einem sonnigen Kieferntisch auf einer Terrasse in Kuusamo",
       "p1": "In Lapplands Seen gibt es <strong>Felchen (siika)</strong>, <strong>Hecht (hauki)</strong>, <strong>Barsch (ahven)</strong> sowie <strong>Forelle und Saibling (taimen, nieriä)</strong>. Fragen Sie im Restaurant, woher der Fisch des Tages kommt.",
       "p2": "Fisch schmeckt auch im Winter, wenn das Wasser kalt ist. Garen Sie ihn immer gut durch. Hecht, Barsch und andere Süßwasserfische können Bandwurmlarven enthalten. Wenn Sie Fisch roh oder gebeizt essen, frieren Sie ihn vorher mindestens 24 Stunden bei −20 °C ein.",
@@ -304,7 +304,7 @@
     },
     "everymansRight": {
       "kicker": "Jedermannsrecht",
-      "headline": "Der rechtliche Rahmen, der all das möglich macht.",
+      "headline": "Das Jedermannsrecht in Kürze",
       "p1": "In Finnland darf jeder durch den Wald gehen und Beeren, Pilze und Blumen pflücken. Eine Erlaubnis braucht man nicht. In den meisten Seen darf man mit einfacher Rute angeln und eisangeln. Auch kurzes Zelten ist erlaubt, aber nicht in der Nähe von Hausgrundstücken.",
       "p2": "Auf fremdem Grund dürfen Sie ohne Erlaubnis kein Feuer machen. Moos und Flechten dürfen Sie nicht mitnehmen, und Bäume dürfen Sie nicht beschädigen. Geschützte Pflanzen dürfen Sie nicht pflücken.",
       "ctaPrimary": "Sammel-Ratgeber lesen",
@@ -312,7 +312,7 @@
     },
     "nextSteps": {
       "kicker": "Weiter",
-      "headline": "Wohin das führt.",
+      "headline": "So geht es weiter",
       "items": [
         {
           "title": "Kochen",
@@ -384,7 +384,7 @@
     },
     "season": {
       "kicker": "Saison",
-      "headline": "Vier Wochen Bernstein.",
+      "headline": "So reifen Moltebeeren",
       "lead": "Wann die Beeren reifen, hängt vom Wetter ab. Fragen Sie Einheimische, wie weit die Beeren sind.",
       "phases": [
         {
@@ -406,7 +406,7 @@
     },
     "rights": {
       "kicker": "Jedermannsrecht",
-      "headline": "Pflücken darf jeder. Auch Sie.",
+      "headline": "Wer Moltebeeren pflücken darf",
       "p1": "In Finnland darf jeder ohne Erlaubnis Moltebeeren pflücken, auch Reisende. Das nennt man <em>jokaisenoikeus</em>, das Jedermannsrecht. Auf Hausgrundstücken und in manchen Naturschutzgebieten gilt es nicht.",
       "p2": "Pflücken Sie nur reife Beeren. Gehen Sie auf den Bohlenwegen oder von Grasbüschel zu Grasbüschel, denn in einem nassen Moor kann man einsinken. Nehmen Sie ein Telefon mit und sagen Sie jemandem, wohin Sie gehen.",
       "ctaPrimary": "Regeln lesen",
@@ -414,7 +414,7 @@
     },
     "whyWild": {
       "kicker": "Anbau",
-      "headline": "Warum der Anbau scheitert.",
+      "headline": "Warum Moltebeeren nicht angebaut werden",
       "imageAlt": "Weiße Moltebeerenblüten auf einem offenen Moor Anfang Juni, die frostempfindliche Phase, die über die Ernte entscheidet",
       "p1": "Bei der Moltebeere gibt es weibliche und männliche Pflanzen. Nur die weiblichen tragen Beeren.",
       "p2": "Die Pflanze wächst langsam und braucht ein nasses, saures Moor. Auf einem Feld lässt sich das schwer nachbilden.",
@@ -423,7 +423,7 @@
     },
     "price": {
       "kicker": "Preis",
-      "headline": "Was ein Kilo kostet.",
+      "headline": "Was Moltebeeren kosten",
       "lead": "Im Oktober 2026 verlangten Verkäufer in Finnland etwa 20–25 € pro Kilo. Auf dem Markt kann der Preis höher sein.",
       "facts": [
         {
@@ -443,7 +443,7 @@
     },
     "products": {
       "kicker": "Was man aus Moltebeeren macht",
-      "headline": "So konserviert Lappland die Saison.",
+      "headline": "So macht man Moltebeeren haltbar",
       "lead": "Die meisten Beeren werden eingefroren oder zu Konfitüre gekocht.",
       "items": [
         {
@@ -460,7 +460,7 @@
     },
     "where": {
       "kicker": "Wo Sie sie probieren",
-      "headline": "Wo Ihnen die Moltebeere begegnet.",
+      "headline": "Wo man Moltebeeren probieren kann",
       "lead": "Drei einfache Wege.",
       "ways": [
         {
@@ -484,7 +484,7 @@
     },
     "nextSteps": {
       "kicker": "Weiter geht es",
-      "headline": "Wohin das führt.",
+      "headline": "So geht es weiter",
       "items": [
         {
           "title": "Selbst pflücken",
@@ -653,7 +653,7 @@
     },
     "nextSteps": {
       "kicker": "Weiter geht es",
-      "headline": "Wohin das führt.",
+      "headline": "So geht es weiter",
       "items": [
         {
           "title": "Selbst pflücken",
@@ -725,7 +725,7 @@
     },
     "season": {
       "kicker": "Saison",
-      "headline": "Die lange, nachsichtige Saison.",
+      "headline": "So reifen Preiselbeeren",
       "lead": "Preiselbeeren reifen Ende August. Pflücken kann man sie bis Oktober.",
       "phases": [
         {
@@ -747,7 +747,7 @@
     },
     "rights": {
       "kicker": "Jedermannsrecht",
-      "headline": "Pflücken Sie, so viel Sie tragen können.",
+      "headline": "Wer Preiselbeeren pflücken darf",
       "p1": "In Finnland darf jeder ohne Erlaubnis Preiselbeeren pflücken, auch in fremden Wäldern. Das nennt man <em>jokaisenoikeus</em>, das Jedermannsrecht.",
       "p2": "Betreten Sie keine Hausgrundstücke oder Felder. Sie können auch einen Beerenkamm benutzen. Ziehen Sie ihn vorsichtig, damit die Zweige nicht brechen.",
       "ctaPrimary": "Regeln lesen",
@@ -755,7 +755,7 @@
     },
     "versus": {
       "kicker": "Preiselbeere oder Cranberry",
-      "headline": "Dieselbe Familie, ein anderes Moor.",
+      "headline": "Wie sich Preiselbeeren von Cranberrys unterscheiden",
       "p1": "Die Beeren sind miteinander verwandt. Preiselbeeren wachsen in trockenen Kiefernwäldern, Cranberrys in nassen Mooren.",
       "p2": "Die Preiselbeere ist klein und fest. Die finnische <em>karpalo</em>, auf Deutsch Moosbeere, ist größer, weicher und noch saurer. Cranberrysaft aus dem Laden macht man oft aus amerikanischen Cranberrys.",
       "p3": "Cranberrys kocht man meist mit Zucker. Preiselbeeren kann man auch roh essen, wenn man sie zerdrückt und etwas Zucker dazugibt.",
@@ -763,7 +763,7 @@
     },
     "price": {
       "kicker": "Preis",
-      "headline": "Billig pro Kilo, unbezahlbar im Glas.",
+      "headline": "Was Preiselbeeren kosten",
       "lead": "2025 bekamen Pflücker 1,90 Euro pro Kilo Preiselbeeren. Für Moltebeeren gab es 13,85 Euro. Von allen Wildbeeren wurden Preiselbeeren am meisten verkauft, 9,5 Millionen Kilo.",
       "facts": [
         {
@@ -783,7 +783,7 @@
     },
     "products": {
       "kicker": "Was man aus Preiselbeeren macht",
-      "headline": "Wie Finnland seine Preiselbeeren isst.",
+      "headline": "So isst man Preiselbeeren",
       "lead": "Preiselbeeren macht man im Herbst haltbar und isst sie im Winter.",
       "items": [
         {
@@ -805,7 +805,7 @@
     },
     "where": {
       "kicker": "Wo probieren",
-      "headline": "Puolukka in Lappland begegnen.",
+      "headline": "Wo man Preiselbeeren probieren kann",
       "lead": "Preiselbeeren bekommt man in fast jedem Restaurant.",
       "ways": [
         {
@@ -829,7 +829,7 @@
     },
     "nextSteps": {
       "kicker": "Weiter geht es",
-      "headline": "Wohin das führt.",
+      "headline": "So geht es weiter",
       "items": [
         {
           "title": "Selbst pflücken",
@@ -908,7 +908,7 @@
     },
     "season": {
       "kicker": "Saison",
-      "headline": "Der August gehört der Heidelbeere.",
+      "headline": "So reifen Heidelbeeren",
       "lead": "In Südfinnland reifen Heidelbeeren im Juli. In Lappland ist der August die beste Zeit.",
       "phases": [
         {
@@ -930,7 +930,7 @@
     },
     "rights": {
       "kicker": "Jedermannsrecht",
-      "headline": "Jeder darf pflücken. Ja, auch Sie.",
+      "headline": "Wer Heidelbeeren pflücken darf",
       "p1": "In Finnland darf jeder ohne Erlaubnis Heidelbeeren pflücken, auch in fremden Wäldern. Das nennt man <em>jokaisenoikeus</em>, das Jedermannsrecht.",
       "p2": "Betreten Sie keine Hausgrundstücke oder Felder. Benutzen Sie den Beerenkamm vorsichtig, damit die Zweige nicht brechen.",
       "ctaPrimary": "Regeln lesen",
@@ -938,7 +938,7 @@
     },
     "versus": {
       "kicker": "Waldheidelbeere oder Kulturheidelbeere",
-      "headline": "Nicht dieselbe Beere.",
+      "headline": "Wie sich Waldheidelbeeren von Kulturheidelbeeren unterscheiden",
       "p1": "In Finnland heißen beide mustikka. Sie sind verwandt, aber verschiedene Beeren. Die Waldheidelbeere ist <em>Vaccinium myrtillus</em>, die Kulturheidelbeere <em>Vaccinium corymbosum</em>.",
       "p2": "Die Waldheidelbeere ist klein und auch innen dunkel. Die Kulturheidelbeere ist größer und fester, wächst in Trauben und ist innen hell.",
       "p3": "Deshalb ist finnischer Heidelbeerkuchen dunkelblau. Wenn Sie ihn zu Hause außerhalb Finnlands backen möchten, suchen Sie im Laden nach tiefgekühlten Waldheidelbeeren.",
@@ -947,7 +947,7 @@
     },
     "price": {
       "kicker": "Preis",
-      "headline": "Finnlands wirtschaftlich wichtigste Wildbeere.",
+      "headline": "Was Heidelbeeren kosten",
       "lead": "2025 bekamen Pflücker 2,39 Euro pro Kilo Heidelbeeren.",
       "facts": [
         {
@@ -967,7 +967,7 @@
     },
     "products": {
       "kicker": "Was man aus Heidelbeeren macht",
-      "headline": "Wie Finnland seine Heidelbeeren isst.",
+      "headline": "So isst man Heidelbeeren",
       "lead": "Im August isst man Heidelbeeren frisch, sonst aus der Gefriertruhe.",
       "items": [
         {
@@ -988,7 +988,7 @@
     },
     "where": {
       "kicker": "Wo probieren",
-      "headline": "Mustikka in Lappland begegnen.",
+      "headline": "Wo man Heidelbeeren probieren kann",
       "lead": "Im August wachsen Heidelbeeren im Wald. Zu anderen Zeiten bestellen Sie Kuchen oder Suppe.",
       "ways": [
         {
@@ -1012,7 +1012,7 @@
     },
     "nextSteps": {
       "kicker": "Weiter geht es",
-      "headline": "Wohin das führt.",
+      "headline": "So geht es weiter",
       "items": [
         {
           "title": "Selbst pflücken",
@@ -1084,7 +1084,7 @@
     },
     "season": {
       "kicker": "Saison",
-      "headline": "Reif, wenn die Küste grau wird.",
+      "headline": "So reift Sanddorn",
       "lead": "Wilder Sanddorn reift im September und Oktober.",
       "phases": [
         {
@@ -1106,7 +1106,7 @@
     },
     "rights": {
       "kicker": "Jedermannsrecht",
-      "headline": "Wilde Sträucher ja, Gärten nein.",
+      "headline": "Wer Sanddorn pflücken darf",
       "p1": "Wilden Sanddorn dürfen Sie am Ufer ohne Erlaubnis pflücken. Auf Hausgrundstücken und in Anpflanzungen dürfen Sie nicht pflücken.",
       "p2": "Brechen Sie keine Zweige ab. Das ist verboten. Tragen Sie dicke Handschuhe, denn die Dornen sind lang.",
       "ctaPrimary": "Regeln lesen",
@@ -1114,7 +1114,7 @@
     },
     "versus": {
       "kicker": "Pflücken",
-      "headline": "Die Beere, die sich wehrt.",
+      "headline": "Warum Sanddorn schwer zu pflücken ist",
       "p1": "Die Beeren sitzen fest am Zweig und platzen leicht. Dazwischen sind lange Dornen.",
       "p2": "Anbauer schneiden die Zweige ab und frieren sie ein. Gefrorene Beeren lösen sich leicht. Deshalb wird Sanddorn meist als Saft, Püree und Konfitüre verkauft.",
       "p3": "Nur weibliche Pflanzen tragen Beeren. Deshalb sind manche Sträucher am Ufer leer.",
@@ -1123,7 +1123,7 @@
     },
     "price": {
       "kicker": "Vitamin C",
-      "headline": "Warum Finnen ihn ihre Zitrusfrucht nennen.",
+      "headline": "Wie viel Vitamin C Sanddorn enthält",
       "lead": "Hundert Gramm Beeren enthalten etwa 100–400 Milligramm. Die Menge schwankt stark.",
       "facts": [
         {
@@ -1143,7 +1143,7 @@
     },
     "products": {
       "kicker": "Was man aus Sanddorn macht",
-      "headline": "Wie Finnland seine sauerste Beere verwendet.",
+      "headline": "So verwendet man Sanddorn",
       "lead": "Fast der gesamte Sanddorn im Handel stammt aus Anbau.",
       "items": [
         {
@@ -1164,7 +1164,7 @@
     },
     "where": {
       "kicker": "Wo probieren",
-      "headline": "Tyrni in Finnland begegnen.",
+      "headline": "Wo man Sanddorn probieren kann",
       "lead": "Sanddorn gibt es in Geschäften und Restaurants in ganz Finnland.",
       "ways": [
         {
@@ -1187,7 +1187,7 @@
     },
     "nextSteps": {
       "kicker": "Weiter geht es",
-      "headline": "Wohin das führt.",
+      "headline": "So geht es weiter",
       "items": [
         {
           "title": "Selbst pflücken",
@@ -1242,7 +1242,7 @@
     },
     "context": {
       "kicker": "Hintergrund",
-      "headline": "Warum die Rezepte so sind, wie sie sind.",
+      "headline": "So kochte man früher",
       "items": [
         {
           "title": "Ein Topf, ein kleines Feuer",
@@ -1401,7 +1401,7 @@
     ],
     "seasons": {
       "kicker": "Das samische Jahr",
-      "headline": "Acht Jahreszeiten, acht Vorratskammern.",
+      "headline": "Was man zu welcher Jahreszeit isst",
       "p1": "Die Samen teilen das Jahr in acht Abschnitte, je nachdem, was die Rentiere tun und was in der Natur wächst.",
       "p2": "Die Namen sind nordsamisch. Die Zeiten sind ungefähre Angaben, denn jedes Jahr ist anders.",
       "items": [
@@ -1457,7 +1457,7 @@
     },
     "revival": {
       "kicker": "Samische Küche heute",
-      "headline": "Warum die Rezepte zurückkehren.",
+      "headline": "Alte Gerichte im Restaurant",
       "p1": "Samisches Essen hat man zu Hause immer gekocht. In Restaurants war es lange schwer zu finden.",
       "p2": "In den 2000er-Jahren begannen nordische Köche, Kräuter, Räucherfisch und fermentierte Beeren zu verwenden. In Lappland nutzt man dieselben Zutaten schon lange.",
       "p3": "In Inari kocht das Restaurant Aanaar mit Rentier, Fisch und Kräutern aus der Gegend. Die Organisation Slow Food hat zwei samische Lebensmittel unter ihren Schutz gestellt. Es sind <em>suovas</em>, geräuchertes Rentierfleisch, und <em>gurpi</em>, geräuchertes Rentierhackfleisch.",
@@ -1470,7 +1470,7 @@
     },
     "methods": {
       "kicker": "Bevor es Herde gab",
-      "headline": "Vier traditionelle Garmethoden.",
+      "headline": "Vier alte Arten zu garen",
       "lead": "Man nutzt sie noch heute zu Hause, unterwegs und in Restaurants.",
       "items": [
         {
@@ -1492,14 +1492,14 @@
       ]
     },
     "ctaStrip": {
-      "headline": "Zu Hause kochen, oder es sich vor Ort beibringen lassen.",
+      "headline": "Selbst kochen oder einen Kurs machen",
       "tours": "Kulinarische Touren",
       "ingredients": "Zutaten",
       "modern": "Neue Küche aus Lappland"
     },
     "faq": {
       "kicker": "Häufige Fragen",
-      "headline": "Drei Fragen, die zur samischen Küche gestellt werden.",
+      "headline": "Häufige Fragen zum samischen Essen",
       "items": [
         {
           "question": "Was ist samisches Essen?",
@@ -1688,7 +1688,7 @@
     },
     "facts": {
       "kicker": "In Zahlen",
-      "headline": "Lohikeitto und ihre Flüsse, nachgerechnet.",
+      "headline": "Lohikeitto und die Lachsflüsse in Zahlen",
       "lead": "Die Quelle zu jeder Zahl steht direkt dabei.",
       "items": [
         {
@@ -1764,7 +1764,7 @@
     },
     "faq": {
       "kicker": "Häufige Fragen",
-      "headline": "Was oft zu Lohikeitto gefragt wird.",
+      "headline": "Häufige Fragen zu Lohikeitto",
       "items": [
         {
           "question": "Was gehört in eine Lohikeitto?",
@@ -1794,7 +1794,7 @@
     },
     "nextSteps": {
       "kicker": "Weiter geht es",
-      "headline": "Wohin das führt.",
+      "headline": "So geht es weiter",
       "items": [
         {
           "title": "Weitere Rezepte",
@@ -1882,7 +1882,7 @@
             "Stellen Sie die Hitze kleiner und legen Sie den Deckel auf. Schmoren Sie das Fleisch, bis es zart ist. Fleisch aus der Keule braucht 10–30 Minuten, Schulter länger. Gießen Sie Wasser nach, wenn die Pfanne trocken wird.",
             "Schmecken Sie ab, pfeffern Sie nach Belieben und servieren Sie das Fleisch auf Kartoffelpüree mit Preiselbeeren und Salzgurke."
           ],
-          "tip": "Rentierfett gibt mehr Geschmack als Butter. Würzen Sie nur wenig. Der Rentierzüchter Hannu Lahtela aus Salla sagt es so. „Rentier muss nach Rentier schmecken.“",
+          "tip": "Rentierfett gibt mehr Geschmack als Butter. Würzen Sie nur wenig.",
           "imageAlt": "Ein Teller Poronkäristys: fein geschnetzeltes Rentier auf Kartoffelpüree mit Preiselbeeren und Salzgurke"
         },
         {
@@ -2036,7 +2036,7 @@
     },
     "faq": {
       "kicker": "Häufige Fragen",
-      "headline": "Was oft zu Poronkäristys gefragt wird.",
+      "headline": "Häufige Fragen zu Poronkäristys",
       "items": [
         {
           "question": "Wie lange muss Poronkäristys schmoren?",
@@ -2066,7 +2066,7 @@
     },
     "nextSteps": {
       "kicker": "Weiter geht es",
-      "headline": "Wohin das führt.",
+      "headline": "So geht es weiter",
       "items": [
         {
           "title": "Über Preiselbeeren lesen",
@@ -2294,7 +2294,7 @@
     },
     "where": {
       "kicker": "Wo kaufen",
-      "headline": "So kommen Sie an Leipäjuusto.",
+      "headline": "Wo Sie Leipäjuusto bekommen",
       "lead": "Es gibt ihn in Supermärkten in ganz Finnland.",
       "items": [
         {
@@ -2318,7 +2318,7 @@
     },
     "faq": {
       "kicker": "Häufige Fragen",
-      "headline": "Was oft zu Leipäjuusto gefragt wird.",
+      "headline": "Häufige Fragen zu Leipäjuusto",
       "items": [
         {
           "question": "Warum quietscht Leipäjuusto?",
@@ -2348,7 +2348,7 @@
     },
     "nextSteps": {
       "kicker": "Weiter geht es",
-      "headline": "Wohin das führt.",
+      "headline": "So geht es weiter",
       "items": [
         {
           "title": "Über Moltebeeren lesen",
@@ -2402,7 +2402,7 @@
       ]
     },
     "dishesKicker": "Beispiele",
-    "dishesHeadline": "Modernes Lappland auf dem Teller.",
+    "dishesHeadline": "Vier moderne Gerichte",
     "dishLabels": {
       "technique": "Methode",
       "from": "Traditionelles Gericht",
@@ -2466,7 +2466,7 @@
       ]
     },
     "stayNear": {
-      "headline": "Übernachten Sie in der Nähe der Küchen.",
+      "headline": "Übernachten Sie nahe den Restaurants",
       "lead": "Gute Restaurants gibt es in Rovaniemi, Inari, Levi und Saariselkä. Wählen Sie ein Hotel, von dem aus Sie zu Fuß zum Essen gehen können.",
       "ctaPrimary": "Hotels in Rovaniemi",
       "ctaSecondary": "Kulinarische Touren ansehen"
@@ -2598,7 +2598,7 @@
     },
     "calendar": {
       "kicker": "Kalender",
-      "headline": "Monat für Monat, was im Wald ist.",
+      "headline": "Was der Wald in welchem Monat bietet",
       "lead": "In Lappland kann man von Mai bis Oktober sammeln. Das Wetter verschiebt die Zeiten jedes Jahr.",
       "items": [
         {
@@ -2660,7 +2660,7 @@
       "closing": "Wenn Sie behutsam gehen, hinter sich aufräumen und Hausgrundstücke meiden, sind Sie im Wald willkommen."
     },
     "guideCta": {
-      "headline": "Ein Nachmittag mit einem Guide spart eine Saison voller Vermutungen.",
+      "headline": "Mit einem Guide in den Wald",
       "lead": "Ein Guide zeigt, was man essen kann und was nicht. Preis und Programm finden Sie auf der Buchungsseite.",
       "cta": "Geführte Touren ansehen"
     }
@@ -2728,7 +2728,7 @@
           "Führung auf Englisch"
         ],
         "location": "Rovaniemi",
-        "season": "siehe Buchungs­kalender",
+        "season": "Termine ansehen",
         "duration": "3,5 Stunden"
       },
       {
@@ -2845,7 +2845,7 @@
     },
     "lapland": {
       "kicker": "In Lappland",
-      "headline": "Wo man in Lappland am besten isst.",
+      "headline": "Drei Restaurants in Lappland",
       "lead": "Diese Restaurants haben keinen Michelin-Stern. Sie kochen mit Zutaten aus der Region. Die Öffnungszeiten haben wir am 25.12.2026 auf den Websites der Restaurants geprüft. Die Bewertungen stammen von Google-Nutzern.",
       "labels": {
         "rating": "Google-Bewertung",
@@ -2934,12 +2934,12 @@
       "h1": "Über LaplandFood"
     },
     "why": {
-      "headline": "Warum es diese Seite gibt.",
+      "headline": "Warum wir diese Seite machen",
       "p1": "Wir schreiben kurz und klar. Wir nennen Zutaten und Restaurants beim Namen und zeigen unsere Quellen.",
       "p3": "<strong>Wenn Sie ein paar Seiten gelesen haben, wissen Sie, was Sie in Lappland probieren sollten und wo.</strong>"
     },
     "cover": {
-      "headline": "Was wir behandeln.",
+      "headline": "Worüber wir schreiben",
       "lead": "Sechs Ratgeber. Sie können sie in beliebiger Reihenfolge lesen.",
       "items": [
         {
@@ -3002,7 +3002,7 @@
     },
     "network": {
       "kicker": "Das Netzwerk",
-      "headline": "Wo Sie finden, was diese Seite nicht behandelt.",
+      "headline": "Unsere anderen Seiten",
       "lead": "Hier schreiben wir über Essen. Restaurants, Bars und Nachtclubs haben eigene Websites.",
       "diningBody": "Restaurants, Öffnungszeiten und Links zur Tischreservierung.",
       "barsBody": "Bars, Brauereien, Eisbars und Pubs.",

@@ -24,7 +24,7 @@
   },
   "sisters": {
     "kicker": "Leia também",
-    "headline": "Coma, beba e fique até tarde.",
+    "headline": "Restaurantes, bares e vida noturna",
     "subhead": "Nestes guias você encontra restaurantes, bares e casas noturnas.",
     "visitLabel": "Visitar",
     "items": [
@@ -50,7 +50,7 @@
     "description": "Rena, amoras árticas, salvelino e a mesa sámi. Um guia da cultura gastronômica da Lapônia finlandesa, da floresta aos restaurantes Michelin.",
     "intro": {
       "kicker": "Sobre este site",
-      "headline": "A comida finlandesa, explicada.",
+      "headline": "O que você encontra aqui",
       "p1": "Contamos o que se come na Lapônia e por quê. Há ingredientes, receitas, restaurantes e dicas para colher frutas silvestres e cogumelos.",
       "p2Prefix": "Para",
       "p2Em": "reservar uma mesa",
@@ -102,7 +102,7 @@
       }
     ],
     "cultureKicker": "Contexto",
-    "cultureHeadline": "Quatro coisas que tornam a comida finlandesa finlandesa.",
+    "cultureHeadline": "Quatro coisas sobre a comida finlandesa",
     "cultureLead": "Isto ajuda a entender por que a comida é como é.",
     "culture": [
       {
@@ -128,13 +128,13 @@
     ],
     "summer": {
       "kicker": "No verão",
-      "headline": "A janela gastronômica do sol da meia-noite.",
+      "headline": "O que provar no verão",
       "lead": "No começo do verão há ervas novas e peixe de lago. A amora-ártica amadurece a partir de meados de julho, e o mirtilo silvestre vem depois.",
       "cta": "Ver o que está fresco →"
     },
     "faq": {
       "eyebrow": "Bom saber",
-      "headline": "As perguntas que todo mundo faz primeiro.",
+      "headline": "Perguntas frequentes",
       "lead": "Respostas curtas e um link para o guia.",
       "stillPrefix": "Não encontrou a resposta? Escreva para ",
       "stillSuffix": ".",
@@ -245,7 +245,7 @@
     },
     "reindeerDeep": {
       "kicker": "Rena",
-      "headline": "Como uma rena chega a um prato da Lapônia.",
+      "headline": "De onde vem a carne de rena",
       "imageAlt": "Uma rena com coleira descansa no cascalho perto de Ylläs, com os chifres ainda cobertos de veludo e uma encosta gramada ao fundo",
       "p1": "A Finlândia tem cerca de 180.000 renas. Elas têm cerca de 4.200 donos. As renas ficam aos cuidados de cooperativas de criadores, que são 54. As cooperativas ficam na Lapônia e nas áreas mais ao norte da Ostrobótnia do Norte e de Kainuu.",
       "p2": "As renas andam soltas pelas florestas e pelos fells, as montanhas baixas do norte. No inverno elas cavam a neve em busca de líquen, no verão comem capim e folhas e no outono, cogumelos. No verão os filhotes são marcados, e no outono as renas são reunidas.",
@@ -265,7 +265,7 @@
     },
     "cloudberryDeep": {
       "kicker": "Amora-ártica",
-      "headline": "A fruta que ninguém consegue cultivar.",
+      "headline": "Por que a amora-ártica não é cultivada",
       "imageAlt": "Potes de amoras-árticas frescas à venda na praça do mercado de Helsinque sob uma placa escrita à mão: amoras-árticas frescas da Lapônia",
       "p1": "A amora-ártica se chama <em>hilla</em> em finlandês e <em>luomi</em> em sámi do norte. Ela cresce em turfeiras na Finlândia, na Suécia, na Noruega, na Rússia e na América do Norte. O melhor lugar é uma turfeira aberta e com água.",
       "p2": "Já se tentou cultivar a amora-ártica, mas é difícil. Só parte das plantas dá frutas, e a geada muitas vezes acaba com as flores. Por isso quase toda a amora-ártica é colhida na natureza.",
@@ -279,7 +279,7 @@
     },
     "fishDeep": {
       "kicker": "Peixe de lago",
-      "headline": "Por que a pesca no gelo dá o melhor peixe do ano.",
+      "headline": "Peixe debaixo do gelo",
       "imageAlt": "Peixe defumado com aioli em um prato de cerâmica cinza sobre uma mesa de pinho ensolarada em um terraço em Kuusamo",
       "p1": "Nos lagos da Lapônia há <strong>coregono (siika)</strong>, <strong>lúcio (hauki)</strong>, <strong>perca (ahven)</strong> e <strong>truta e salvelino (taimen, nieriä)</strong>. Pergunte ao restaurante de onde vem o peixe do dia.",
       "p2": "O peixe também é bom no inverno, quando a água está fria. Lembre-se de cozinhá-lo bem. O lúcio, a perca e outros peixes de lago podem ter larvas de tênia. Se for comer o peixe cru ou curado, congele antes por pelo menos 24 horas a −20 °C.",
@@ -303,7 +303,7 @@
     },
     "everymansRight": {
       "kicker": "Direito de acesso à natureza",
-      "headline": "O arcabouço legal que torna tudo isso possível.",
+      "headline": "O direito de acesso à natureza em resumo",
       "p1": "Na Finlândia, qualquer pessoa pode andar na floresta e colher frutas silvestres, cogumelos e flores. Não é preciso autorização. Na maioria dos lagos é permitido pescar com vara simples ou no gelo. Também é permitido acampar por pouco tempo, mas não perto das casas.",
       "p2": "Você não pode fazer fogo no terreno de outra pessoa sem permissão. É proibido pegar musgo ou líquen e danificar árvores. É proibido colher plantas protegidas.",
       "ctaPrimary": "Ler o guia de colheita",
@@ -311,7 +311,7 @@
     },
     "nextSteps": {
       "kicker": "A seguir",
-      "headline": "Onde isso termina.",
+      "headline": "Continue por aqui",
       "items": [
         {
           "title": "Cozinhe",
@@ -383,7 +383,7 @@
     },
     "season": {
       "kicker": "Temporada",
-      "headline": "Quatro semanas de âmbar.",
+      "headline": "Como a amora-ártica amadurece",
       "lead": "A época em que ela amadurece depende do clima. Pergunte aos moradores como estão as frutas.",
       "phases": [
         {
@@ -405,7 +405,7 @@
     },
     "rights": {
       "kicker": "Direito de acesso à natureza",
-      "headline": "Todo mundo pode colher. Você também.",
+      "headline": "Quem pode colher amora-ártica",
       "p1": "Na Finlândia, qualquer pessoa pode colher amoras-árticas sem autorização, inclusive quem está viajando. Isso se chama <em>jokaisenoikeus</em>, o direito de acesso à natureza. Não vale em quintais nem em algumas reservas naturais.",
       "p2": "Colha só frutas maduras. Ande pelas passarelas de madeira ou de tufo em tufo, porque em uma turfeira molhada você pode afundar. Leve o celular e avise alguém aonde você vai.",
       "ctaPrimary": "Ler as regras",
@@ -413,7 +413,7 @@
     },
     "whyWild": {
       "kicker": "Cultivo",
-      "headline": "Por que ninguém consegue cultivá-la.",
+      "headline": "Por que a amora-ártica não é cultivada",
       "imageAlt": "Flores brancas de amora-ártica em um brejo aberto no início de junho, a fase sensível à geada que decide a colheita",
       "p1": "A amora-ártica tem plantas femininas e plantas masculinas. Só a planta feminina dá frutas.",
       "p2": "A planta cresce devagar e precisa de uma turfeira molhada e ácida. É difícil criar algo assim em uma lavoura.",
@@ -422,7 +422,7 @@
     },
     "price": {
       "kicker": "Preço",
-      "headline": "Quanto custa um quilo.",
+      "headline": "Quanto custa a amora-ártica",
       "lead": "Em outubro de 2026, pediam-se cerca de 20–25 € por quilo na Finlândia. Na feira, o preço pode ser mais alto.",
       "facts": [
         {
@@ -442,7 +442,7 @@
     },
     "products": {
       "kicker": "O que se faz com a amora-ártica",
-      "headline": "Como a Lapônia guarda a temporada.",
+      "headline": "Como se conserva a amora-ártica",
       "lead": "A maior parte das frutas é congelada ou vira geleia.",
       "items": [
         {
@@ -459,7 +459,7 @@
     },
     "where": {
       "kicker": "Onde provar",
-      "headline": "Encontrando a hilla na Lapônia.",
+      "headline": "Onde provar a amora-ártica",
       "lead": "Três maneiras fáceis.",
       "ways": [
         {
@@ -483,7 +483,7 @@
     },
     "nextSteps": {
       "kicker": "Continue por aqui",
-      "headline": "Aonde isso leva.",
+      "headline": "Continue por aqui",
       "items": [
         {
           "title": "Faça a sua colheita",
@@ -652,7 +652,7 @@
     },
     "nextSteps": {
       "kicker": "Continue",
-      "headline": "Aonde isso leva.",
+      "headline": "Continue por aqui",
       "items": [
         {
           "title": "Faça a sua colheita",
@@ -724,7 +724,7 @@
     },
     "season": {
       "kicker": "Temporada",
-      "headline": "A temporada longa e generosa.",
+      "headline": "Como a lingonberry amadurece",
       "lead": "A lingonberry amadurece no fim de agosto. Dá para colher até outubro.",
       "phases": [
         {
@@ -746,7 +746,7 @@
     },
     "rights": {
       "kicker": "Direito de acesso à natureza",
-      "headline": "Colha quanto conseguir carregar.",
+      "headline": "Quem pode colher lingonberry",
       "p1": "Na Finlândia, qualquer pessoa pode colher lingonberries sem autorização, inclusive na floresta de outra pessoa. Isso se chama <em>jokaisenoikeus</em>, o direito de acesso à natureza.",
       "p2": "Não entre em quintais nem em plantações. Também dá para usar um pente para frutas silvestres. Puxe com cuidado para não quebrar os ramos.",
       "ctaPrimary": "Ler as regras",
@@ -754,7 +754,7 @@
     },
     "versus": {
       "kicker": "Lingonberry ou cranberry",
-      "headline": "A mesma família, outra turfeira.",
+      "headline": "A diferença entre lingonberry e cranberry",
       "p1": "As duas frutas são parentes. A lingonberry cresce em florestas secas de pinheiros e a cranberry, em turfeiras molhadas.",
       "p2": "A lingonberry é pequena e firme. O <em>karpalo</em> finlandês, ou oxicoco, é maior, mais macio e ainda mais ácido. O suco de cranberry das lojas costuma ser feito de cranberry americana.",
       "p3": "A cranberry costuma ser cozida com açúcar. A lingonberry também pode ser comida crua, amassada e com um pouco de açúcar.",
@@ -762,7 +762,7 @@
     },
     "price": {
       "kicker": "Preço",
-      "headline": "Barata por quilo, inestimável no pote.",
+      "headline": "Quanto custa a lingonberry",
       "lead": "Em 2025, quem colheu recebeu 1,90 € por quilo de lingonberry. Pela amora-ártica, foram pagos 13,85 €. A lingonberry foi a fruta silvestre mais vendida, com 9,5 milhões de quilos.",
       "facts": [
         {
@@ -782,7 +782,7 @@
     },
     "products": {
       "kicker": "O que se faz com a lingonberry",
-      "headline": "Como a Finlândia come suas lingonberries.",
+      "headline": "Como se come a lingonberry",
       "lead": "A lingonberry é posta em conserva no outono e consumida no inverno.",
       "items": [
         {
@@ -804,7 +804,7 @@
     },
     "where": {
       "kicker": "Onde provar",
-      "headline": "Encontrando a puolukka na Lapônia.",
+      "headline": "Onde provar a lingonberry",
       "lead": "Quase todo restaurante serve lingonberry.",
       "ways": [
         {
@@ -828,7 +828,7 @@
     },
     "nextSteps": {
       "kicker": "Continue",
-      "headline": "Aonde isso leva.",
+      "headline": "Continue por aqui",
       "items": [
         {
           "title": "Faça a sua colheita",
@@ -907,7 +907,7 @@
     },
     "season": {
       "kicker": "Temporada",
-      "headline": "Agosto pertence ao mirtilo silvestre.",
+      "headline": "Como o mirtilo silvestre amadurece",
       "lead": "No sul da Finlândia, o mirtilo silvestre amadurece em julho. Na Lapônia, a melhor época é agosto.",
       "phases": [
         {
@@ -929,7 +929,7 @@
     },
     "rights": {
       "kicker": "Direito de acesso à natureza",
-      "headline": "Qualquer pessoa pode colher. Sim, você também.",
+      "headline": "Quem pode colher mirtilo silvestre",
       "p1": "Na Finlândia, qualquer pessoa pode colher mirtilos silvestres sem autorização, inclusive na floresta de outra pessoa. Isso se chama <em>jokaisenoikeus</em>, o direito de acesso à natureza.",
       "p2": "Não entre em quintais nem em plantações. Use o pente para frutas silvestres com cuidado para não quebrar os ramos.",
       "ctaPrimary": "Ler as regras",
@@ -937,7 +937,7 @@
     },
     "versus": {
       "kicker": "Silvestre ou cultivado",
-      "headline": "Não é a mesma fruta.",
+      "headline": "A diferença entre o silvestre e o cultivado",
       "p1": "Em finlandês, as duas se chamam mustikka. São parentes, mas não são a mesma fruta. O mirtilo silvestre é <em>Vaccinium myrtillus</em> e o cultivado, <em>Vaccinium corymbosum</em>.",
       "p2": "O mirtilo silvestre é pequeno e escuro também por dentro. O cultivado é maior e mais firme, cresce em cachos e é claro por dentro.",
       "p3": "Por isso a torta de mirtilo finlandesa é azul-escura. Se quiser fazer a torta em casa, em outro país, procure mirtilo silvestre congelado no supermercado.",
@@ -946,7 +946,7 @@
     },
     "price": {
       "kicker": "Preço",
-      "headline": "A fruta silvestre comercialmente mais importante da Finlândia.",
+      "headline": "Quanto custa o mirtilo silvestre",
       "lead": "Em 2025, quem colheu recebeu 2,39 € por quilo de mirtilo silvestre.",
       "facts": [
         {
@@ -966,7 +966,7 @@
     },
     "products": {
       "kicker": "O que se faz com o mirtilo silvestre",
-      "headline": "Como a Finlândia come seus mirtilos silvestres.",
+      "headline": "Como se come o mirtilo silvestre",
       "lead": "Em agosto, os mirtilos silvestres são comidos frescos. No resto do ano, saem do freezer.",
       "items": [
         {
@@ -987,7 +987,7 @@
     },
     "where": {
       "kicker": "Onde provar",
-      "headline": "Encontrando a mustikka na Lapônia.",
+      "headline": "Onde provar o mirtilo silvestre",
       "lead": "Em agosto há mirtilos silvestres na floresta. No resto do ano, peça torta ou sopa.",
       "ways": [
         {
@@ -1011,7 +1011,7 @@
     },
     "nextSteps": {
       "kicker": "Continue",
-      "headline": "Aonde isso leva.",
+      "headline": "Continue por aqui",
       "items": [
         {
           "title": "Faça a sua colheita",
@@ -1083,7 +1083,7 @@
     },
     "season": {
       "kicker": "Temporada",
-      "headline": "Maduro quando o litoral fica cinza.",
+      "headline": "Como o espinheiro-marítimo amadurece",
       "lead": "O espinheiro-marítimo silvestre amadurece em setembro e outubro.",
       "phases": [
         {
@@ -1105,7 +1105,7 @@
     },
     "rights": {
       "kicker": "Direito de acesso à natureza",
-      "headline": "Arbustos silvestres sim, jardins não.",
+      "headline": "Quem pode colher espinheiro-marítimo",
       "p1": "O espinheiro-marítimo silvestre pode ser colhido no litoral sem autorização. É proibido colher em quintais e em plantações.",
       "p2": "Não quebre galhos. É proibido. Use luvas grossas, porque os espinhos são compridos.",
       "ctaPrimary": "Ler as regras",
@@ -1113,7 +1113,7 @@
     },
     "versus": {
       "kicker": "Colheita",
-      "headline": "A fruta que se defende.",
+      "headline": "Por que é difícil colher o espinheiro-marítimo",
       "p1": "As frutas ficam bem presas ao galho e se rompem com facilidade. Entre elas há espinhos compridos.",
       "p2": "Os produtores cortam os galhos e os congelam. As frutas congeladas se soltam com facilidade. Por isso o espinheiro-marítimo é vendido na maioria das vezes em suco, purê e geleia.",
       "p3": "Só a planta feminina dá frutas. Por isso alguns arbustos do litoral estão vazios.",
@@ -1122,7 +1122,7 @@
     },
     "price": {
       "kicker": "Vitamina C",
-      "headline": "Por que os finlandeses o chamam de sua fruta cítrica.",
+      "headline": "Quanta vitamina C tem o espinheiro-marítimo",
       "lead": "Cem gramas de frutas têm cerca de 100–400 miligramas. A quantidade varia muito.",
       "facts": [
         {
@@ -1142,7 +1142,7 @@
     },
     "products": {
       "kicker": "O que se faz com o espinheiro-marítimo",
-      "headline": "Como a Finlândia usa sua fruta mais ácida.",
+      "headline": "Como se usa o espinheiro-marítimo",
       "lead": "Quase todo o espinheiro-marítimo à venda é cultivado.",
       "items": [
         {
@@ -1163,7 +1163,7 @@
     },
     "where": {
       "kicker": "Onde provar",
-      "headline": "Encontrando o tyrni na Finlândia.",
+      "headline": "Onde provar o espinheiro-marítimo",
       "lead": "Há espinheiro-marítimo em lojas e restaurantes de toda a Finlândia.",
       "ways": [
         {
@@ -1186,7 +1186,7 @@
     },
     "nextSteps": {
       "kicker": "Continue",
-      "headline": "Aonde isso leva.",
+      "headline": "Continue por aqui",
       "items": [
         {
           "title": "Faça a sua colheita",
@@ -1241,7 +1241,7 @@
     },
     "context": {
       "kicker": "Contexto",
-      "headline": "Por que as receitas têm a cara que têm.",
+      "headline": "Como se cozinhava antigamente",
       "items": [
         {
           "title": "Uma panela, um fogo pequeno",
@@ -1400,7 +1400,7 @@
     ],
     "seasons": {
       "kicker": "O ano sámi",
-      "headline": "Oito estações, oito despensas.",
+      "headline": "O que se come em cada estação",
       "p1": "Os sámis dividem o ano em oito partes, conforme o que as renas fazem e o que cresce na natureza.",
       "p2": "Os nomes estão em sámi do norte. As datas são aproximadas, porque cada ano é diferente.",
       "items": [
@@ -1456,7 +1456,7 @@
     },
     "revival": {
       "kicker": "A comida sámi hoje",
-      "headline": "Por que as receitas estão voltando.",
+      "headline": "Pratos antigos nos restaurantes",
       "p1": "A comida sámi sempre foi feita em casa. Nos restaurantes, foi difícil encontrá-la por muito tempo.",
       "p2": "Nos anos 2000, os chefs nórdicos começaram a usar ervas, peixe defumado e frutas silvestres fermentadas. Na Lapônia, os mesmos ingredientes são usados há muito tempo.",
       "p3": "Em Inari, o Restaurant Aanaar cozinha com renas, peixes e ervas da região. A organização Slow Food colocou dois alimentos sámi sob sua proteção. São o <em>suovas</em>, carne de rena defumada, e o <em>gurpi</em>, carne moída de rena defumada.",
@@ -1469,7 +1469,7 @@
     },
     "methods": {
       "kicker": "Antes do fogão",
-      "headline": "Quatro métodos de cocção tradicionais.",
+      "headline": "Quatro jeitos antigos de cozinhar",
       "lead": "Eles ainda são usados em casa, nos passeios e nos restaurantes.",
       "items": [
         {
@@ -1491,14 +1491,14 @@
       ]
     },
     "ctaStrip": {
-      "headline": "Cozinhe em casa ou deixe alguém te ensinar pessoalmente.",
+      "headline": "Cozinhe em casa ou faça um curso",
       "tours": "Tours gastronômicos",
       "ingredients": "Ingredientes",
       "modern": "Nova cozinha da Lapônia"
     },
     "faq": {
       "kicker": "Perguntas frequentes",
-      "headline": "Três perguntas que as pessoas fazem sobre a comida sámi.",
+      "headline": "Perguntas frequentes sobre a comida sámi",
       "items": [
         {
           "question": "O que é a comida sámi?",
@@ -1687,7 +1687,7 @@
     },
     "facts": {
       "kicker": "Em números",
-      "headline": "O lohikeitto e seus rios na ponta do lápis.",
+      "headline": "O lohikeitto e os rios de salmão em números",
       "lead": "Cada cartão mostra a fonte do número.",
       "items": [
         {
@@ -1763,7 +1763,7 @@
     },
     "faq": {
       "kicker": "Perguntas frequentes",
-      "headline": "O que as pessoas perguntam sobre o lohikeitto.",
+      "headline": "Perguntas frequentes sobre o lohikeitto",
       "items": [
         {
           "question": "O que leva o lohikeitto?",
@@ -1793,7 +1793,7 @@
     },
     "nextSteps": {
       "kicker": "Continue",
-      "headline": "Aonde isso leva.",
+      "headline": "Continue por aqui",
       "items": [
         {
           "title": "Mais receitas",
@@ -1881,7 +1881,7 @@
             "Abaixe o fogo e tampe. Cozinhe em fogo baixo até a carne ficar macia. A carne do pernil fica pronta em 10–30 minutos, a paleta demora mais. Junte água se a frigideira secar.",
             "Prove, acrescente pimenta se quiser e sirva sobre purê de batata com lingonberries e pepino em conserva."
           ],
-          "tip": "A gordura de rena dá mais sabor do que a manteiga. Use poucos temperos. Hannu Lahtela, criador de renas de Salla, diz assim. “Rena tem que ter gosto de rena.”",
+          "tip": "A gordura de rena dá mais sabor do que a manteiga. Use poucos temperos.",
           "imageAlt": "Um prato de poronkäristys: rena em lascas finas sobre purê de batata com lingonberries e pepino em conserva"
         },
         {
@@ -2035,7 +2035,7 @@
     },
     "faq": {
       "kicker": "Perguntas frequentes",
-      "headline": "O que as pessoas perguntam sobre o poronkäristys.",
+      "headline": "Perguntas frequentes sobre o poronkäristys",
       "items": [
         {
           "question": "Quanto tempo o poronkäristys deve cozinhar?",
@@ -2065,7 +2065,7 @@
     },
     "nextSteps": {
       "kicker": "Continue",
-      "headline": "Aonde isso leva.",
+      "headline": "Continue por aqui",
       "items": [
         {
           "title": "Ler sobre a lingonberry",
@@ -2293,7 +2293,7 @@
     },
     "where": {
       "kicker": "Onde encontrar",
-      "headline": "Onde achar o leipäjuusto.",
+      "headline": "Onde encontrar leipäjuusto",
       "lead": "É vendido em supermercados de toda a Finlândia.",
       "items": [
         {
@@ -2317,7 +2317,7 @@
     },
     "faq": {
       "kicker": "Perguntas frequentes",
-      "headline": "O que as pessoas perguntam sobre o leipäjuusto.",
+      "headline": "Perguntas frequentes sobre o leipäjuusto",
       "items": [
         {
           "question": "Por que o leipäjuusto range?",
@@ -2347,7 +2347,7 @@
     },
     "nextSteps": {
       "kicker": "Continue",
-      "headline": "Aonde isso leva.",
+      "headline": "Continue por aqui",
       "items": [
         {
           "title": "Ler sobre a amora-ártica",
@@ -2401,7 +2401,7 @@
       ]
     },
     "dishesKicker": "Exemplos",
-    "dishesHeadline": "A Lapônia moderna no prato.",
+    "dishesHeadline": "Quatro pratos modernos",
     "dishLabels": {
       "technique": "Método",
       "from": "Prato tradicional",
@@ -2465,7 +2465,7 @@
       ]
     },
     "stayNear": {
-      "headline": "Hospede-se perto das cozinhas.",
+      "headline": "Hospede-se perto dos restaurantes",
       "lead": "Há bons restaurantes em Rovaniemi, Inari, Levi e Saariselkä. Escolha um hotel de onde você possa ir comer a pé.",
       "ctaPrimary": "Hotéis em Rovaniemi",
       "ctaSecondary": "Ver tours gastronômicos"
@@ -2597,7 +2597,7 @@
     },
     "calendar": {
       "kicker": "Calendário",
-      "headline": "Mês a mês, o que há na floresta.",
+      "headline": "O que há na floresta em cada mês",
       "lead": "Na Lapônia dá para colher de maio a outubro. O clima muda as datas todo ano.",
       "items": [
         {
@@ -2659,7 +2659,7 @@
       "closing": "Se você anda com cuidado, limpa o que sujou e fica fora dos quintais, é bem-vindo à floresta."
     },
     "guideCta": {
-      "headline": "Uma tarde com um guia poupa uma estação inteira de adivinhações.",
+      "headline": "Vá à floresta com um guia",
       "lead": "O guia mostra o que se pode comer e o que não se pode. Veja o preço e o programa na página de reserva.",
       "cta": "Ver passeios guiados"
     }
@@ -2727,7 +2727,7 @@
           "Guia em inglês"
         ],
         "location": "Rovaniemi",
-        "season": "Veja o calendário de reservas",
+        "season": "ver datas",
         "duration": "3,5 horas"
       },
       {
@@ -2844,7 +2844,7 @@
     },
     "lapland": {
       "kicker": "Na Lapônia",
-      "headline": "Onde se come melhor na Lapônia.",
+      "headline": "Três restaurantes na Lapônia",
       "lead": "Estes restaurantes não têm estrela Michelin. Eles cozinham com ingredientes locais. Conferimos os horários nos sites dos restaurantes em 25 de dezembro de 2026. As notas são de usuários do Google.",
       "labels": {
         "rating": "Nota no Google",
@@ -2933,12 +2933,12 @@
       "h1": "Sobre o LaplandFood"
     },
     "why": {
-      "headline": "Por que este site existe.",
+      "headline": "Por que fazemos este site",
       "p1": "Escrevemos de forma curta e clara. Damos os nomes dos ingredientes e dos restaurantes e mostramos as fontes.",
       "p3": "<strong>Depois de ler algumas páginas, você sabe o que vale a pena provar na Lapônia e onde.</strong>"
     },
     "cover": {
-      "headline": "O que cobrimos.",
+      "headline": "Sobre o que escrevemos",
       "lead": "Seis guias. Você pode ler na ordem que quiser.",
       "items": [
         {
@@ -3001,7 +3001,7 @@
     },
     "network": {
       "kicker": "A rede",
-      "headline": "Onde encontrar o que este site não cobre.",
+      "headline": "Nossos outros sites",
       "lead": "Aqui falamos de comida. Restaurantes, bares e casas noturnas têm seus próprios sites.",
       "diningBody": "Restaurantes, horários e links para reservar mesa.",
       "barsBody": "Bares, cervejarias, bares de gelo e pubs.",

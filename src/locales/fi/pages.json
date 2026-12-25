@@ -24,7 +24,7 @@
   },
   "sisters": {
     "kicker": "Lue myös",
-    "headline": "Syö, juo, jatka iltaa.",
+    "headline": "Ravintolat, baarit ja yöelämä",
     "subhead": "Näistä oppaista löydät ravintolat, baarit ja yökerhot.",
     "visitLabel": "Käy",
     "items": [
@@ -50,7 +50,7 @@
     "description": "Poronkäristys, leipäjuusto, hillat ja saamelainen pöytä. Mistä Lapin raaka-aineet tulevat, mitä kannattaa maistaa ja missä ne tarjoillaan.",
     "intro": {
       "kicker": "Tästä sivustosta",
-      "headline": "Suomalainen ruoka, selitettynä.",
+      "headline": "Mitä täältä löydät",
       "p1": "Kerromme, mitä Lapissa syödään ja miksi. Mukana on raaka-aineita, reseptejä, ravintoloita ja ohjeita marjojen ja sienten poimintaan.",
       "p2Prefix": "Jos haluat",
       "p2Em": "varata pöydän",
@@ -102,7 +102,7 @@
       }
     ],
     "cultureKicker": "Taustaa",
-    "cultureHeadline": "Neljä asiaa, jotka tekevät suomalaisesta ruoasta suomalaista.",
+    "cultureHeadline": "Neljä asiaa suomalaisesta ruoasta",
     "cultureLead": "Nämä auttavat ymmärtämään, miksi ruoka on sellaista kuin se on.",
     "culture": [
       {
@@ -128,13 +128,13 @@
     ],
     "summer": {
       "kicker": "Kesällä",
-      "headline": "Keskiyön auringon ruokaikkuna.",
+      "headline": "Mitä kesällä voi maistaa",
       "lead": "Alkukesällä on uusia yrttejä ja järvikalaa. Hilla kypsyy heinäkuun puolivälistä ja mustikka sen jälkeen.",
       "cta": "Katso, mikä on tuoretta →"
     },
     "faq": {
       "eyebrow": "Hyvä tietää",
-      "headline": "Kysytyimmät kysymykset.",
+      "headline": "Usein kysyttyä",
       "lead": "Lyhyet vastaukset ja linkki oppaaseen.",
       "stillPrefix": "Etkö löytänyt vastausta? Kirjoita osoitteeseen ",
       "stillSuffix": ".",
@@ -245,7 +245,7 @@
     },
     "reindeerDeep": {
       "kicker": "Poro",
-      "headline": "Miten poro päätyy lappilaisen lautaselle.",
+      "headline": "Mistä poronliha tulee",
       "imageAlt": "Pannallinen poro lepää soralla Ylläksen lähellä, sarvet vielä nukan peitossa, taustalla ruohoinen rinne",
       "p1": "Suomessa on noin 180 000 poroa. Niillä on noin 4 200 omistajaa. Poroja hoidetaan paliskunnissa, joita on 54. Ne ovat Lapissa sekä Pohjois-Pohjanmaan ja Kainuun pohjoisosissa.",
       "p2": "Porot kulkevat vapaana metsissä ja tuntureilla. Talvella ne kaivavat lumen alta jäkälää, kesällä ne syövät heinää ja lehtiä ja syksyllä sieniä. Kesällä vasat merkitään, ja syksyllä porot kootaan yhteen.",
@@ -265,7 +265,7 @@
     },
     "cloudberryDeep": {
       "kicker": "Hilla",
-      "headline": "Marja, jota kukaan ei pysty viljelemään.",
+      "headline": "Miksi hillaa ei viljellä",
       "imageAlt": "Rasioita tuoreita hilloja myynnissä Helsingin kauppatorilla käsin kirjoitetun kyltin alla: Tuoretta Lapin hillaa",
       "p1": "Hilla on pohjoissaameksi <em>luomi</em>. Se kasvaa soilla Suomessa, Ruotsissa, Norjassa, Venäjällä ja Pohjois-Amerikassa. Paras paikka on avoin suo, jossa on vettä.",
       "p2": "Hillaa on yritetty viljellä, mutta se on vaikeaa. Vain osa kasveista tekee marjoja, ja halla vie usein kukat. Siksi lähes kaikki hilla poimitaan luonnosta.",
@@ -280,7 +280,7 @@
     },
     "fishDeep": {
       "kicker": "Järvikala",
-      "headline": "Miksi pilkkikala on vuoden parasta kalaa.",
+      "headline": "Kalaa jään alta",
       "imageAlt": "Savukalaa ja aiolia harmaalla kivitavaralautasella aurinkoisella mäntypöydällä terassilla Kuusamossa",
       "p1": "Lapin järvissä on <strong>siikaa</strong>, <strong>haukea</strong>, <strong>ahventa</strong>, <strong>taimenta ja nieriää</strong>. Kysy ravintolasta, mistä päivän kala tulee.",
       "p2": "Kala on hyvää myös talvella, kun vesi on kylmää. Muista kypsentää se kunnolla. Hauessa, ahvenessa ja muussa järvikalassa voi olla lapamadon toukkia. Jos syöt kalan raakana tai graavattuna, pakasta se ensin vähintään vuorokaudeksi −20 asteeseen.",
@@ -304,7 +304,7 @@
     },
     "everymansRight": {
       "kicker": "Jokaisenoikeudet",
-      "headline": "Lakikehys, joka tekee tämän kaiken mahdolliseksi.",
+      "headline": "Jokaisenoikeudet lyhyesti",
       "p1": "Suomessa jokainen saa kävellä metsässä ja poimia marjoja, sieniä ja kukkia. Lupaa ei tarvita. Onkia ja pilkkiä saa useimmissa järvissä. Myös lyhyt telttailu on sallittu, mutta ei pihojen lähellä.",
       "p2": "Tulta et saa tehdä toisen maalle ilman lupaa. Sammalta ja jäkälää ei saa ottaa, eikä puita saa vahingoittaa. Rauhoitettuja kasveja ei saa poimia.",
       "ctaPrimary": "Lue poimijan opas",
@@ -312,7 +312,7 @@
     },
     "nextSteps": {
       "kicker": "Seuraavaksi",
-      "headline": "Mihin tämä päätyy.",
+      "headline": "Jatka tästä",
       "items": [
         {
           "title": "Tee ruokaa",
@@ -384,7 +384,7 @@
     },
     "season": {
       "kicker": "Aika",
-      "headline": "Neljä viikkoa keltaista.",
+      "headline": "Näin hilla kypsyy",
       "lead": "Kypsymisaika riippuu säästä. Kysy paikallisilta, missä vaiheessa marjat ovat.",
       "phases": [
         {
@@ -406,7 +406,7 @@
     },
     "rights": {
       "kicker": "Jokaisenoikeudet",
-      "headline": "Jokainen saa poimia. Myös sinä.",
+      "headline": "Kuka saa poimia hilloja",
       "p1": "Suomessa jokainen saa poimia hilloja ilman lupaa, myös matkailija. Tätä sanotaan <em>jokaisenoikeudeksi</em>. Pihoilla ja joillakin luonnonsuojelualueilla se ei päde.",
       "p2": "Poimi vain kypsät marjat. Kulje pitkospuita pitkin tai mättäältä toiselle, sillä märkä suo voi upottaa. Ota mukaan puhelin ja kerro jollekin, minne menet.",
       "ctaPrimary": "Lue säännöt",
@@ -414,7 +414,7 @@
     },
     "whyWild": {
       "kicker": "Viljely",
-      "headline": "Miksi kukaan ei pysty viljelemään sitä.",
+      "headline": "Miksi hillaa ei viljellä",
       "imageAlt": "Lakan valkoisia kukkia avosuolla kesäkuun alussa: hallalle arka vaihe, joka ratkaisee sadon",
       "p1": "Hillalla on erikseen emikasveja ja hedekasveja. Vain emikasvi tekee marjoja.",
       "p2": "Kasvi kasvaa hitaasti ja tarvitsee märän ja happaman suon. Sellaista on vaikea tehdä pellolle.",
@@ -423,7 +423,7 @@
     },
     "price": {
       "kicker": "Hinta",
-      "headline": "Mitä kilo maksaa.",
+      "headline": "Mitä hilla maksaa",
       "lead": "Lokakuussa 2026 kilosta pyydettiin Suomessa noin 20–25 €. Torilla hinta voi olla korkeampi.",
       "facts": [
         {
@@ -443,7 +443,7 @@
     },
     "products": {
       "kicker": "Mitä hillasta tehdään",
-      "headline": "Näin Lappi säilöö sesongin.",
+      "headline": "Näin hilla säilötään",
       "lead": "Suurin osa marjoista pakastetaan tai keitetään hilloksi.",
       "items": [
         {
@@ -460,7 +460,7 @@
     },
     "where": {
       "kicker": "Missä maistaa",
-      "headline": "Näin hillan kohtaa Lapissa.",
+      "headline": "Missä hillaa voi maistaa",
       "lead": "Kolme helppoa tapaa.",
       "ways": [
         {
@@ -484,7 +484,7 @@
     },
     "nextSteps": {
       "kicker": "Jatka tästä",
-      "headline": "Mihin tämä johtaa.",
+      "headline": "Jatka tästä",
       "items": [
         {
           "title": "Poimi itse",
@@ -653,7 +653,7 @@
     },
     "nextSteps": {
       "kicker": "Jatka tästä",
-      "headline": "Mihin tämä johtaa.",
+      "headline": "Jatka tästä",
       "items": [
         {
           "title": "Poimi itse",
@@ -725,7 +725,7 @@
     },
     "season": {
       "kicker": "Aika",
-      "headline": "Pitkä, anteeksiantava sesonki.",
+      "headline": "Näin puolukka kypsyy",
       "lead": "Puolukka kypsyy elokuun lopulla. Marjoja voi poimia lokakuuhun asti.",
       "phases": [
         {
@@ -747,7 +747,7 @@
     },
     "rights": {
       "kicker": "Jokaisenoikeudet",
-      "headline": "Poimi niin paljon kuin jaksat kantaa.",
+      "headline": "Kuka saa poimia puolukkaa",
       "p1": "Suomessa jokainen saa poimia puolukoita ilman lupaa, myös toisen metsästä. Tätä sanotaan <em>jokaisenoikeudeksi</em>.",
       "p2": "Älä mene pihoille tai pelloille. Marjoja voi kerätä myös poimurilla. Vedä sitä varovasti, ettei varpu katkea.",
       "ctaPrimary": "Lue säännöt",
@@ -755,7 +755,7 @@
     },
     "versus": {
       "kicker": "Puolukka vai karpalo",
-      "headline": "Sama suku, eri suo.",
+      "headline": "Miten puolukka eroaa karpalosta",
       "p1": "Marjat ovat sukua toisilleen. Puolukka kasvaa kuivissa mäntymetsissä ja karpalo märillä soilla.",
       "p2": "Puolukka on pieni ja kiinteä. Suomen <em>karpalo</em> on suurempi, pehmeämpi ja vielä happamampi. Kaupan karpalomehu tehdään usein amerikkalaisesta karpalosta.",
       "p3": "Karpalo keitetään yleensä sokerin kanssa. Puolukkaa voi syödä myös raakana, kun sen survoo ja lisää vähän sokeria.",
@@ -763,7 +763,7 @@
     },
     "price": {
       "kicker": "Hinta",
-      "headline": "Halpaa kilolta, korvaamatonta purkissa.",
+      "headline": "Mitä puolukka maksaa",
       "lead": "Vuonna 2025 poimijoille maksettiin puolukasta 1,90 euroa kilolta. Hillasta maksettiin 13,85 euroa. Puolukkaa myytiin eniten kaikista luonnonmarjoista, 9,5 miljoonaa kiloa.",
       "facts": [
         {
@@ -783,7 +783,7 @@
     },
     "products": {
       "kicker": "Mitä puolukasta tehdään",
-      "headline": "Miten Suomi syö puolukkansa.",
+      "headline": "Näin puolukka syödään",
       "lead": "Puolukka säilötään syksyllä ja syödään talvella.",
       "items": [
         {
@@ -805,7 +805,7 @@
     },
     "where": {
       "kicker": "Missä maistaa",
-      "headline": "Puolukan kohtaaminen Lapissa.",
+      "headline": "Missä puolukkaa voi maistaa",
       "lead": "Puolukkaa saa melkein joka ravintolasta.",
       "ways": [
         {
@@ -829,7 +829,7 @@
     },
     "nextSteps": {
       "kicker": "Jatka tästä",
-      "headline": "Mihin tämä johtaa.",
+      "headline": "Jatka tästä",
       "items": [
         {
           "title": "Poimi itse",
@@ -908,7 +908,7 @@
     },
     "season": {
       "kicker": "Aika",
-      "headline": "Elokuu kuuluu mustikalle.",
+      "headline": "Näin mustikka kypsyy",
       "lead": "Etelä-Suomessa mustikka kypsyy heinäkuussa. Lapissa paras aika on elokuu.",
       "phases": [
         {
@@ -930,7 +930,7 @@
     },
     "rights": {
       "kicker": "Jokaisenoikeudet",
-      "headline": "Kuka tahansa saa poimia. Kyllä, sinäkin.",
+      "headline": "Kuka saa poimia mustikoita",
       "p1": "Suomessa jokainen saa poimia mustikoita ilman lupaa, myös toisen metsästä. Tätä sanotaan <em>jokaisenoikeudeksi</em>.",
       "p2": "Älä mene pihoille tai pelloille. Käytä poimuria varovasti, ettei varpu katkea.",
       "ctaPrimary": "Lue säännöt",
@@ -938,7 +938,7 @@
     },
     "versus": {
       "kicker": "Mustikka vai pensasmustikka",
-      "headline": "Ei sama marja.",
+      "headline": "Miten mustikka eroaa pensasmustikasta",
       "p1": "Suomessa molempia sanotaan mustikaksi. Ne ovat sukua, mutta eri marjoja. Metsämustikka on <em>Vaccinium myrtillus</em> ja pensasmustikka <em>Vaccinium corymbosum</em>.",
       "p2": "Mustikka on pieni ja tumma myös sisältä. Pensasmustikka on suurempi ja kiinteämpi, kasvaa tertuissa ja on sisältä vaalea.",
       "p3": "Siksi suomalainen mustikkapiirakka on tummansininen. Jos haluat tehdä sitä kotona ulkomailla, etsi kaupasta pakastettua metsämustikkaa.",
@@ -947,7 +947,7 @@
     },
     "price": {
       "kicker": "Hinta",
-      "headline": "Kaupallisesti Suomen tärkein villimarja.",
+      "headline": "Mitä mustikka maksaa",
       "lead": "Vuonna 2025 poimijoille maksettiin mustikasta 2,39 euroa kilolta.",
       "facts": [
         {
@@ -967,7 +967,7 @@
     },
     "products": {
       "kicker": "Mitä mustikasta tehdään",
-      "headline": "Miten Suomi syö mustikkansa.",
+      "headline": "Näin mustikka syödään",
       "lead": "Elokuussa mustikat syödään tuoreina, muulloin pakastimesta.",
       "items": [
         {
@@ -988,7 +988,7 @@
     },
     "where": {
       "kicker": "Missä maistaa",
-      "headline": "Mustikan kohtaaminen Lapissa.",
+      "headline": "Missä mustikkaa voi maistaa",
       "lead": "Elokuussa mustikoita on metsässä. Muulloin tilaa piirakkaa tai keittoa.",
       "ways": [
         {
@@ -1012,7 +1012,7 @@
     },
     "nextSteps": {
       "kicker": "Jatka tästä",
-      "headline": "Mihin tämä johtaa.",
+      "headline": "Jatka tästä",
       "items": [
         {
           "title": "Poimi itse",
@@ -1084,7 +1084,7 @@
     },
     "season": {
       "kicker": "Aika",
-      "headline": "Kypsä, kun rannikko harmaantuu.",
+      "headline": "Näin tyrni kypsyy",
       "lead": "Villi tyrni kypsyy syyskuussa ja lokakuussa.",
       "phases": [
         {
@@ -1106,7 +1106,7 @@
     },
     "rights": {
       "kicker": "Jokaisenoikeudet",
-      "headline": "Villit pensaat kyllä, puutarhat ei.",
+      "headline": "Kuka saa poimia tyrniä",
       "p1": "Villiä tyrniä saa poimia rannalta ilman lupaa. Pihoilta ja viljelmiltä ei saa poimia.",
       "p2": "Älä katko oksia. Se on kiellettyä. Käytä paksuja hansikkaita, sillä piikit ovat pitkiä.",
       "ctaPrimary": "Lue säännöt",
@@ -1114,7 +1114,7 @@
     },
     "versus": {
       "kicker": "Poiminta",
-      "headline": "Marja, joka puolustautuu.",
+      "headline": "Miksi tyrniä on vaikea poimia",
       "p1": "Marjat ovat tiukasti kiinni oksassa ja rikkoutuvat helposti. Niiden välissä on pitkiä piikkejä.",
       "p2": "Viljelijät leikkaavat oksat ja pakastavat ne. Jäiset marjat irtoavat helposti. Siksi tyrniä myydään useimmiten mehuna, soseena ja hillona.",
       "p3": "Vain emikasvi tekee marjoja. Siksi osa rannan pensaista on tyhjiä.",
@@ -1123,7 +1123,7 @@
     },
     "price": {
       "kicker": "C-vitamiini",
-      "headline": "Miksi suomalaiset kutsuvat sitä sitruksekseen.",
+      "headline": "Paljonko tyrnissä on C-vitamiinia",
       "lead": "Sadassa grammassa marjoja on noin 100–400 milligrammaa. Määrä vaihtelee paljon.",
       "facts": [
         {
@@ -1143,7 +1143,7 @@
     },
     "products": {
       "kicker": "Mitä tyrnistä tehdään",
-      "headline": "Miten Suomi käyttää happaminta marjaansa.",
+      "headline": "Näin tyrniä käytetään",
       "lead": "Lähes kaikki myytävä tyrni on viljeltyä.",
       "items": [
         {
@@ -1164,7 +1164,7 @@
     },
     "where": {
       "kicker": "Missä maistaa",
-      "headline": "Tyrnin kohtaaminen Suomessa.",
+      "headline": "Missä tyrniä voi maistaa",
       "lead": "Tyrniä saa kaupoista ja ravintoloista koko Suomessa.",
       "ways": [
         {
@@ -1187,7 +1187,7 @@
     },
     "nextSteps": {
       "kicker": "Jatka tästä",
-      "headline": "Mihin tämä johtaa.",
+      "headline": "Jatka tästä",
       "items": [
         {
           "title": "Poimi itse",
@@ -1242,7 +1242,7 @@
     },
     "context": {
       "kicker": "Taustaa",
-      "headline": "Miksi reseptit ovat sellaisia kuin ne ovat.",
+      "headline": "Näin ennen laitettiin ruokaa",
       "items": [
         {
           "title": "Yksi pata, pieni tuli",
@@ -1401,7 +1401,7 @@
     ],
     "seasons": {
       "kicker": "Saamelainen vuosi",
-      "headline": "Kahdeksan vuodenaikaa, kahdeksan ruokavarastoa.",
+      "headline": "Mitä eri vuodenaikoina syödään",
       "p1": "Saamelaiset jakavat vuoden kahdeksaan osaan sen mukaan, mitä porot tekevät ja mitä luonnossa kasvaa.",
       "p2": "Nimet ovat pohjoissaamea. Ajat ovat noin-arvioita, sillä jokainen vuosi on erilainen.",
       "items": [
@@ -1457,7 +1457,7 @@
     },
     "revival": {
       "kicker": "Saamelainen ruoka nyt",
-      "headline": "Miksi reseptit palaavat.",
+      "headline": "Vanhat ruoat ravintoloissa",
       "p1": "Saamelaista ruokaa on tehty kodeissa aina. Ravintoloissa sitä oli pitkään vaikea löytää.",
       "p2": "2000-luvulla pohjoismaiset kokit alkoivat käyttää yrttejä, savukalaa ja hapatettuja marjoja. Samoja raaka-aineita on käytetty Lapissa kauan.",
       "p3": "Inarissa Restaurant Aanaar tekee ruokaa alueen poroista, kaloista ja yrteistä. Slow Food -järjestö on ottanut suojelukseensa kaksi saamelaista ruokaa. Ne ovat <em>suovas</em> eli savustettu poronliha ja <em>gurpi</em> eli savustettu poron jauheliha.",
@@ -1470,7 +1470,7 @@
     },
     "methods": {
       "kicker": "Ennen hellaa",
-      "headline": "Neljä perinteistä kokkausmenetelmää.",
+      "headline": "Neljä vanhaa tapaa kypsentää ruokaa",
       "lead": "Näitä käytetään yhä kotona, retkillä ja ravintoloissa.",
       "items": [
         {
@@ -1492,14 +1492,14 @@
       ]
     },
     "ctaStrip": {
-      "headline": "Kokkaa kotona, tai anna jonkun opettaa paikan päällä.",
+      "headline": "Kokkaa itse tai lähde kurssille",
       "tours": "Ruokaretket",
       "ingredients": "Raaka-aineet",
       "modern": "Uusi lappilainen ruoka"
     },
     "faq": {
       "kicker": "Usein kysyttyä",
-      "headline": "Kolme kysymystä, joita saamelaisesta ruoasta kysytään.",
+      "headline": "Usein kysyttyä saamelaisesta ruoasta",
       "items": [
         {
           "question": "Mitä saamelainen ruoka on?",
@@ -1688,7 +1688,7 @@
     },
     "facts": {
       "kicker": "Luvut",
-      "headline": "Lohikeitto ja sen joet numeroina.",
+      "headline": "Lohikeitto ja lohijoet numeroina",
       "lead": "Jokaisen luvun lähde on kortissa.",
       "items": [
         {
@@ -1764,7 +1764,7 @@
     },
     "faq": {
       "kicker": "Usein kysyttyä",
-      "headline": "Mitä lohikeitosta kysytään.",
+      "headline": "Usein kysyttyä lohikeitosta",
       "items": [
         {
           "question": "Mitä lohikeittoon tulee?",
@@ -1794,7 +1794,7 @@
     },
     "nextSteps": {
       "kicker": "Jatka tästä",
-      "headline": "Mihin tästä?",
+      "headline": "Jatka tästä",
       "items": [
         {
           "title": "Lisää reseptejä",
@@ -1882,7 +1882,7 @@
             "Pienennä lämpöä ja laita kansi päälle. Hauduta, kunnes liha on mureaa. Paisti kypsyy 10–30 minuutissa, lapa hitaammin. Lisää vettä, jos pannu kuivuu.",
             "Maista, lisää halutessasi pippuria ja tarjoa perunamuusin, puolukoiden ja suolakurkun kanssa."
           ],
-          "tip": "Poron rasva antaa enemmän makua kuin voi. Käytä vain vähän mausteita. Sallalainen poromies Hannu Lahtela sanoo sen näin. ”Poron pitää maistua porolta.”",
+          "tip": "Poron rasva antaa enemmän makua kuin voi. Käytä vain vähän mausteita.",
           "imageAlt": "Lautasellinen poronkäristystä: ohueksi leikattua poroa perunamuusin päällä, puolukoita ja suolakurkkua"
         },
         {
@@ -2036,7 +2036,7 @@
     },
     "faq": {
       "kicker": "Usein kysyttyä",
-      "headline": "Mitä poronkäristyksestä kysytään.",
+      "headline": "Usein kysyttyä poronkäristyksestä",
       "items": [
         {
           "question": "Kuinka kauan poronkäristystä haudutetaan?",
@@ -2066,7 +2066,7 @@
     },
     "nextSteps": {
       "kicker": "Jatka tästä",
-      "headline": "Mihin tästä?",
+      "headline": "Jatka tästä",
       "items": [
         {
           "title": "Lue puolukasta",
@@ -2294,7 +2294,7 @@
     },
     "where": {
       "kicker": "Mistä saa",
-      "headline": "Näin leipäjuustoa saa.",
+      "headline": "Mistä leipäjuustoa saa",
       "lead": "Sitä myydään ruokakaupoissa koko Suomessa.",
       "items": [
         {
@@ -2318,7 +2318,7 @@
     },
     "faq": {
       "kicker": "Usein kysyttyä",
-      "headline": "Mitä leipäjuustosta kysytään.",
+      "headline": "Usein kysyttyä leipäjuustosta",
       "items": [
         {
           "question": "Miksi leipäjuusto narisee?",
@@ -2348,7 +2348,7 @@
     },
     "nextSteps": {
       "kicker": "Jatka tästä",
-      "headline": "Mihin tästä?",
+      "headline": "Jatka tästä",
       "items": [
         {
           "title": "Lue hillasta",
@@ -2402,7 +2402,7 @@
       ]
     },
     "dishesKicker": "Esimerkkejä",
-    "dishesHeadline": "Moderni Lappi lautasella.",
+    "dishesHeadline": "Neljä modernia annosta",
     "dishLabels": {
       "technique": "Tapa",
       "from": "Perinteinen ruoka",
@@ -2466,7 +2466,7 @@
       ]
     },
     "stayNear": {
-      "headline": "Yövy keittiöiden lähellä.",
+      "headline": "Yövy ravintoloiden lähellä",
       "lead": "Hyviä ravintoloita on Rovaniemellä, Inarissa, Levillä ja Saariselällä. Valitse hotelli, josta voit kävellä syömään.",
       "ctaPrimary": "Hotellit Rovaniemellä",
       "ctaSecondary": "Katso ruokaretket"
@@ -2598,7 +2598,7 @@
     },
     "calendar": {
       "kicker": "Kalenteri",
-      "headline": "Kuukausi kuukaudelta, mitä metsässä on.",
+      "headline": "Mitä metsästä löytyy eri kuukausina",
       "lead": "Lapissa voi poimia toukokuusta lokakuuhun. Sää muuttaa aikoja joka vuosi.",
       "items": [
         {
@@ -2660,7 +2660,7 @@
       "closing": "Kun kuljet varovasti, siivoat jälkesi ja pysyt poissa pihoilta, olet tervetullut metsään."
     },
     "guideCta": {
-      "headline": "Yksi iltapäivä oppaan kanssa säästää kauden arvauksilta.",
+      "headline": "Lähde metsään oppaan kanssa",
       "lead": "Opas näyttää, mitä voi syödä ja mitä ei. Katso hinta ja ohjelma varaussivulta.",
       "cta": "Katso opastetut retket"
     }
@@ -2728,7 +2728,7 @@
           "Opastus englanniksi"
         ],
         "location": "Rovaniemi",
-        "season": "katso varaus­kalenteri",
+        "season": "katso päivät",
         "duration": "3,5 tuntia"
       },
       {
@@ -2845,7 +2845,7 @@
     },
     "lapland": {
       "kicker": "Lapissa",
-      "headline": "Missä Lapissa syödään parhaiten.",
+      "headline": "Kolme ravintolaa Lapissa",
       "lead": "Näillä ravintoloilla ei ole Michelin-tähteä. Ne tekevät ruokaa paikallisista raaka-aineista. Tarkistimme aukioloajat ravintoloiden sivuilta 25.12.2026. Pisteet ovat Googlen käyttäjiltä.",
       "labels": {
         "rating": "Googlen arvio",
@@ -2934,12 +2934,12 @@
       "h1": "Tietoa LaplandFoodista"
     },
     "why": {
-      "headline": "Miksi tämä sivusto on olemassa.",
+      "headline": "Miksi teemme tätä sivustoa",
       "p1": "Kirjoitamme lyhyesti ja selkeästi. Kerromme raaka-aineiden ja ravintoloiden nimet ja näytämme lähteet.",
       "p3": "<strong>Kun luet muutaman sivun, tiedät, mitä Lapissa kannattaa maistaa ja missä.</strong>"
     },
     "cover": {
-      "headline": "Mitä käsittelemme.",
+      "headline": "Mistä kerromme",
       "lead": "Kuusi opasta. Voit lukea ne missä järjestyksessä haluat.",
       "items": [
         {
@@ -3002,7 +3002,7 @@
     },
     "network": {
       "kicker": "Verkosto",
-      "headline": "Mistä löydät sen, mitä tämä sivusto ei käsittele.",
+      "headline": "Muut sivustomme",
       "lead": "Täällä kerromme ruoasta. Ravintolat, baarit ja yökerhot ovat omilla sivustoillaan.",
       "diningBody": "Ravintolat, aukioloajat ja linkit pöytävaraukseen.",
       "barsBody": "Baarit, panimot, jääbaarit ja pubit.",

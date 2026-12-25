@@ -127,7 +127,21 @@ function detectFromPath(): Locale {
   return localeFromSegment(seg);
 }
 
+/**
+ * Luku ja yksikkö pysyvät samalla rivillä: "2–4 %" ei katkea viivan tai välin kohdalta. Koskee kaikkia sivun tekstejä, ei hakukoneen
+ * otsikkoa ja kuvausta (SEO.tsx pyytää ne ilman tätä).
+ */
+const YKSIKOT = '(?:%|€|°C|km|kg|mg|g|dl|cl|ml|l|cm|mm|m|min|h|rkl|tl|msk|tsk|krm|EL|TL|Std\\.|Uhr|uur|tuntia|minuuttia)';
+const LUKUVALI = /(\d)–(?=\d)/g;
+const LUKU_JA_YKSIKKO = new RegExp(`(\\d) (?=${YKSIKOT}(?![\\wäöåÄÖÅ]))`, 'g');
+const sidonta = {
+  type: 'postProcessor' as const,
+  name: 'sidonta',
+  process: (v: string): string => (typeof v === 'string' ? v.replace(LUKUVALI, '$1–\u2060').replace(LUKU_JA_YKSIKKO, '$1\u00a0') : v),
+};
+
 i18n
+  .use(sidonta)
   .use(LanguageDetector)
   .use(initReactI18next)
   .init({
@@ -140,6 +154,7 @@ i18n
     interpolation: { escapeValue: false },
     detection: { order: ['path', 'navigator'], lookupFromPathIndex: 0 },
     react: { useSuspense: false },
+    postProcess: ['sidonta'],
     partialBundledLanguages: true,
   });
 

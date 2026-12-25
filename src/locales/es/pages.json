@@ -24,7 +24,7 @@
   },
   "sisters": {
     "kicker": "Lea también",
-    "headline": "Coma, beba y trasnoche.",
+    "headline": "Restaurantes, bares y vida nocturna",
     "subhead": "En estas guías encontrará restaurantes, bares y discotecas.",
     "visitLabel": "Visitar",
     "items": [
@@ -50,7 +50,7 @@
     "description": "Reno, moras árticas, salvelino y la mesa sami. Una guía de la cultura gastronómica de la Laponia finlandesa, del bosque a los restaurantes Michelin.",
     "intro": {
       "kicker": "Sobre este sitio",
-      "headline": "La comida finlandesa, explicada.",
+      "headline": "Qué encontrará aquí",
       "p1": "Contamos qué se come en Laponia y por qué. Hay ingredientes, recetas, restaurantes y consejos para recoger bayas y setas.",
       "p2Prefix": "Para",
       "p2Em": "reservar mesa",
@@ -102,7 +102,7 @@
       }
     ],
     "cultureKicker": "Contexto",
-    "cultureHeadline": "Cuatro cosas que hacen finlandesa a la comida finlandesa.",
+    "cultureHeadline": "Cuatro cosas sobre la comida finlandesa",
     "cultureLead": "Esto ayuda a entender por qué la comida es como es.",
     "culture": [
       {
@@ -128,13 +128,13 @@
     ],
     "summer": {
       "kicker": "En verano",
-      "headline": "La ventana gastronómica del sol de medianoche.",
+      "headline": "Qué probar en verano",
       "lead": "A principios del verano hay hierbas nuevas y pescado de lago. La mora ártica madura desde mediados de julio y el arándano silvestre, después.",
       "cta": "Ver qué está fresco →"
     },
     "faq": {
       "eyebrow": "Conviene saber",
-      "headline": "Las preguntas que todos hacen primero.",
+      "headline": "Preguntas frecuentes",
       "lead": "Respuestas cortas y un enlace a la guía.",
       "stillPrefix": "¿No ha encontrado la respuesta? Escriba a ",
       "stillSuffix": ".",
@@ -245,7 +245,7 @@
     },
     "reindeerDeep": {
       "kicker": "Reno",
-      "headline": "Cómo acaba un reno en un plato de Laponia.",
+      "headline": "De dónde viene la carne de reno",
       "imageAlt": "Un reno con collar descansa sobre la grava cerca de Ylläs, con la cornamenta aún cubierta de terciopelo y una ladera de hierba detrás",
       "p1": "En Finlandia hay unos 180.000 renos. Tienen unos 4.200 propietarios. De los renos se ocupan las cooperativas de ganaderos, que son 54. Están en Laponia y en las zonas más al norte de Ostrobotnia del Norte y Kainuu.",
       "p2": "Los renos andan sueltos por los bosques y los fells, las montañas bajas del norte. En invierno escarban la nieve en busca de liquen, en verano comen hierba y hojas, y en otoño, setas. En verano se marcan las crías y en otoño se reúnen los renos.",
@@ -265,7 +265,7 @@
     },
     "cloudberryDeep": {
       "kicker": "Mora ártica",
-      "headline": "La baya que nadie puede cultivar.",
+      "headline": "Por qué no se cultiva la mora ártica",
       "imageAlt": "Envases de moras árticas frescas a la venta en la plaza del mercado de Helsinki bajo un cartel escrito a mano: moras árticas frescas de Laponia",
       "p1": "La mora ártica se llama <em>hilla</em> en finés y <em>luomi</em> en sami del norte. Crece en turberas de Finlandia, Suecia, Noruega, Rusia y Norteamérica. El mejor lugar es una turbera abierta con agua.",
       "p2": "Se ha intentado cultivar la mora ártica, pero es difícil. Solo una parte de las plantas da bayas, y las heladas acaban a menudo con las flores. Por eso casi toda la mora ártica se recoge en la naturaleza.",
@@ -279,7 +279,7 @@
     },
     "fishDeep": {
       "kicker": "Pescado de lago",
-      "headline": "Por qué la pesca en hielo da el mejor pescado del año.",
+      "headline": "Pescado bajo el hielo",
       "imageAlt": "Pescado ahumado con alioli en un plato de gres gris sobre una mesa de pino soleada en una terraza de Kuusamo",
       "p1": "En los lagos de Laponia hay <strong>corégono (siika)</strong>, <strong>lucio (hauki)</strong>, <strong>perca (ahven)</strong> y <strong>trucha y salvelino (taimen, nieriä)</strong>. Pregunte en el restaurante de dónde viene el pescado del día.",
       "p2": "El pescado también está bueno en invierno, cuando el agua está fría. Recuerde cocinarlo bien. El lucio, la perca y otros peces de lago pueden tener larvas de tenia. Si come el pescado crudo o marinado, congélelo antes al menos 24 horas a −20 °C.",
@@ -303,7 +303,7 @@
     },
     "everymansRight": {
       "kicker": "Derecho de acceso a la naturaleza",
-      "headline": "El marco legal que hace posible todo esto.",
+      "headline": "El derecho de acceso a la naturaleza en resumen",
       "p1": "En Finlandia cualquiera puede caminar por el bosque y recoger bayas, setas y flores. No hace falta permiso. En la mayoría de los lagos se puede pescar con caña simple o en el hielo. También se permite acampar poco tiempo, pero no cerca de las casas.",
       "p2": "No puede hacer fuego en el terreno de otra persona sin permiso. No se puede recoger musgo ni liquen, ni dañar los árboles. No se pueden recoger plantas protegidas.",
       "ctaPrimary": "Leer la guía de recolección",
@@ -311,7 +311,7 @@
     },
     "nextSteps": {
       "kicker": "Después",
-      "headline": "Dónde acaba esto.",
+      "headline": "Siga por aquí",
       "items": [
         {
           "title": "Cocine",
@@ -383,7 +383,7 @@
     },
     "season": {
       "kicker": "Temporada",
-      "headline": "Cuatro semanas de ámbar.",
+      "headline": "Así madura la mora ártica",
       "lead": "La época en que madura depende del tiempo que haga. Pregunte a la gente del lugar cómo van las bayas.",
       "phases": [
         {
@@ -405,7 +405,7 @@
     },
     "rights": {
       "kicker": "Derecho de acceso a la naturaleza",
-      "headline": "Cualquiera puede recolectar. Usted también.",
+      "headline": "Quién puede recoger mora ártica",
       "p1": "En Finlandia cualquiera puede recoger moras árticas sin permiso, también quien está de viaje. Esto se llama <em>jokaisenoikeus</em>, el derecho de acceso a la naturaleza. No vale en los jardines de las casas ni en algunas reservas naturales.",
       "p2": "Recoja solo bayas maduras. Vaya por las pasarelas de madera o de mata en mata, porque en una turbera húmeda puede hundirse. Lleve un teléfono y diga a alguien adónde va.",
       "ctaPrimary": "Leer las reglas",
@@ -413,7 +413,7 @@
     },
     "whyWild": {
       "kicker": "Cultivo",
-      "headline": "Por qué nadie puede cultivarla.",
+      "headline": "Por qué no se cultiva la mora ártica",
       "imageAlt": "Flores blancas de mora ártica en una turbera abierta a principios de junio, la etapa sensible a las heladas que decide la cosecha",
       "p1": "La mora ártica tiene plantas femeninas y plantas masculinas. Solo las femeninas dan bayas.",
       "p2": "La planta crece despacio y necesita una turbera húmeda y ácida. Es difícil crear algo así en un campo.",
@@ -422,7 +422,7 @@
     },
     "price": {
       "kicker": "Precio",
-      "headline": "Lo que cuesta un kilo.",
+      "headline": "Cuánto cuesta la mora ártica",
       "lead": "En octubre de 2026 se pedían en Finlandia unos 20–25 € por kilo. En un mercado puede costar más.",
       "facts": [
         {
@@ -442,7 +442,7 @@
     },
     "products": {
       "kicker": "Qué se hace con la mora ártica",
-      "headline": "Así conserva Laponia la temporada.",
+      "headline": "Cómo se conserva la mora ártica",
       "lead": "La mayor parte de las bayas se congela o se cuece para hacer mermelada.",
       "items": [
         {
@@ -459,7 +459,7 @@
     },
     "where": {
       "kicker": "Dónde probarla",
-      "headline": "Encontrarse con la hilla en Laponia.",
+      "headline": "Dónde probar la mora ártica",
       "lead": "Tres maneras fáciles.",
       "ways": [
         {
@@ -483,7 +483,7 @@
     },
     "nextSteps": {
       "kicker": "Siga por aquí",
-      "headline": "A dónde lleva esto.",
+      "headline": "Siga por aquí",
       "items": [
         {
           "title": "Recoja sus propias bayas",
@@ -652,7 +652,7 @@
     },
     "nextSteps": {
       "kicker": "Siga adelante",
-      "headline": "Adónde lleva esto.",
+      "headline": "Siga por aquí",
       "items": [
         {
           "title": "Recoja sus propias bayas",
@@ -724,7 +724,7 @@
     },
     "season": {
       "kicker": "Temporada",
-      "headline": "La temporada larga e indulgente.",
+      "headline": "Así madura el arándano rojo",
       "lead": "El arándano rojo madura a finales de agosto. Se puede recoger hasta octubre.",
       "phases": [
         {
@@ -746,7 +746,7 @@
     },
     "rights": {
       "kicker": "Derecho de acceso a la naturaleza",
-      "headline": "Recoja tantos como pueda cargar.",
+      "headline": "Quién puede recoger arándanos rojos",
       "p1": "En Finlandia cualquiera puede recoger arándanos rojos sin permiso, también en el bosque de otra persona. Esto se llama <em>jokaisenoikeus</em>, el derecho de acceso a la naturaleza.",
       "p2": "No entre en los jardines de las casas ni en los campos de cultivo. También puede usar un peine para bayas. Páselo con cuidado para no romper las matas.",
       "ctaPrimary": "Leer las reglas",
@@ -754,7 +754,7 @@
     },
     "versus": {
       "kicker": "Arándano rojo o cranberry",
-      "headline": "La misma familia, otra turbera.",
+      "headline": "En qué se diferencia del cranberry",
       "p1": "Las dos bayas son parientes. El arándano rojo crece en pinares secos y el cranberry, en turberas húmedas.",
       "p2": "El arándano rojo es pequeño y firme. El <em>karpalo</em> finlandés, o arándano agrio, es más grande, más blando y aún más ácido. El jugo de cranberry de las tiendas se hace a menudo con cranberry americano.",
       "p3": "El cranberry se suele cocer con azúcar. El arándano rojo también se puede comer crudo, machacado y con un poco de azúcar.",
@@ -762,7 +762,7 @@
     },
     "price": {
       "kicker": "Precio",
-      "headline": "Barato por kilo, invaluable en el frasco.",
+      "headline": "Cuánto cuesta el arándano rojo",
       "lead": "En 2025 se pagó a los recolectores 1,90 € por kilo de arándano rojo. Por la mora ártica se pagaron 13,85 €. El arándano rojo fue la baya silvestre más vendida, con 9,5 millones de kilos.",
       "facts": [
         {
@@ -782,7 +782,7 @@
     },
     "products": {
       "kicker": "Qué se hace con el arándano rojo",
-      "headline": "Cómo come Finlandia sus arándanos rojos.",
+      "headline": "Cómo se come el arándano rojo",
       "lead": "El arándano rojo se pone en conserva en otoño y se come en invierno.",
       "items": [
         {
@@ -804,7 +804,7 @@
     },
     "where": {
       "kicker": "Dónde probarlo",
-      "headline": "Encontrar la puolukka en Laponia.",
+      "headline": "Dónde probar el arándano rojo",
       "lead": "Casi todos los restaurantes sirven arándano rojo.",
       "ways": [
         {
@@ -828,7 +828,7 @@
     },
     "nextSteps": {
       "kicker": "Siga adelante",
-      "headline": "Adónde lleva esto.",
+      "headline": "Siga por aquí",
       "items": [
         {
           "title": "Recoja sus propias bayas",
@@ -907,7 +907,7 @@
     },
     "season": {
       "kicker": "Temporada",
-      "headline": "Agosto pertenece al arándano silvestre.",
+      "headline": "Así madura el arándano silvestre",
       "lead": "En el sur de Finlandia el arándano silvestre madura en julio. En Laponia el mejor momento es agosto.",
       "phases": [
         {
@@ -929,7 +929,7 @@
     },
     "rights": {
       "kicker": "Derecho de acceso a la naturaleza",
-      "headline": "Cualquiera puede recoger. Sí, usted también.",
+      "headline": "Quién puede recoger arándanos silvestres",
       "p1": "En Finlandia cualquiera puede recoger arándanos silvestres sin permiso, también en el bosque de otra persona. Esto se llama <em>jokaisenoikeus</em>, el derecho de acceso a la naturaleza.",
       "p2": "No entre en los jardines de las casas ni en los campos de cultivo. Use el peine para bayas con cuidado para no romper las matas.",
       "ctaPrimary": "Leer las reglas",
@@ -937,7 +937,7 @@
     },
     "versus": {
       "kicker": "Arándano silvestre o cultivado",
-      "headline": "No es la misma baya.",
+      "headline": "En qué se diferencia del arándano cultivado",
       "p1": "En finés las dos se llaman mustikka. Son parientes, pero no son la misma baya. El arándano silvestre es <em>Vaccinium myrtillus</em> y el cultivado, <em>Vaccinium corymbosum</em>.",
       "p2": "El arándano silvestre es pequeño y oscuro también por dentro. El cultivado es más grande y firme, crece en racimos y es claro por dentro.",
       "p3": "Por eso la tarta de arándanos finlandesa es azul oscuro. Si quiere hacerla en casa en otro país, busque en la tienda arándanos silvestres congelados.",
@@ -946,7 +946,7 @@
     },
     "price": {
       "kicker": "Precio",
-      "headline": "La baya silvestre comercialmente más importante de Finlandia.",
+      "headline": "Cuánto cuesta el arándano silvestre",
       "lead": "En 2025 se pagó a los recolectores 2,39 € por kilo de arándano silvestre.",
       "facts": [
         {
@@ -966,7 +966,7 @@
     },
     "products": {
       "kicker": "Qué se hace con el arándano silvestre",
-      "headline": "Cómo come Finlandia sus arándanos silvestres.",
+      "headline": "Cómo se come el arándano silvestre",
       "lead": "En agosto los arándanos silvestres se comen frescos. El resto del año salen del congelador.",
       "items": [
         {
@@ -987,7 +987,7 @@
     },
     "where": {
       "kicker": "Dónde probarlo",
-      "headline": "Encontrar la mustikka en Laponia.",
+      "headline": "Dónde probar el arándano silvestre",
       "lead": "En agosto hay arándanos silvestres en el bosque. El resto del año, pida tarta o sopa.",
       "ways": [
         {
@@ -1011,7 +1011,7 @@
     },
     "nextSteps": {
       "kicker": "Siga adelante",
-      "headline": "Adónde lleva esto.",
+      "headline": "Siga por aquí",
       "items": [
         {
           "title": "Recoja sus propias bayas",
@@ -1083,7 +1083,7 @@
     },
     "season": {
       "kicker": "Temporada",
-      "headline": "Maduro cuando la costa se vuelve gris.",
+      "headline": "Así madura el espino amarillo",
       "lead": "El espino amarillo silvestre madura en septiembre y octubre.",
       "phases": [
         {
@@ -1105,7 +1105,7 @@
     },
     "rights": {
       "kicker": "Derecho de acceso a la naturaleza",
-      "headline": "Arbustos silvestres sí, jardines no.",
+      "headline": "Quién puede recoger espino amarillo",
       "p1": "El espino amarillo silvestre se puede recoger en la costa sin permiso. No se puede recoger en jardines ni en plantaciones.",
       "p2": "No rompa ramas. Está prohibido. Use guantes gruesos, porque las espinas son largas.",
       "ctaPrimary": "Leer las reglas",
@@ -1113,7 +1113,7 @@
     },
     "versus": {
       "kicker": "Recolección",
-      "headline": "La baya que se defiende.",
+      "headline": "Por qué cuesta recoger el espino amarillo",
       "p1": "Las bayas están muy pegadas a la rama y se rompen con facilidad. Entre ellas hay espinas largas.",
       "p2": "Los productores cortan las ramas y las congelan. Las bayas congeladas se desprenden con facilidad. Por eso el espino amarillo se vende sobre todo en jugo, puré y mermelada.",
       "p3": "Solo la planta femenina da bayas. Por eso algunos arbustos de la costa están vacíos.",
@@ -1122,7 +1122,7 @@
     },
     "price": {
       "kicker": "Vitamina C",
-      "headline": "Por qué los finlandeses lo llaman su cítrico.",
+      "headline": "Cuánta vitamina C tiene el espino amarillo",
       "lead": "En cien gramos de bayas hay unos 100–400 miligramos. La cantidad varía mucho.",
       "facts": [
         {
@@ -1142,7 +1142,7 @@
     },
     "products": {
       "kicker": "Qué se hace con el espino amarillo",
-      "headline": "Cómo usa Finlandia su baya más ácida.",
+      "headline": "Cómo se usa el espino amarillo",
       "lead": "Casi todo el espino amarillo que se vende es cultivado.",
       "items": [
         {
@@ -1163,7 +1163,7 @@
     },
     "where": {
       "kicker": "Dónde probarlo",
-      "headline": "Encontrar el tyrni en Finlandia.",
+      "headline": "Dónde probar el espino amarillo",
       "lead": "Hay espino amarillo en tiendas y restaurantes de toda Finlandia.",
       "ways": [
         {
@@ -1186,7 +1186,7 @@
     },
     "nextSteps": {
       "kicker": "Siga adelante",
-      "headline": "Adónde lleva esto.",
+      "headline": "Siga por aquí",
       "items": [
         {
           "title": "Recoja sus propias bayas",
@@ -1241,7 +1241,7 @@
     },
     "context": {
       "kicker": "Contexto",
-      "headline": "Por qué las recetas tienen la forma que tienen.",
+      "headline": "Cómo se cocinaba antes",
       "items": [
         {
           "title": "Una olla, un fuego pequeño",
@@ -1400,7 +1400,7 @@
     ],
     "seasons": {
       "kicker": "El año sami",
-      "headline": "Ocho estaciones, ocho despensas.",
+      "headline": "Qué se come en cada estación",
       "p1": "Los samis dividen el año en ocho partes, según lo que hacen los renos y lo que crece en la naturaleza.",
       "p2": "Los nombres están en sami del norte. Las fechas son aproximadas, porque cada año es distinto.",
       "items": [
@@ -1456,7 +1456,7 @@
     },
     "revival": {
       "kicker": "La comida sami hoy",
-      "headline": "Por qué las recetas están volviendo.",
+      "headline": "Platos antiguos en los restaurantes",
       "p1": "La comida sami siempre se ha hecho en casa. En los restaurantes fue difícil de encontrar durante mucho tiempo.",
       "p2": "En los años 2000 los cocineros nórdicos empezaron a usar hierbas, pescado ahumado y bayas fermentadas. En Laponia esos mismos ingredientes se usan desde hace mucho.",
       "p3": "En Inari, Restaurant Aanaar cocina con renos, pescados y hierbas de la zona. La organización Slow Food ha tomado bajo su protección dos alimentos samis. Son el <em>suovas</em>, carne de reno ahumada, y el <em>gurpi</em>, carne picada de reno ahumada.",
@@ -1469,7 +1469,7 @@
     },
     "methods": {
       "kicker": "Antes de los fogones",
-      "headline": "Cuatro métodos de cocción tradicionales.",
+      "headline": "Cuatro formas antiguas de cocinar",
       "lead": "Se siguen usando en casa, en las excursiones y en los restaurantes.",
       "items": [
         {
@@ -1491,14 +1491,14 @@
       ]
     },
     "ctaStrip": {
-      "headline": "Cocínelo en casa o deje que alguien se lo enseñe en persona.",
+      "headline": "Cocine en casa o haga un curso",
       "tours": "Tours gastronómicos",
       "ingredients": "Ingredientes",
       "modern": "Nueva cocina de Laponia"
     },
     "faq": {
       "kicker": "Preguntas frecuentes",
-      "headline": "Tres preguntas que la gente hace sobre la comida sami.",
+      "headline": "Preguntas frecuentes sobre la comida sami",
       "items": [
         {
           "question": "¿Qué es la comida sami?",
@@ -1687,7 +1687,7 @@
     },
     "facts": {
       "kicker": "En cifras",
-      "headline": "El lohikeitto y sus ríos, en datos.",
+      "headline": "El lohikeitto y los ríos salmoneros en cifras",
       "lead": "Cada tarjeta indica la fuente de la cifra.",
       "items": [
         {
@@ -1763,7 +1763,7 @@
     },
     "faq": {
       "kicker": "Preguntas frecuentes",
-      "headline": "Lo que la gente pregunta sobre el lohikeitto.",
+      "headline": "Preguntas frecuentes sobre el lohikeitto",
       "items": [
         {
           "question": "¿Qué lleva el lohikeitto?",
@@ -1793,7 +1793,7 @@
     },
     "nextSteps": {
       "kicker": "Siga adelante",
-      "headline": "Adónde lleva esto.",
+      "headline": "Siga por aquí",
       "items": [
         {
           "title": "Más recetas",
@@ -1881,7 +1881,7 @@
             "Baje el fuego y ponga la tapa. Cueza a fuego lento hasta que la carne esté tierna. La carne de pierna se hace en 10–30 minutos, la paleta tarda más. Añada agua si la sartén se seca.",
             "Pruebe, añada pimienta si lo desea y sirva sobre puré de papas con arándanos rojos y pepinillos encurtidos."
           ],
-          "tip": "La grasa de reno da más sabor que la mantequilla. Use pocos condimentos. Hannu Lahtela, ganadero de renos de Salla, lo dice así. “El reno tiene que saber a reno”.",
+          "tip": "La grasa de reno da más sabor que la mantequilla. Use pocos condimentos.",
           "imageAlt": "Un plato de poronkäristys: reno en láminas finas sobre puré de patatas con arándanos rojos y pepinillos"
         },
         {
@@ -2035,7 +2035,7 @@
     },
     "faq": {
       "kicker": "Preguntas frecuentes",
-      "headline": "Lo que la gente pregunta sobre el poronkäristys.",
+      "headline": "Preguntas frecuentes sobre el poronkäristys",
       "items": [
         {
           "question": "¿Cuánto tiempo se cocina el poronkäristys?",
@@ -2065,7 +2065,7 @@
     },
     "nextSteps": {
       "kicker": "Siga adelante",
-      "headline": "Adónde lleva esto.",
+      "headline": "Siga por aquí",
       "items": [
         {
           "title": "Leer sobre el arándano rojo",
@@ -2293,7 +2293,7 @@
     },
     "where": {
       "kicker": "Dónde encontrarlo",
-      "headline": "Cómo conseguir leipäjuusto.",
+      "headline": "Dónde conseguir leipäjuusto",
       "lead": "Se vende en supermercados de toda Finlandia.",
       "items": [
         {
@@ -2317,7 +2317,7 @@
     },
     "faq": {
       "kicker": "Preguntas frecuentes",
-      "headline": "Lo que la gente pregunta sobre el leipäjuusto.",
+      "headline": "Preguntas frecuentes sobre el leipäjuusto",
       "items": [
         {
           "question": "¿Por qué chirría el leipäjuusto?",
@@ -2347,7 +2347,7 @@
     },
     "nextSteps": {
       "kicker": "Siga adelante",
-      "headline": "Adónde lleva esto.",
+      "headline": "Siga por aquí",
       "items": [
         {
           "title": "Leer sobre la mora ártica",
@@ -2401,7 +2401,7 @@
       ]
     },
     "dishesKicker": "Ejemplos",
-    "dishesHeadline": "La Laponia moderna en el plato.",
+    "dishesHeadline": "Cuatro platos modernos",
     "dishLabels": {
       "technique": "Método",
       "from": "Plato tradicional",
@@ -2465,7 +2465,7 @@
       ]
     },
     "stayNear": {
-      "headline": "Alójate cerca de las cocinas.",
+      "headline": "Alójese cerca de los restaurantes",
       "lead": "Hay buenos restaurantes en Rovaniemi, Inari, Levi y Saariselkä. Elija un hotel desde el que pueda ir a comer a pie.",
       "ctaPrimary": "Hoteles en Rovaniemi",
       "ctaSecondary": "Ver tours gastronómicos"
@@ -2597,7 +2597,7 @@
     },
     "calendar": {
       "kicker": "Calendario",
-      "headline": "Mes a mes, qué hay en el bosque.",
+      "headline": "Qué hay en el bosque cada mes",
       "lead": "En Laponia se puede recoger de mayo a octubre. Las fechas cambian cada año según el tiempo que haga.",
       "items": [
         {
@@ -2659,7 +2659,7 @@
       "closing": "Si anda con cuidado, limpia lo que ensucia y no entra en los jardines de las casas, el bosque le da la bienvenida."
     },
     "guideCta": {
-      "headline": "Una tarde con un guía le ahorra una temporada de adivinanzas.",
+      "headline": "Vaya al bosque con un guía",
       "lead": "El guía le enseña qué se puede comer y qué no. Consulte el precio y el programa en la página de reserva.",
       "cta": "Ver excursiones guiadas"
     }
@@ -2727,7 +2727,7 @@
           "Guía en inglés"
         ],
         "location": "Rovaniemi",
-        "season": "Consulte el calendario de reservas",
+        "season": "ver fechas",
         "duration": "3,5 horas"
       },
       {
@@ -2844,7 +2844,7 @@
     },
     "lapland": {
       "kicker": "En Laponia",
-      "headline": "Dónde se come mejor en Laponia.",
+      "headline": "Tres restaurantes en Laponia",
       "lead": "Estos restaurantes no tienen estrella Michelin. Cocinan con ingredientes locales. Revisamos los horarios en los sitios web de los restaurantes el 25 de diciembre de 2026. Las puntuaciones son de usuarios de Google.",
       "labels": {
         "rating": "Valoración en Google",
@@ -2933,12 +2933,12 @@
       "h1": "Sobre LaplandFood"
     },
     "why": {
-      "headline": "Por qué existe este sitio.",
+      "headline": "Por qué hacemos este sitio",
       "p1": "Escribimos de forma breve y clara. Damos los nombres de los ingredientes y los restaurantes y mostramos las fuentes.",
       "p3": "<strong>Después de leer unas páginas, sabrá qué vale la pena probar en Laponia y dónde.</strong>"
     },
     "cover": {
-      "headline": "Qué tratamos.",
+      "headline": "De qué escribimos",
       "lead": "Seis guías. Puede leerlas en el orden que quiera.",
       "items": [
         {
@@ -3001,7 +3001,7 @@
     },
     "network": {
       "kicker": "La red",
-      "headline": "Dónde encontrar lo que este sitio no trata.",
+      "headline": "Nuestros otros sitios",
       "lead": "Aquí hablamos de comida. Los restaurantes, los bares y las discotecas tienen sus propios sitios.",
       "diningBody": "Restaurantes, horarios y enlaces para reservar mesa.",
       "barsBody": "Bares, cervecerías, bares de hielo y pubs.",

@@ -105,7 +105,6 @@ export default function LocalIngredients() {
 
         <KuvaJaTeksti id="cloudberry" otsikko={t(`${k}.cloudberryDeep.headline`)} kuva="lead-cloudberry" alt={t(`${k}.cloudberryDeep.imageAlt`)} toisin>
           <p><Muotoiltu avain={`${k}.cloudberryDeep.p1`} /></p>
-          <h3>{hilla[0]}</h3>
           <p><Muotoiltu avain={`${k}.cloudberryDeep.p2`} /></p>
           <h3>{hilla[1]}</h3>
           <p><Muotoiltu avain={`${k}.cloudberryDeep.p3`} /></p>

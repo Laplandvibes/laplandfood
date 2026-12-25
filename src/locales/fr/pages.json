@@ -24,7 +24,7 @@
   },
   "sisters": {
     "kicker": "À lire aussi",
-    "headline": "Mangez, buvez, prolongez la nuit.",
+    "headline": "Restaurants, bars et vie nocturne",
     "subhead": "Dans ces guides, vous trouvez les restaurants, les bars et les boîtes de nuit.",
     "visitLabel": "Visiter",
     "items": [
@@ -50,7 +50,7 @@
     "description": "Renne, plaquebières, omble chevalier et table sâme. Un guide de la culture culinaire de la Laponie finlandaise, de la cueillette aux salles étoilées.",
     "intro": {
       "kicker": "À propos de ce site",
-      "headline": "La cuisine finlandaise, expliquée.",
+      "headline": "Ce que vous trouverez ici",
       "p1": "Nous expliquons ce qu’on mange en Laponie et pourquoi. Vous trouvez ici des produits, des recettes, des restaurants et des conseils pour cueillir des baies et des champignons.",
       "p2Prefix": "Pour réserver",
       "p2Em": "une table",
@@ -102,7 +102,7 @@
       }
     ],
     "cultureKicker": "Contexte",
-    "cultureHeadline": "Quatre choses qui font que la cuisine finlandaise est finlandaise.",
+    "cultureHeadline": "Quatre choses à savoir sur la cuisine finlandaise",
     "cultureLead": "Ces pages aident à comprendre pourquoi la cuisine est comme elle est.",
     "culture": [
       {
@@ -128,13 +128,13 @@
     ],
     "summer": {
       "kicker": "En été",
-      "headline": "La fenêtre culinaire du soleil de minuit.",
+      "headline": "Que goûter en été",
       "lead": "Au début de l’été, il y a de nouvelles herbes et du poisson de lac. La plaquebière mûrit à partir de la mi-juillet, et la myrtille ensuite.",
       "cta": "Voir ce qui est frais →"
     },
     "faq": {
       "eyebrow": "Bon à savoir",
-      "headline": "Les questions qu’on nous pose en premier.",
+      "headline": "Questions fréquentes",
       "lead": "Des réponses courtes et un lien vers le guide.",
       "stillPrefix": "Vous n’avez pas trouvé de réponse ? Écrivez à ",
       "stillSuffix": ".",
@@ -245,7 +245,7 @@
     },
     "reindeerDeep": {
       "kicker": "Renne",
-      "headline": "Comment un renne arrive dans l'assiette d'un restaurant de Laponie.",
+      "headline": "D’où vient la viande de renne",
       "imageAlt": "Un renne à collier se repose sur le gravier près d'Ylläs, ses bois encore couverts de velours, une pente herbeuse derrière",
       "p1": "La Finlande compte environ 180 000 rennes et environ 4 200 propriétaires. Les rennes sont élevés dans 54 coopératives d’éleveurs. Elles se trouvent en Laponie et dans le nord de l’Ostrobotnie du Nord et du Kainuu.",
       "p2": "Les rennes se déplacent librement dans les forêts et les fjälls. En hiver, ils creusent la neige pour trouver du lichen, en été ils mangent de l’herbe et des feuilles, et en automne des champignons. En été, on marque les faons, et en automne on rassemble les rennes.",
@@ -265,7 +265,7 @@
     },
     "cloudberryDeep": {
       "kicker": "Plaquebière",
-      "headline": "La baie que personne ne peut cultiver.",
+      "headline": "Pourquoi on ne cultive pas la plaquebière",
       "imageAlt": "Barquettes de plaquebières fraîches en vente sur la place du Marché d'Helsinki, sous une pancarte écrite à la main : plaquebières fraîches de Laponie",
       "p1": "La plaquebière s’appelle <em>luomi</em> en sâme du Nord. Elle pousse dans les tourbières de Finlande, de Suède, de Norvège, de Russie et d’Amérique du Nord. Le meilleur endroit est une tourbière ouverte où il y a de l’eau.",
       "p2": "On a essayé de cultiver la plaquebière, mais c’est difficile. Seule une partie des plants donne des baies, et le gel emporte souvent les fleurs. Presque toutes les plaquebières sont donc cueillies dans la nature.",
@@ -279,7 +279,7 @@
     },
     "fishDeep": {
       "kicker": "Poisson de lac",
-      "headline": "Pourquoi la pêche sur glace produit le meilleur poisson de l'année.",
+      "headline": "Du poisson sous la glace",
       "imageAlt": "Du poisson fumé et de l'aïoli dans une assiette en grès gris sur une table en pin ensoleillée, sur une terrasse à Kuusamo",
       "p1": "Dans les lacs de Laponie, on trouve le <strong>corégone (siika)</strong>, le <strong>brochet (hauki)</strong>, la <strong>perche (ahven)</strong> ainsi que la <strong>truite et l’omble (taimen, nieriä)</strong>. Demandez au restaurant d’où vient le poisson du jour.",
       "p2": "Le poisson est bon aussi en hiver, quand l’eau est froide. Pensez à bien le cuire. Le brochet, la perche et les autres poissons de lac peuvent contenir des larves de ténia. Si vous mangez le poisson cru ou mariné, congelez-le d’abord au moins 24 heures à −20 °C.",
@@ -303,7 +303,7 @@
     },
     "everymansRight": {
       "kicker": "Droit d’accès à la nature",
-      "headline": "Le cadre légal qui rend tout cela possible.",
+      "headline": "Le droit d’accès à la nature en bref",
       "p1": "En Finlande, tout le monde peut marcher en forêt et cueillir des baies, des champignons et des fleurs. Aucune autorisation n’est nécessaire. On peut pêcher à la ligne simple et sous la glace dans la plupart des lacs. On peut aussi camper pour une courte durée, mais pas près des maisons.",
       "p2": "Il est interdit de faire du feu sur le terrain d’autrui sans autorisation. Il est interdit de prendre de la mousse ou du lichen et d’abîmer les arbres. Il est interdit de cueillir des plantes protégées.",
       "ctaPrimary": "Lire le guide de cueillette",
@@ -311,7 +311,7 @@
     },
     "nextSteps": {
       "kicker": "Ensuite",
-      "headline": "Où cela mène.",
+      "headline": "Pour continuer",
       "items": [
         {
           "title": "Cuisiner",
@@ -383,7 +383,7 @@
     },
     "season": {
       "kicker": "Saison",
-      "headline": "Quatre semaines d'ambre.",
+      "headline": "Comment mûrit la plaquebière",
       "lead": "Le moment dépend de la météo. Demandez aux habitants où en sont les baies.",
       "phases": [
         {
@@ -405,7 +405,7 @@
     },
     "rights": {
       "kicker": "Droit d’accès à la nature",
-      "headline": "Tout le monde peut cueillir. Vous aussi.",
+      "headline": "Qui peut cueillir la plaquebière",
       "p1": "En Finlande, tout le monde peut cueillir des plaquebières sans autorisation, y compris les voyageurs. C’est le droit d’accès à la nature, <em>jokaisenoikeus</em> en finnois. Il ne vaut pas dans les jardins privés ni dans certaines réserves naturelles.",
       "p2": "Ne cueillez que les baies mûres. Marchez sur les caillebotis ou de motte en motte, car on peut s’enfoncer dans une tourbière humide. Prenez un téléphone et dites à quelqu’un où vous allez.",
       "ctaPrimary": "Lire les règles",
@@ -413,7 +413,7 @@
     },
     "whyWild": {
       "kicker": "Culture",
-      "headline": "Pourquoi nul ne peut la cultiver.",
+      "headline": "Pourquoi on ne cultive pas la plaquebière",
       "imageAlt": "Fleurs blanches de plaquebière sur une tourbière ouverte début juin, le stade sensible au gel qui décide de la récolte",
       "p1": "La plaquebière a des plants femelles et des plants mâles. Seuls les plants femelles donnent des baies.",
       "p2": "La plante pousse lentement et a besoin d’une tourbière humide et acide. C’est difficile à recréer dans un champ.",
@@ -422,7 +422,7 @@
     },
     "price": {
       "kicker": "Prix",
-      "headline": "Ce que coûte un kilo.",
+      "headline": "Combien coûte la plaquebière",
       "lead": "En octobre 2026, on demandait en Finlande environ 20–25 € le kilo. Sur un marché, le prix peut être plus élevé.",
       "facts": [
         {
@@ -442,7 +442,7 @@
     },
     "products": {
       "kicker": "Ce qu’on fait avec la plaquebière",
-      "headline": "Comment la Laponie garde la saison.",
+      "headline": "Comment on conserve la plaquebière",
       "lead": "La plupart des baies sont congelées ou cuites en confiture.",
       "items": [
         {
@@ -459,7 +459,7 @@
     },
     "where": {
       "kicker": "Où la goûter",
-      "headline": "Croiser la hilla en Laponie.",
+      "headline": "Où goûter la plaquebière",
       "lead": "Trois façons simples.",
       "ways": [
         {
@@ -483,7 +483,7 @@
     },
     "nextSteps": {
       "kicker": "Pour continuer",
-      "headline": "Où cela mène.",
+      "headline": "Pour continuer",
       "items": [
         {
           "title": "Cueillir soi-même",
@@ -652,7 +652,7 @@
     },
     "nextSteps": {
       "kicker": "Pour continuer",
-      "headline": "Où cela mène.",
+      "headline": "Pour continuer",
       "items": [
         {
           "title": "Cueillir soi-même",
@@ -724,7 +724,7 @@
     },
     "season": {
       "kicker": "Saison",
-      "headline": "La saison longue et indulgente.",
+      "headline": "Comment mûrit l’airelle rouge",
       "lead": "L’airelle mûrit fin août. On peut en cueillir jusqu’en octobre.",
       "phases": [
         {
@@ -746,7 +746,7 @@
     },
     "rights": {
       "kicker": "Droit d’accès à la nature",
-      "headline": "Cueillez-en autant que vous pouvez porter.",
+      "headline": "Qui peut cueillir l’airelle rouge",
       "p1": "En Finlande, tout le monde peut cueillir des airelles sans autorisation, même dans la forêt d’autrui. C’est le droit d’accès à la nature, <em>jokaisenoikeus</em> en finnois.",
       "p2": "N’entrez pas dans les jardins privés ni dans les champs. On peut aussi ramasser les baies avec un peigne à baies. Tirez-le doucement pour ne pas casser les tiges.",
       "ctaPrimary": "Lire les règles",
@@ -754,7 +754,7 @@
     },
     "versus": {
       "kicker": "Airelle ou canneberge",
-      "headline": "Même famille, autre tourbière.",
+      "headline": "Airelle et canneberge, quelle différence",
       "p1": "Les deux baies sont parentes. L’airelle pousse dans les forêts de pins sèches et la canneberge dans les tourbières humides.",
       "p2": "L’airelle est petite et ferme. La canneberge finlandaise, <em>karpalo</em>, est plus grosse, plus molle et encore plus acide. Le jus de canneberge du commerce est souvent fait avec des canneberges américaines.",
       "p3": "La canneberge se cuit en général avec du sucre. L’airelle peut aussi se manger crue, si on l’écrase et qu’on ajoute un peu de sucre.",
@@ -762,7 +762,7 @@
     },
     "price": {
       "kicker": "Prix",
-      "headline": "Bon marché au kilo, inestimable en bocal.",
+      "headline": "Combien coûte l’airelle rouge",
       "lead": "En 2025, les cueilleurs ont reçu 1,90 € par kilo d’airelles. Pour la plaquebière, c’était 13,85 €. L’airelle a été la baie sauvage la plus vendue, avec 9,5 millions de kilos.",
       "facts": [
         {
@@ -782,7 +782,7 @@
     },
     "products": {
       "kicker": "Ce qu’on fait avec l’airelle",
-      "headline": "Comment la Finlande mange ses airelles.",
+      "headline": "Comment on mange l’airelle rouge",
       "lead": "On fait des réserves d’airelles en automne et on les mange en hiver.",
       "items": [
         {
@@ -804,7 +804,7 @@
     },
     "where": {
       "kicker": "Où la goûter",
-      "headline": "Rencontrer la puolukka en Laponie.",
+      "headline": "Où goûter l’airelle rouge",
       "lead": "Presque tous les restaurants servent des airelles.",
       "ways": [
         {
@@ -828,7 +828,7 @@
     },
     "nextSteps": {
       "kicker": "Pour continuer",
-      "headline": "Où cela mène.",
+      "headline": "Pour continuer",
       "items": [
         {
           "title": "Cueillir soi-même",
@@ -907,7 +907,7 @@
     },
     "season": {
       "kicker": "Saison",
-      "headline": "Août appartient à la myrtille.",
+      "headline": "Comment mûrit la myrtille sauvage",
       "lead": "Dans le sud de la Finlande, la myrtille mûrit en juillet. En Laponie, la meilleure période est le mois d’août.",
       "phases": [
         {
@@ -929,7 +929,7 @@
     },
     "rights": {
       "kicker": "Droit d’accès à la nature",
-      "headline": "Tout le monde peut cueillir. Oui, vous aussi.",
+      "headline": "Qui peut cueillir la myrtille sauvage",
       "p1": "En Finlande, tout le monde peut cueillir des myrtilles sans autorisation, même dans la forêt d’autrui. C’est le droit d’accès à la nature, <em>jokaisenoikeus</em> en finnois.",
       "p2": "N’entrez pas dans les jardins privés ni dans les champs. Utilisez le peigne à baies doucement pour ne pas casser les tiges.",
       "ctaPrimary": "Lire les règles",
@@ -937,7 +937,7 @@
     },
     "versus": {
       "kicker": "Myrtille sauvage ou cultivée",
-      "headline": "Pas la même baie.",
+      "headline": "Myrtille sauvage ou cultivée, quelle différence",
       "p1": "En Finlande, les deux s’appellent mustikka. Elles sont parentes, mais ce sont des baies différentes. La myrtille sauvage est <em>Vaccinium myrtillus</em> et la myrtille cultivée <em>Vaccinium corymbosum</em>.",
       "p2": "La myrtille sauvage est petite, et foncée aussi à l’intérieur. La myrtille cultivée est plus grosse et plus ferme, pousse en grappes et est claire à l’intérieur.",
       "p3": "C’est pourquoi la tarte aux myrtilles finlandaise est bleu foncé. Si vous voulez la faire chez vous à l’étranger, cherchez en magasin des myrtilles sauvages surgelées.",
@@ -946,7 +946,7 @@
     },
     "price": {
       "kicker": "Prix",
-      "headline": "La baie sauvage la plus importante de Finlande, commercialement.",
+      "headline": "Combien coûte la myrtille sauvage",
       "lead": "En 2025, les cueilleurs ont reçu 2,39 € par kilo de myrtilles.",
       "facts": [
         {
@@ -966,7 +966,7 @@
     },
     "products": {
       "kicker": "Ce qu’on fait avec la myrtille",
-      "headline": "Comment la Finlande mange ses myrtilles.",
+      "headline": "Comment on mange la myrtille sauvage",
       "lead": "En août, on mange les myrtilles fraîches, et le reste de l’année, sorties du congélateur.",
       "items": [
         {
@@ -987,7 +987,7 @@
     },
     "where": {
       "kicker": "Où la goûter",
-      "headline": "Rencontrer la mustikka en Laponie.",
+      "headline": "Où goûter la myrtille sauvage",
       "lead": "En août, il y a des myrtilles en forêt. Le reste de l’année, commandez de la tarte ou de la soupe.",
       "ways": [
         {
@@ -1011,7 +1011,7 @@
     },
     "nextSteps": {
       "kicker": "Pour continuer",
-      "headline": "Où cela mène.",
+      "headline": "Pour continuer",
       "items": [
         {
           "title": "Cueillir soi-même",
@@ -1083,7 +1083,7 @@
     },
     "season": {
       "kicker": "Saison",
-      "headline": "Mûr quand la côte devient grise.",
+      "headline": "Comment mûrit l’argousier",
       "lead": "L’argousier sauvage mûrit en septembre et en octobre.",
       "phases": [
         {
@@ -1105,7 +1105,7 @@
     },
     "rights": {
       "kicker": "Droit d’accès à la nature",
-      "headline": "Les arbustes sauvages oui, les jardins non.",
+      "headline": "Qui peut cueillir l’argousier",
       "p1": "On peut cueillir l’argousier sauvage sur le rivage sans autorisation. Il est interdit d’en cueillir dans les jardins privés et les plantations.",
       "p2": "Ne cassez pas les branches. C’est interdit. Portez des gants épais, car les épines sont longues.",
       "ctaPrimary": "Lire les règles",
@@ -1113,7 +1113,7 @@
     },
     "versus": {
       "kicker": "Cueillette",
-      "headline": "La baie qui se défend.",
+      "headline": "Pourquoi l’argousier est difficile à cueillir",
       "p1": "Les baies tiennent fort à la branche et s’écrasent facilement. Entre elles, il y a de longues épines.",
       "p2": "Les producteurs coupent les branches et les congèlent. Les baies gelées se détachent facilement. C’est pourquoi l’argousier se vend surtout en jus, en purée et en confiture.",
       "p3": "Seuls les plants femelles donnent des baies. C’est pourquoi certains arbustes du rivage n’en ont pas.",
@@ -1122,7 +1122,7 @@
     },
     "price": {
       "kicker": "Vitamine C",
-      "headline": "Pourquoi les Finlandais l'appellent leur agrume.",
+      "headline": "Combien de vitamine C contient l’argousier",
       "lead": "Cent grammes de baies en contiennent environ 100–400 milligrammes. La quantité varie beaucoup.",
       "facts": [
         {
@@ -1142,7 +1142,7 @@
     },
     "products": {
       "kicker": "Ce qu’on fait avec l’argousier",
-      "headline": "Comment la Finlande utilise sa baie la plus acide.",
+      "headline": "Comment on utilise l’argousier",
       "lead": "Presque tout l’argousier vendu est cultivé.",
       "items": [
         {
@@ -1163,7 +1163,7 @@
     },
     "where": {
       "kicker": "Où le goûter",
-      "headline": "Rencontrer le tyrni en Finlande.",
+      "headline": "Où goûter l’argousier",
       "lead": "On trouve de l’argousier dans les magasins et les restaurants de toute la Finlande.",
       "ways": [
         {
@@ -1186,7 +1186,7 @@
     },
     "nextSteps": {
       "kicker": "Pour continuer",
-      "headline": "Où cela mène.",
+      "headline": "Pour continuer",
       "items": [
         {
           "title": "Cueillir soi-même",
@@ -1241,7 +1241,7 @@
     },
     "context": {
       "kicker": "Contexte",
-      "headline": "Pourquoi les recettes sont ce qu'elles sont.",
+      "headline": "Comment on cuisinait autrefois",
       "items": [
         {
           "title": "Une marmite, un petit feu",
@@ -1400,7 +1400,7 @@
     ],
     "seasons": {
       "kicker": "L’année sâme",
-      "headline": "Huit saisons, huit garde-mangers.",
+      "headline": "Ce que l’on mange à chaque saison",
       "p1": "Les Sâmes divisent l’année en huit parties, selon ce que font les rennes et ce qui pousse dans la nature.",
       "p2": "Les noms sont en sâme du Nord. Les dates sont approximatives, car chaque année est différente.",
       "items": [
@@ -1456,7 +1456,7 @@
     },
     "revival": {
       "kicker": "La cuisine sâme aujourd’hui",
-      "headline": "Pourquoi les recettes reviennent.",
+      "headline": "Les plats anciens au restaurant",
       "p1": "On a toujours fait de la cuisine sâme à la maison. Au restaurant, elle a longtemps été difficile à trouver.",
       "p2": "Dans les années 2000, des chefs nordiques ont commencé à utiliser des herbes, du poisson fumé et des baies fermentées. En Laponie, on utilise ces mêmes produits depuis longtemps.",
       "p3": "À Inari, Restaurant Aanaar cuisine avec des rennes, des poissons et des herbes de la région. L’organisation Slow Food protège deux spécialités sâmes. Ce sont le <em>suovas</em>, de la viande de renne fumée, et le <em>gurpi</em>, de la viande de renne hachée et fumée.",
@@ -1469,7 +1469,7 @@
     },
     "methods": {
       "kicker": "Avant les fourneaux",
-      "headline": "Quatre méthodes traditionnelles de cuisson.",
+      "headline": "Quatre façons anciennes de cuire",
       "lead": "On les utilise encore à la maison, en sortie et au restaurant.",
       "items": [
         {
@@ -1491,14 +1491,14 @@
       ]
     },
     "ctaStrip": {
-      "headline": "Cuisinez-le chez vous ou faites-vous l'enseigner sur place.",
+      "headline": "Cuisinez vous-même ou suivez un cours",
       "tours": "Tours gastronomiques",
       "ingredients": "Produits",
       "modern": "Nouvelle cuisine de Laponie"
     },
     "faq": {
       "kicker": "Questions fréquentes",
-      "headline": "Trois questions que l'on pose sur la cuisine samie.",
+      "headline": "Questions fréquentes sur la cuisine sâme",
       "items": [
         {
           "question": "Qu'est-ce que la cuisine sâme ?",
@@ -1687,7 +1687,7 @@
     },
     "facts": {
       "kicker": "En chiffres",
-      "headline": "Le lohikeitto et ses rivières, chiffres à l'appui.",
+      "headline": "Le lohikeitto et les rivières à saumon en chiffres",
       "lead": "La source de chaque chiffre est indiquée dans son encadré.",
       "items": [
         {
@@ -1763,7 +1763,7 @@
     },
     "faq": {
       "kicker": "Questions fréquentes",
-      "headline": "Les questions qu'on se pose sur le lohikeitto.",
+      "headline": "Questions fréquentes sur le lohikeitto",
       "items": [
         {
           "question": "Que met-on dans le lohikeitto ?",
@@ -1793,7 +1793,7 @@
     },
     "nextSteps": {
       "kicker": "Pour continuer",
-      "headline": "Où cela mène.",
+      "headline": "Pour continuer",
       "items": [
         {
           "title": "D’autres recettes",
@@ -1881,7 +1881,7 @@
             "Baissez le feu et couvrez. Laissez mijoter jusqu’à ce que la viande soit tendre. La cuisse cuit en 10–30 minutes, l’épaule plus lentement. Ajoutez de l’eau si la poêle devient sèche.",
             "Goûter, poivrer éventuellement et servir sur une purée de pommes de terre avec des airelles et des cornichons."
           ],
-          "tip": "La graisse de renne donne plus de goût que le beurre. Mettez peu d’épices. Hannu Lahtela, éleveur de rennes à Salla, le dit ainsi. « Le renne doit avoir le goût du renne. »",
+          "tip": "La graisse de renne donne plus de goût que le beurre. Mettez peu d’épices.",
           "imageAlt": "Une assiette de poronkäristys, du renne émincé sur une purée de pommes de terre avec des airelles rouges et des cornichons"
         },
         {
@@ -2035,7 +2035,7 @@
     },
     "faq": {
       "kicker": "Questions fréquentes",
-      "headline": "Les questions qu'on se pose sur le poronkäristys.",
+      "headline": "Questions fréquentes sur le poronkäristys",
       "items": [
         {
           "question": "Combien de temps faire mijoter le poronkäristys ?",
@@ -2065,7 +2065,7 @@
     },
     "nextSteps": {
       "kicker": "Pour continuer",
-      "headline": "Où cela mène.",
+      "headline": "Pour continuer",
       "items": [
         {
           "title": "Découvrir l’airelle",
@@ -2293,7 +2293,7 @@
     },
     "where": {
       "kicker": "Où le trouver",
-      "headline": "Se procurer du leipäjuusto.",
+      "headline": "Où trouver du leipäjuusto",
       "lead": "On en vend dans les supermarchés de toute la Finlande.",
       "items": [
         {
@@ -2317,7 +2317,7 @@
     },
     "faq": {
       "kicker": "Questions fréquentes",
-      "headline": "Les questions qu'on se pose sur le leipäjuusto.",
+      "headline": "Questions fréquentes sur le leipäjuusto",
       "items": [
         {
           "question": "Pourquoi le leipäjuusto couine-t-il ?",
@@ -2347,7 +2347,7 @@
     },
     "nextSteps": {
       "kicker": "Pour continuer",
-      "headline": "Où cela mène.",
+      "headline": "Pour continuer",
       "items": [
         {
           "title": "Découvrir la plaquebière",
@@ -2401,7 +2401,7 @@
       ]
     },
     "dishesKicker": "Exemples",
-    "dishesHeadline": "La Laponie moderne dans l'assiette.",
+    "dishesHeadline": "Quatre plats modernes",
     "dishLabels": {
       "technique": "Méthode",
       "from": "Plat traditionnel",
@@ -2465,7 +2465,7 @@
       ]
     },
     "stayNear": {
-      "headline": "Dormez près des cuisines.",
+      "headline": "Dormez près des restaurants",
       "lead": "Il y a de bons restaurants à Rovaniemi, à Inari, à Levi et à Saariselkä. Choisissez un hôtel d’où vous pouvez aller manger à pied.",
       "ctaPrimary": "Hôtels à Rovaniemi",
       "ctaSecondary": "Voir les tours gastronomiques"
@@ -2597,7 +2597,7 @@
     },
     "calendar": {
       "kicker": "Calendrier",
-      "headline": "Mois par mois, ce qu'il y a en forêt.",
+      "headline": "Ce que l’on trouve en forêt chaque mois",
       "lead": "En Laponie, on peut cueillir de mai à octobre. La météo change les dates chaque année.",
       "items": [
         {
@@ -2659,7 +2659,7 @@
       "closing": "Si vous marchez avec précaution, nettoyez derrière vous et n’entrez pas dans les jardins privés, vous êtes le bienvenu en forêt."
     },
     "guideCta": {
-      "headline": "Une après-midi avec un guide économise une saison de devinettes.",
+      "headline": "Partez en forêt avec un guide",
       "lead": "Un guide montre ce qu’on peut manger et ce qu’on ne peut pas manger. Regardez le prix et le programme sur la page de réservation.",
       "cta": "Voir les sorties guidées"
     }
@@ -2727,7 +2727,7 @@
           "Visite guidée en anglais"
         ],
         "location": "Rovaniemi",
-        "season": "Voir le calendrier de réservation",
+        "season": "voir les dates",
         "duration": "3 h 30"
       },
       {
@@ -2844,7 +2844,7 @@
     },
     "lapland": {
       "kicker": "En Laponie",
-      "headline": "Où l'on mange le mieux en Laponie.",
+      "headline": "Trois restaurants en Laponie",
       "lead": "Ces restaurants n’ont pas d’étoile Michelin. Ils cuisinent avec des produits locaux. Nous avons vérifié les horaires sur les sites des restaurants le 25 décembre 2026. Les notes viennent des utilisateurs de Google.",
       "labels": {
         "rating": "Note Google",
@@ -2933,12 +2933,12 @@
       "h1": "À propos de LaplandFood"
     },
     "why": {
-      "headline": "Pourquoi ce site existe.",
+      "headline": "Pourquoi nous faisons ce site",
       "p1": "Nous écrivons des textes courts et clairs. Nous donnons les noms des produits et des restaurants et nous montrons les sources.",
       "p3": "<strong>Après quelques pages, vous savez ce qu’il faut goûter en Laponie et où.</strong>"
     },
     "cover": {
-      "headline": "Ce que nous traitons.",
+      "headline": "De quoi nous parlons",
       "lead": "Six guides. Vous pouvez les lire dans l’ordre que vous voulez.",
       "items": [
         {
@@ -3001,7 +3001,7 @@
     },
     "network": {
       "kicker": "Le réseau",
-      "headline": "Où trouver ce que ce site ne traite pas.",
+      "headline": "Nos autres sites",
       "lead": "Ici, nous parlons de cuisine. Les restaurants, les bars et les boîtes de nuit ont leurs propres sites.",
       "diningBody": "Restaurants, horaires et liens pour réserver une table.",
       "barsBody": "Bars, brasseurs, bars de glace et pubs.",

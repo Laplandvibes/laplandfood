@@ -24,7 +24,7 @@
   },
   "sisters": {
     "kicker": "Lees ook",
-    "headline": "Eet, drink, blijf laat op.",
+    "headline": "Restaurants, bars en nachtleven",
     "subhead": "In deze gidsen vindt u restaurants, bars en nachtclubs.",
     "visitLabel": "Bezoek",
     "items": [
@@ -50,7 +50,7 @@
     "description": "Rendier, kruipbramen, beekridder en de Sami-tafel. Een gids voor de eetcultuur van Fins Lapland, van plukbossen tot Michelinrestaurants.",
     "intro": {
       "kicker": "Over deze site",
-      "headline": "Finse keuken, uitgelegd.",
+      "headline": "Wat u hier vindt",
       "p1": "We vertellen wat mensen in Lapland eten en waarom. U vindt hier ingrediënten, recepten, restaurants en advies over het plukken van bessen en paddenstoelen.",
       "p2Prefix": "Om",
       "p2Em": "een tafel te boeken",
@@ -102,7 +102,7 @@
       }
     ],
     "cultureKicker": "Achtergrond",
-    "cultureHeadline": "Vier dingen die Finse keuken Fins maken.",
+    "cultureHeadline": "Vier dingen over Fins eten",
     "cultureLead": "Dit helpt u te begrijpen waarom het eten is zoals het is.",
     "culture": [
       {
@@ -128,13 +128,13 @@
     ],
     "summer": {
       "kicker": "In de zomer",
-      "headline": "Het middernachtzon-eetvenster.",
+      "headline": "Wat u in de zomer kunt proeven",
       "lead": "In de vroege zomer zijn er jonge kruiden en vis uit de meren. Kruipbramen rijpen vanaf half juli, en daarna de blauwe bosbessen.",
       "cta": "Bekijk wat nu vers is →"
     },
     "faq": {
       "eyebrow": "Goed om te weten",
-      "headline": "De vragen die iedereen eerst stelt.",
+      "headline": "Veelgestelde vragen",
       "lead": "Korte antwoorden en een link naar de gids.",
       "stillPrefix": "Geen antwoord gevonden? Schrijf naar ",
       "stillSuffix": ".",
@@ -245,7 +245,7 @@
     },
     "reindeerDeep": {
       "kicker": "Rendier",
-      "headline": "Hoe een rendier op een Laplands bord belandt.",
+      "headline": "Waar rendiervlees vandaan komt",
       "imageAlt": "Een rendier met halsband rust op grind bij Ylläs, het gewei nog in de bast, met een grazige helling erachter",
       "p1": "In Finland leven ongeveer 180.000 rendieren. Ze hebben ongeveer 4.200 eigenaren. De rendieren worden gehouden in 54 rendiercoöperaties. Die liggen in Lapland en in het noorden van Noord-Österbotten en Kainuu.",
       "p2": "De rendieren lopen vrij rond in de bossen en op de fjäll. In de winter graven ze korstmos onder de sneeuw vandaan, in de zomer eten ze gras en bladeren en in de herfst paddenstoelen. In de zomer worden de kalveren gemerkt en in de herfst worden de rendieren bijeengedreven.",
@@ -265,7 +265,7 @@
     },
     "cloudberryDeep": {
       "kicker": "Kruipbraam",
-      "headline": "De bes die niemand kan kweken.",
+      "headline": "Waarom kruipbramen niet worden geteeld",
       "imageAlt": "Bakjes verse kruipbramen te koop op het marktplein van Helsinki onder een handgeschreven bordje: verse kruipbramen uit Lapland",
       "p1": "De kruipbraam heet in het Noord-Samisch <em>luomi</em>. Hij groeit op venen in Finland, Zweden, Noorwegen, Rusland en Noord-Amerika. De beste plek is een open veen waar water staat.",
       "p2": "Er is geprobeerd om kruipbramen te kweken, maar dat is moeilijk. Alleen een deel van de planten geeft bessen, en nachtvorst vernielt vaak de bloemen. Daarom worden bijna alle kruipbramen in het wild geplukt.",
@@ -279,7 +279,7 @@
     },
     "fishDeep": {
       "kicker": "Vis uit het meer",
-      "headline": "Waarom ijsvissen de beste vis van het jaar oplevert.",
+      "headline": "Vis onder het ijs",
       "imageAlt": "Gerookte vis met aioli op een grijs stenen bord op een zonnige grenen tafel op een terras in Kuusamo",
       "p1": "In de meren van Lapland leven <strong>marene (siika)</strong>, <strong>snoek (hauki)</strong>, <strong>baars (ahven)</strong> en <strong>forel en beekridder (taimen, nieriä)</strong>. Vraag in het restaurant waar de vis van de dag vandaan komt.",
       "p2": "Vis is ook in de winter lekker, als het water koud is. Vergeet niet om de vis goed te garen. Snoek, baars en andere vis uit het meer kunnen larven van de lintworm bevatten. Eet u de vis rauw of gemarineerd, vries hem dan eerst minstens 24 uur in bij −20 °C.",
@@ -303,7 +303,7 @@
     },
     "everymansRight": {
       "kicker": "Allemansrecht",
-      "headline": "Het juridische kader dat dit alles mogelijk maakt.",
+      "headline": "Het allemansrecht in het kort",
       "p1": "In Finland mag iedereen door het bos lopen en bessen, paddenstoelen en bloemen plukken. Toestemming is niet nodig. In de meeste meren mag u vissen met een eenvoudige hengel en ijsvissen. Ook kort kamperen is toegestaan, maar niet in de buurt van erven.",
       "p2": "U mag geen vuur maken op andermans grond zonder toestemming. U mag geen mos of korstmos meenemen en geen bomen beschadigen. Beschermde planten mag u niet plukken.",
       "ctaPrimary": "Lees de plukgids",
@@ -311,7 +311,7 @@
     },
     "nextSteps": {
       "kicker": "Hierna",
-      "headline": "Waar dit eindigt.",
+      "headline": "Ga verder",
       "items": [
         {
           "title": "Ga koken",
@@ -383,7 +383,7 @@
     },
     "season": {
       "kicker": "Seizoen",
-      "headline": "Vier weken amber.",
+      "headline": "Zo rijpen kruipbramen",
       "lead": "Wanneer ze rijp zijn, hangt af van het weer. Vraag mensen uit de buurt hoe ver de bessen zijn.",
       "phases": [
         {
@@ -405,7 +405,7 @@
     },
     "rights": {
       "kicker": "Allemansrecht",
-      "headline": "Iedereen mag plukken. U dus ook.",
+      "headline": "Wie kruipbramen mag plukken",
       "p1": "In Finland mag iedereen zonder toestemming kruipbramen plukken, ook reizigers. Dit heet <em>jokaisenoikeus</em>, het allemansrecht. Op erven en in sommige beschermde natuurgebieden geldt het niet.",
       "p2": "Pluk alleen rijpe bessen. Loop over de vlonders of van pol naar pol, want in nat veen kunt u wegzakken. Neem een telefoon mee en vertel iemand waar u heen gaat.",
       "ctaPrimary": "Lees de regels",
@@ -413,7 +413,7 @@
     },
     "whyWild": {
       "kicker": "Teelt",
-      "headline": "Waarom niemand hem kan kweken.",
+      "headline": "Waarom kruipbramen niet worden geteeld",
       "imageAlt": "Witte kruipbraambloemen op een open veen begin juni, de vorstgevoelige fase die over de oogst beslist",
       "p1": "De kruipbraam heeft aparte vrouwelijke en mannelijke planten. Alleen de vrouwelijke plant geeft bessen.",
       "p2": "De plant groeit langzaam en heeft nat, zuur veen nodig. Zoiets is op een akker moeilijk na te maken.",
@@ -422,7 +422,7 @@
     },
     "price": {
       "kicker": "Prijs",
-      "headline": "Wat een kilo kost.",
+      "headline": "Wat kruipbramen kosten",
       "lead": "In oktober 2026 werd er in Finland ongeveer 20–25 € per kilo gevraagd. Op de markt kan de prijs hoger zijn.",
       "facts": [
         {
@@ -442,7 +442,7 @@
     },
     "products": {
       "kicker": "Wat er van kruipbramen wordt gemaakt",
-      "headline": "Zo bewaart Lapland het seizoen.",
+      "headline": "Zo bewaart men kruipbramen",
       "lead": "De meeste bessen worden ingevroren of tot jam gekookt.",
       "items": [
         {
@@ -459,7 +459,7 @@
     },
     "where": {
       "kicker": "Waar te proeven",
-      "headline": "Zo komt u de hilla tegen in Lapland.",
+      "headline": "Waar u kruipbramen kunt proeven",
       "lead": "Drie makkelijke manieren.",
       "ways": [
         {
@@ -483,7 +483,7 @@
     },
     "nextSteps": {
       "kicker": "Ga verder",
-      "headline": "Waar dit naartoe leidt.",
+      "headline": "Ga verder",
       "items": [
         {
           "title": "Pluk zelf",
@@ -652,7 +652,7 @@
     },
     "nextSteps": {
       "kicker": "Verder",
-      "headline": "Waar dit toe leidt.",
+      "headline": "Ga verder",
       "items": [
         {
           "title": "Pluk zelf",
@@ -724,7 +724,7 @@
     },
     "season": {
       "kicker": "Seizoen",
-      "headline": "Het lange, vergevingsgezinde seizoen.",
+      "headline": "Zo rijpen vossenbessen",
       "lead": "Vossenbessen rijpen eind augustus. U kunt ze tot in oktober plukken.",
       "phases": [
         {
@@ -746,7 +746,7 @@
     },
     "rights": {
       "kicker": "Allemansrecht",
-      "headline": "Pluk zoveel u kunt dragen.",
+      "headline": "Wie vossenbessen mag plukken",
       "p1": "In Finland mag iedereen zonder toestemming vossenbessen plukken, ook in het bos van een ander. Dit heet <em>jokaisenoikeus</em>, het allemansrecht.",
       "p2": "Kom niet op erven of akkers. U kunt ook een bessenkam gebruiken. Trek die voorzichtig, zodat de struikjes niet breken.",
       "ctaPrimary": "Lees de regels",
@@ -754,7 +754,7 @@
     },
     "versus": {
       "kicker": "Vossenbes of cranberry",
-      "headline": "Dezelfde familie, een ander veen.",
+      "headline": "Het verschil tussen vossenbes en cranberry",
       "p1": "De bessen zijn aan elkaar verwant. Vossenbessen groeien in droge dennenbossen en cranberry’s op nat veen.",
       "p2": "De vossenbes is klein en stevig. De Finse veenbes, <em>karpalo</em>, is groter, zachter en nog zuurder. Cranberrysap uit de winkel wordt vaak van Amerikaanse cranberry’s gemaakt.",
       "p3": "Cranberry’s worden meestal met suiker gekookt. Vossenbessen kunt u ook rauw eten, als u ze plet en er wat suiker bij doet.",
@@ -762,7 +762,7 @@
     },
     "price": {
       "kicker": "Prijs",
-      "headline": "Goedkoop per kilo, onbetaalbaar in de pot.",
+      "headline": "Wat vossenbessen kosten",
       "lead": "In 2025 kregen plukkers 1,90 euro per kilo voor vossenbessen. Voor kruipbramen kregen ze 13,85 euro. Van alle wilde bessen werden vossenbessen het meest verkocht, 9,5 miljoen kilo.",
       "facts": [
         {
@@ -782,7 +782,7 @@
     },
     "products": {
       "kicker": "Wat er van vossenbessen wordt gemaakt",
-      "headline": "Hoe Finland zijn vossenbessen eet.",
+      "headline": "Zo eet men vossenbessen",
       "lead": "Vossenbessen worden in de herfst ingemaakt en in de winter gegeten.",
       "items": [
         {
@@ -804,7 +804,7 @@
     },
     "where": {
       "kicker": "Waar te proeven",
-      "headline": "Puolukka tegenkomen in Lapland.",
+      "headline": "Waar u vossenbessen kunt proeven",
       "lead": "Vossenbessen krijgt u in bijna elk restaurant.",
       "ways": [
         {
@@ -828,7 +828,7 @@
     },
     "nextSteps": {
       "kicker": "Verder",
-      "headline": "Waar dit toe leidt.",
+      "headline": "Ga verder",
       "items": [
         {
           "title": "Pluk zelf",
@@ -907,7 +907,7 @@
     },
     "season": {
       "kicker": "Seizoen",
-      "headline": "Augustus is van de bosbes.",
+      "headline": "Zo rijpen blauwe bosbessen",
       "lead": "In Zuid-Finland rijpen blauwe bosbessen in juli. In Lapland is augustus de beste tijd.",
       "phases": [
         {
@@ -929,7 +929,7 @@
     },
     "rights": {
       "kicker": "Allemansrecht",
-      "headline": "Iedereen mag plukken. Ja, u ook.",
+      "headline": "Wie blauwe bosbessen mag plukken",
       "p1": "In Finland mag iedereen zonder toestemming blauwe bosbessen plukken, ook in het bos van een ander. Dit heet <em>jokaisenoikeus</em>, het allemansrecht.",
       "p2": "Kom niet op erven of akkers. Gebruik een bessenkam voorzichtig, zodat de struikjes niet breken.",
       "ctaPrimary": "Lees de regels",
@@ -937,7 +937,7 @@
     },
     "versus": {
       "kicker": "Bosbes of gekweekte blauwe bes",
-      "headline": "Niet dezelfde bes.",
+      "headline": "Het verschil met de gekweekte blauwe bes",
       "p1": "In Finland heten ze allebei mustikka. Ze zijn verwant, maar het zijn verschillende bessen. De blauwe bosbes is <em>Vaccinium myrtillus</em> en de gekweekte blauwe bes <em>Vaccinium corymbosum</em>.",
       "p2": "De blauwe bosbes is klein en ook vanbinnen donker. De gekweekte blauwe bes is groter en steviger, groeit in trossen en is vanbinnen licht.",
       "p3": "Daarom is Finse bosbessentaart donkerblauw. Wilt u die in het buitenland thuis bakken, zoek dan in de winkel naar diepgevroren wilde blauwe bosbessen.",
@@ -946,7 +946,7 @@
     },
     "price": {
       "kicker": "Prijs",
-      "headline": "Commercieel de belangrijkste wilde bes van Finland.",
+      "headline": "Wat blauwe bosbessen kosten",
       "lead": "In 2025 kregen plukkers 2,39 euro per kilo voor blauwe bosbessen.",
       "facts": [
         {
@@ -966,7 +966,7 @@
     },
     "products": {
       "kicker": "Wat er van blauwe bosbessen wordt gemaakt",
-      "headline": "Hoe Finland zijn bosbessen eet.",
+      "headline": "Zo eet men blauwe bosbessen",
       "lead": "In augustus worden blauwe bosbessen vers gegeten, in andere maanden uit de vriezer.",
       "items": [
         {
@@ -987,7 +987,7 @@
     },
     "where": {
       "kicker": "Waar te proeven",
-      "headline": "Mustikka tegenkomen in Lapland.",
+      "headline": "Waar u blauwe bosbessen kunt proeven",
       "lead": "In augustus zijn er blauwe bosbessen in het bos. Bestel in andere maanden taart of soep.",
       "ways": [
         {
@@ -1011,7 +1011,7 @@
     },
     "nextSteps": {
       "kicker": "Verder",
-      "headline": "Waar dit toe leidt.",
+      "headline": "Ga verder",
       "items": [
         {
           "title": "Pluk zelf",
@@ -1083,7 +1083,7 @@
     },
     "season": {
       "kicker": "Seizoen",
-      "headline": "Rijp als de kust grijs wordt.",
+      "headline": "Zo rijpt duindoorn",
       "lead": "Wilde duindoorn rijpt in september en oktober.",
       "phases": [
         {
@@ -1105,7 +1105,7 @@
     },
     "rights": {
       "kicker": "Allemansrecht",
-      "headline": "Wilde struiken ja, tuinen nee.",
+      "headline": "Wie duindoorn mag plukken",
       "p1": "Wilde duindoorn mag u aan de kust zonder toestemming plukken. Op erven en in kwekerijen mag u niet plukken.",
       "p2": "Breek geen takken af. Dat is verboden. Draag dikke handschoenen, want de doorns zijn lang.",
       "ctaPrimary": "Lees de regels",
@@ -1113,7 +1113,7 @@
     },
     "versus": {
       "kicker": "Plukken",
-      "headline": "De bes die terugvecht.",
+      "headline": "Waarom duindoorn lastig te plukken is",
       "p1": "De bessen zitten stevig vast aan de tak en gaan snel kapot. Ertussen zitten lange doorns.",
       "p2": "Telers knippen de takken af en vriezen ze in. Bevroren bessen laten makkelijk los. Daarom wordt duindoorn meestal verkocht als sap, puree en jam.",
       "p3": "Alleen de vrouwelijke plant geeft bessen. Daarom zijn sommige struiken aan de kust leeg.",
@@ -1122,7 +1122,7 @@
     },
     "price": {
       "kicker": "Vitamine C",
-      "headline": "Waarom Finnen hem hun citrus noemen.",
+      "headline": "Hoeveel vitamine C duindoorn bevat",
       "lead": "In honderd gram bessen zit ongeveer 100–400 milligram. De hoeveelheid verschilt sterk.",
       "facts": [
         {
@@ -1142,7 +1142,7 @@
     },
     "products": {
       "kicker": "Wat er van duindoorn wordt gemaakt",
-      "headline": "Hoe Finland zijn zuurste bes gebruikt.",
+      "headline": "Zo gebruikt men duindoorn",
       "lead": "Bijna alle duindoorn die te koop is, is gekweekt.",
       "items": [
         {
@@ -1163,7 +1163,7 @@
     },
     "where": {
       "kicker": "Waar te proeven",
-      "headline": "Tyrni tegenkomen in Finland.",
+      "headline": "Waar u duindoorn kunt proeven",
       "lead": "Duindoorn is in heel Finland te krijgen in winkels en restaurants.",
       "ways": [
         {
@@ -1186,7 +1186,7 @@
     },
     "nextSteps": {
       "kicker": "Verder",
-      "headline": "Waar dit toe leidt.",
+      "headline": "Ga verder",
       "items": [
         {
           "title": "Pluk zelf",
@@ -1241,7 +1241,7 @@
     },
     "context": {
       "kicker": "Achtergrond",
-      "headline": "Waarom de recepten eruit zien zoals ze eruit zien.",
+      "headline": "Zo kookte men vroeger",
       "items": [
         {
           "title": "Eén pan, een klein vuur",
@@ -1400,7 +1400,7 @@
     ],
     "seasons": {
       "kicker": "Het Samische jaar",
-      "headline": "Acht seizoenen, acht voorraadkasten.",
+      "headline": "Wat men in elk seizoen eet",
       "p1": "De Sami verdelen het jaar in acht delen, naar wat de rendieren doen en wat er in de natuur groeit.",
       "p2": "De namen zijn Noord-Samisch. De tijden zijn bij benadering, want elk jaar is anders.",
       "items": [
@@ -1456,7 +1456,7 @@
     },
     "revival": {
       "kicker": "Samisch eten nu",
-      "headline": "Waarom de recepten terugkomen.",
+      "headline": "Oude gerechten in restaurants",
       "p1": "Samisch eten is thuis altijd gemaakt. In restaurants was het lange tijd moeilijk te vinden.",
       "p2": "In de jaren 2000 begonnen koks in de Noordse landen kruiden, gerookte vis en gefermenteerde bessen te gebruiken. In Lapland worden dezelfde ingrediënten al heel lang gebruikt.",
       "p3": "In Inari kookt Restaurant Aanaar met rendier, vis en kruiden uit de streek. De organisatie Slow Food beschermt twee Samische producten. Dat zijn <em>suovas</em>, gerookt rendiervlees, en <em>gurpi</em>, gerookt rendiergehakt.",
@@ -1469,7 +1469,7 @@
     },
     "methods": {
       "kicker": "Voordat er fornuizen waren",
-      "headline": "Vier traditionele kookmethodes.",
+      "headline": "Vier oude manieren van koken",
       "lead": "Ze worden nog steeds gebruikt, thuis, op tochten en in restaurants.",
       "items": [
         {
@@ -1491,14 +1491,14 @@
       ]
     },
     "ctaStrip": {
-      "headline": "Kook het thuis of laat het u ter plekke leren.",
+      "headline": "Kook zelf of volg een cursus",
       "tours": "Foodtours",
       "ingredients": "Ingrediënten",
       "modern": "Nieuwe Laplandse keuken"
     },
     "faq": {
       "kicker": "Veelgestelde vragen",
-      "headline": "Drie vragen die mensen stellen over Samisch eten.",
+      "headline": "Veelgestelde vragen over Samisch eten",
       "items": [
         {
           "question": "Wat is Samisch eten?",
@@ -1687,7 +1687,7 @@
     },
     "facts": {
       "kicker": "In cijfers",
-      "headline": "Lohikeitto en zijn rivieren, nagemeten.",
+      "headline": "Lohikeitto en de zalmrivieren in cijfers",
       "lead": "Op elke kaart staat de bron van het getal.",
       "items": [
         {
@@ -1763,7 +1763,7 @@
     },
     "faq": {
       "kicker": "Veelgestelde vragen",
-      "headline": "Veelgestelde vragen over lohikeitto.",
+      "headline": "Veelgestelde vragen over lohikeitto",
       "items": [
         {
           "question": "Wat gaat er in lohikeitto?",
@@ -1793,7 +1793,7 @@
     },
     "nextSteps": {
       "kicker": "Verder",
-      "headline": "Waar dit toe leidt.",
+      "headline": "Ga verder",
       "items": [
         {
           "title": "Meer recepten",
@@ -1881,7 +1881,7 @@
             "Zet het vuur lager en doe het deksel op de pan. Laat sudderen tot het vlees mals is. Vlees uit de bout is in 10–30 minuten gaar, schouder duurt langer. Voeg water toe als de pan droog wordt.",
             "Proef, voeg naar wens peper toe en serveer op aardappelpuree met vossenbessen en augurk."
           ],
-          "tip": "Rendiervet geeft meer smaak dan boter. Gebruik maar weinig specerijen. Rendierhouder Hannu Lahtela uit Salla zegt het zo. “Rendier moet naar rendier smaken.”",
+          "tip": "Rendiervet geeft meer smaak dan boter. Gebruik maar weinig specerijen.",
           "imageAlt": "Een bord poronkäristys: dun geschaafd rendier op aardappelpuree met vossenbessen en augurk"
         },
         {
@@ -2035,7 +2035,7 @@
     },
     "faq": {
       "kicker": "Veelgestelde vragen",
-      "headline": "Veelgestelde vragen over poronkäristys.",
+      "headline": "Veelgestelde vragen over poronkäristys",
       "items": [
         {
           "question": "Hoe lang laat u poronkäristys sudderen?",
@@ -2065,7 +2065,7 @@
     },
     "nextSteps": {
       "kicker": "Verder",
-      "headline": "Waar dit toe leidt.",
+      "headline": "Ga verder",
       "items": [
         {
           "title": "Lees over de vossenbes",
@@ -2293,7 +2293,7 @@
     },
     "where": {
       "kicker": "Waar te vinden",
-      "headline": "Zo komt u aan leipäjuusto.",
+      "headline": "Waar u leipäjuusto krijgt",
       "lead": "Leipäjuusto is te koop in supermarkten in heel Finland.",
       "items": [
         {
@@ -2317,7 +2317,7 @@
     },
     "faq": {
       "kicker": "Veelgestelde vragen",
-      "headline": "Veelgestelde vragen over leipäjuusto.",
+      "headline": "Veelgestelde vragen over leipäjuusto",
       "items": [
         {
           "question": "Waarom piept leipäjuusto?",
@@ -2347,7 +2347,7 @@
     },
     "nextSteps": {
       "kicker": "Verder",
-      "headline": "Waar dit toe leidt.",
+      "headline": "Ga verder",
       "items": [
         {
           "title": "Lees over de kruipbraam",
@@ -2401,7 +2401,7 @@
       ]
     },
     "dishesKicker": "Voorbeelden",
-    "dishesHeadline": "Modern Lapland op het bord.",
+    "dishesHeadline": "Vier moderne gerechten",
     "dishLabels": {
       "technique": "Methode",
       "from": "Traditioneel gerecht",
@@ -2465,7 +2465,7 @@
       ]
     },
     "stayNear": {
-      "headline": "Slaap dicht bij de keukens.",
+      "headline": "Slaap dicht bij de restaurants",
       "lead": "Goede restaurants vindt u in Rovaniemi, Inari, Levi en Saariselkä. Kies een hotel vanwaar u naar het restaurant kunt lopen.",
       "ctaPrimary": "Hotels in Rovaniemi",
       "ctaSecondary": "Bekijk foodtours"
@@ -2597,7 +2597,7 @@
     },
     "calendar": {
       "kicker": "Kalender",
-      "headline": "Maand na maand, wat er in het bos is.",
+      "headline": "Wat u elke maand in het bos vindt",
       "lead": "In Lapland kunt u plukken van mei tot oktober. Door het weer verschuiven de tijden elk jaar.",
       "items": [
         {
@@ -2659,7 +2659,7 @@
       "closing": "Als u voorzichtig loopt, achter u opruimt en van erven wegblijft, bent u welkom in het bos."
     },
     "guideCta": {
-      "headline": "Eén middag met een gids bespaart u een seizoen van gokken.",
+      "headline": "Ga met een gids het bos in",
       "lead": "Een gids laat zien wat u kunt eten en wat niet. Bekijk de prijs en het programma op de boekingspagina.",
       "cta": "Bekijk tochten met een gids"
     }
@@ -2727,7 +2727,7 @@
           "Begeleiding in het Engels"
         ],
         "location": "Rovaniemi",
-        "season": "Zie de boekings­kalender",
+        "season": "bekijk data",
         "duration": "3,5 uur"
       },
       {
@@ -2844,7 +2844,7 @@
     },
     "lapland": {
       "kicker": "In Lapland",
-      "headline": "Waar u in Lapland het best eet.",
+      "headline": "Drie restaurants in Lapland",
       "lead": "Deze restaurants hebben geen Michelinster. Ze koken met lokale ingrediënten. We controleerden de openingstijden op de sites van de restaurants op 25 december 2026. De scores komen van Google-gebruikers.",
       "labels": {
         "rating": "Google-beoordeling",
@@ -2933,12 +2933,12 @@
       "h1": "Over LaplandFood"
     },
     "why": {
-      "headline": "Waarom deze site bestaat.",
+      "headline": "Waarom we deze site maken",
       "p1": "We schrijven kort en duidelijk. We noemen de ingrediënten en restaurants bij naam en laten de bronnen zien.",
       "p3": "<strong>Na een paar pagina’s weet u wat u in Lapland het best kunt proeven en waar.</strong>"
     },
     "cover": {
-      "headline": "Wat we behandelen.",
+      "headline": "Waar we over schrijven",
       "lead": "Zes gidsen. U kunt ze lezen in elke volgorde die u wilt.",
       "items": [
         {
@@ -3001,7 +3001,7 @@
     },
     "network": {
       "kicker": "Het netwerk",
-      "headline": "Waar u vindt wat deze site niet behandelt.",
+      "headline": "Onze andere sites",
       "lead": "Hier schrijven we over eten. Restaurants, bars en nachtclubs hebben hun eigen sites.",
       "diningBody": "Restaurants, openingstijden en links om een tafel te reserveren.",
       "barsBody": "Bars, brouwerijen, ijsbars en pubs.",

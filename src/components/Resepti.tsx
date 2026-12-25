@@ -97,7 +97,7 @@ function Tiedot({ r }: { r: ReseptiTiedot }) {
 export function Resepti({ r, id, kuva, alt, koko = false, kohta, lisa }: { r: ReseptiTiedot; id: string; kuva?: KuvaNimi; alt?: string; koko?: boolean; kohta?: string; lisa?: ReactNode }) {
   return (
     <article id={id} className="fd-paneeli fd-resepti">
-      <div className={kuva ? 'fd-resepti-ylos' : undefined}>
+      <div className={kuva ? 'fd-resepti-ylos' : 'fd-resepti-ylos fd-resepti-ylos--teksti'}>
         {kuva && (
           <div className={`fd-resepti-kuva${koko ? ' fd-resepti-kuva--koko' : ''}`}>
             <Kuva nimi={kuva} alt={alt ?? r.name} kohta={kohta} sizes="(min-width: 1536px) 735px, (min-width: 1024px) 48vw, 100vw" />
@@ -131,10 +131,10 @@ export function Lisaresepti({ r, id, kuva, alt, koko = false }: { r: ReseptiTied
     <details id={id} ref={ref} className="fd-lisaresepti">
       <summary>
         {kuva && <span className="fd-lisaresepti-kuva"><Kuva nimi={kuva} alt={alt ?? r.name} sizes="168px" /></span>}
-        <span><b>{otsikoksi(r.name)}</b><small><span>{r.time}</span><span>{/^[\d–-]+$/.test(r.serves) ? `${t('traditionalRecipes.recipeLabels.serves')} ${r.serves}` : r.serves}</span></small></span>
+        <span><b>{otsikoksi(r.name)}</b><small><span>{r.time}</span><span>{/^[\d–\u2060-]+$/.test(r.serves) ? `${t('traditionalRecipes.recipeLabels.serves')} ${r.serves}` : r.serves}</span></small></span>
         <i aria-hidden="true" />
       </summary>
-      <div className={kuva ? 'fd-resepti-ylos' : undefined}>
+      <div className={kuva ? 'fd-resepti-ylos' : 'fd-resepti-ylos fd-resepti-ylos--teksti'}>
         {kuva && (
           <div className={`fd-resepti-kuva${koko ? ' fd-resepti-kuva--koko' : ''}`} aria-hidden="true">
             <Kuva nimi={kuva} alt="" sizes="(min-width: 1536px) 735px, (min-width: 1024px) 48vw, 100vw" />

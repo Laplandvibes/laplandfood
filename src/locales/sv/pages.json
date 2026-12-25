@@ -24,7 +24,7 @@
   },
   "sisters": {
     "kicker": "Läs också",
-    "headline": "Ät, drick, stanna uppe sent.",
+    "headline": "Restauranger, barer och nattliv",
     "subhead": "I de här guiderna hittar du restauranger, barer och nattklubbar.",
     "visitLabel": "Besök",
     "items": [
@@ -50,7 +50,7 @@
     "description": "Ren, hjortron, röding och det samiska bordet. En fältguide till matkulturen i finska Lappland, från bärskogen till Michelinkrogarna.",
     "intro": {
       "kicker": "Om den här sajten",
-      "headline": "Finsk mat, förklarad.",
+      "headline": "Det här hittar du här",
       "p1": "Vi berättar vad man äter i Lappland och varför. Här finns råvaror, recept, restauranger och råd om hur man plockar bär och svamp.",
       "p2Prefix": "Om du vill",
       "p2Em": "boka ett bord",
@@ -102,7 +102,7 @@
       }
     ],
     "cultureKicker": "Bakgrund",
-    "cultureHeadline": "Fyra saker som gör finsk mat finsk.",
+    "cultureHeadline": "Fyra saker om finsk mat",
     "cultureLead": "Det här hjälper dig att förstå varför maten är som den är.",
     "culture": [
       {
@@ -128,13 +128,13 @@
     ],
     "summer": {
       "kicker": "På sommaren",
-      "headline": "Matfönstret under midnattssolen.",
+      "headline": "Vad du kan smaka på sommaren",
       "lead": "På försommaren finns nya örter och insjöfisk. Hjortronen mognar från mitten av juli och blåbären efter det.",
       "cta": "Se vad som är färskt →"
     },
     "faq": {
       "eyebrow": "Bra att veta",
-      "headline": "Frågorna alla ställer först.",
+      "headline": "Vanliga frågor",
       "lead": "Korta svar och en länk till guiden.",
       "stillPrefix": "Hittade du inget svar? Skriv till ",
       "stillSuffix": ".",
@@ -245,7 +245,7 @@
     },
     "reindeerDeep": {
       "kicker": "Ren",
-      "headline": "Hur en ren hamnar på en tallrik i Lappland.",
+      "headline": "Var renköttet kommer ifrån",
       "imageAlt": "En ren med halsband vilar på grus nära Ylläs, hornen fortfarande i basthud, en gräsbevuxen sluttning bakom",
       "p1": "I Finland finns ungefär 180 000 renar. De har ungefär 4 200 ägare. Renarna sköts i renbeteslag, och det finns 54 sådana. De ligger i Lappland och i de norra delarna av Norra Österbotten och Kajanaland.",
       "p2": "Renarna går fritt i skogarna och på fjällen. På vintern gräver de fram lav under snön, på sommaren äter de gräs och löv och på hösten svamp. På sommaren märks kalvarna, och på hösten samlas renarna ihop.",
@@ -265,7 +265,7 @@
     },
     "cloudberryDeep": {
       "kicker": "Hjortron",
-      "headline": "Bäret ingen kan odla.",
+      "headline": "Varför hjortron inte odlas",
       "imageAlt": "Burkar med färska hjortron till salu på Salutorget i Helsingfors under en handskriven skylt: färska hjortron från Lappland",
       "p1": "Hjortron heter <em>luomi</em> på nordsamiska. De växer på myrar i Finland, Sverige, Norge, Ryssland och Nordamerika. Bästa stället är en öppen myr där det finns vatten.",
       "p2": "Man har försökt odla hjortron, men det är svårt. Bara en del av plantorna ger bär, och frosten tar ofta blommorna. Därför plockas nästan alla hjortron i naturen.",
@@ -279,7 +279,7 @@
     },
     "fishDeep": {
       "kicker": "Insjöfisk",
-      "headline": "Varför pimpelfiske ger årets bästa fisk.",
+      "headline": "Fisk under isen",
       "imageAlt": "Rökt fisk med aioli på en grå stengodstallrik på ett solbelyst furubord på en terrass i Kuusamo",
       "p1": "I Lapplands sjöar finns <strong>sik (siika)</strong>, <strong>gädda (hauki)</strong>, <strong>abborre (ahven)</strong> samt <strong>öring och röding (taimen, nieriä)</strong>. Fråga restaurangen var dagens fisk kommer ifrån.",
       "p2": "Fisken är god även på vintern när vattnet är kallt. Kom ihåg att tillaga den ordentligt. Gädda, abborre och annan insjöfisk kan ha larver av binnikemask. Om du äter fisken rå eller gravad ska du först frysa den i minst ett dygn i −20 grader.",
@@ -303,7 +303,7 @@
     },
     "everymansRight": {
       "kicker": "Allemansrätten",
-      "headline": "Regelverket som gör allt detta möjligt.",
+      "headline": "Allemansrätten i korthet",
       "p1": "I Finland får alla gå i skogen och plocka bär, svamp och blommor. Det behövs inget tillstånd. I de flesta sjöar får du meta och pimpla. Det är också tillåtet att tälta en kort tid, men inte nära någons tomt.",
       "p2": "Du får inte göra upp eld på någon annans mark utan tillstånd. Mossa och lav får inte tas, och träd får inte skadas. Fridlysta växter får inte plockas.",
       "ctaPrimary": "Läs plockguiden",
@@ -311,7 +311,7 @@
     },
     "nextSteps": {
       "kicker": "Härnäst",
-      "headline": "Vart det här leder.",
+      "headline": "Gå vidare",
       "items": [
         {
           "title": "Laga mat",
@@ -383,7 +383,7 @@
     },
     "season": {
       "kicker": "Säsong",
-      "headline": "Fyra veckor av bärnsten.",
+      "headline": "Så mognar hjortronen",
       "lead": "När bären mognar beror på vädret. Fråga folk på orten hur långt bären har kommit.",
       "phases": [
         {
@@ -405,7 +405,7 @@
     },
     "rights": {
       "kicker": "Allemansrätten",
-      "headline": "Alla får plocka. Även du.",
+      "headline": "Vem får plocka hjortron",
       "p1": "I Finland får alla plocka hjortron utan tillstånd, även resenärer. Det kallas <em>jokaisenoikeus</em>, allemansrätten. Den gäller inte på tomter eller i vissa naturskyddsområden.",
       "p2": "Plocka bara mogna bär. Gå på spänger eller från tuva till tuva, för på en blöt myr kan man sjunka ner. Ta med en telefon och berätta för någon vart du går.",
       "ctaPrimary": "Läs reglerna",
@@ -413,7 +413,7 @@
     },
     "whyWild": {
       "kicker": "Odling",
-      "headline": "Därför kan ingen odla det.",
+      "headline": "Varför hjortron inte odlas",
       "imageAlt": "Vita hjortronblommor på en öppen myr i början av juni, det frostkänsliga skede som avgör skörden",
       "p1": "Hjortron har skilda hon- och hanplantor. Bara honplantan ger bär.",
       "p2": "Plantan växer långsamt och behöver en blöt och sur myr. En sådan är svår att skapa på en åker.",
@@ -422,7 +422,7 @@
     },
     "price": {
       "kicker": "Pris",
-      "headline": "Vad ett kilo kostar.",
+      "headline": "Vad hjortron kostar",
       "lead": "I oktober 2026 begärde säljare i Finland ungefär 20–25 € per kilo. På torget kan priset vara högre.",
       "facts": [
         {
@@ -442,7 +442,7 @@
     },
     "products": {
       "kicker": "Vad man gör av hjortron",
-      "headline": "Så sparar Lappland säsongen.",
+      "headline": "Så tar man vara på hjortron",
       "lead": "De flesta bären fryses in eller kokas till sylt.",
       "items": [
         {
@@ -459,7 +459,7 @@
     },
     "where": {
       "kicker": "Var du smakar det",
-      "headline": "Så möter du hjortron i Lappland.",
+      "headline": "Var man kan smaka hjortron",
       "lead": "Tre enkla sätt.",
       "ways": [
         {
@@ -483,7 +483,7 @@
     },
     "nextSteps": {
       "kicker": "Fortsätt här",
-      "headline": "Vart det här leder.",
+      "headline": "Gå vidare",
       "items": [
         {
           "title": "Plocka själv",
@@ -652,7 +652,7 @@
     },
     "nextSteps": {
       "kicker": "Fortsätt",
-      "headline": "Vart det här leder.",
+      "headline": "Gå vidare",
       "items": [
         {
           "title": "Plocka själv",
@@ -724,7 +724,7 @@
     },
     "season": {
       "kicker": "Säsong",
-      "headline": "Den långa, förlåtande säsongen.",
+      "headline": "Så mognar lingonen",
       "lead": "Lingonen mognar i slutet av augusti. Du kan plocka dem ända till oktober.",
       "phases": [
         {
@@ -746,7 +746,7 @@
     },
     "rights": {
       "kicker": "Allemansrätten",
-      "headline": "Plocka så mycket du orkar bära.",
+      "headline": "Vem får plocka lingon",
       "p1": "I Finland får alla plocka lingon utan tillstånd, även i någon annans skog. Det kallas <em>jokaisenoikeus</em>, allemansrätten.",
       "p2": "Gå inte in på tomter eller åkrar. Du kan också använda en bärplockare. Dra den försiktigt så att riset inte går av.",
       "ctaPrimary": "Läs reglerna",
@@ -754,7 +754,7 @@
     },
     "versus": {
       "kicker": "Lingon eller tranbär",
-      "headline": "Samma släkte, en annan myr.",
+      "headline": "Så skiljer sig lingon från tranbär",
       "p1": "Bären är släkt med varandra. Lingon växer i torra tallskogar och tranbär på blöta myrar.",
       "p2": "Lingon är små och fasta. Det finska tranbäret, <em>karpalo</em>, är större, mjukare och ännu surare. Tranbärsjuicen i butiken görs ofta på amerikanska tranbär.",
       "p3": "Tranbär kokas oftast med socker. Lingon kan du också äta råa om du krossar dem och tillsätter lite socker.",
@@ -762,7 +762,7 @@
     },
     "price": {
       "kicker": "Pris",
-      "headline": "Billigt per kilo, ovärderligt i burken.",
+      "headline": "Vad lingon kostar",
       "lead": "År 2025 fick plockarna 1,90 euro per kilo för lingon. För hjortron fick de 13,85 euro. Lingon var det vilda bär som såldes mest, 9,5 miljoner kilo.",
       "facts": [
         {
@@ -782,7 +782,7 @@
     },
     "products": {
       "kicker": "Vad man gör av lingon",
-      "headline": "Så äter Finland sina lingon.",
+      "headline": "Så äter man lingon",
       "lead": "Lingonen konserveras på hösten och äts på vintern.",
       "items": [
         {
@@ -804,7 +804,7 @@
     },
     "where": {
       "kicker": "Var du smakar det",
-      "headline": "Så möter du puolukka i Lappland.",
+      "headline": "Var man kan smaka lingon",
       "lead": "Lingon får du på nästan varje restaurang.",
       "ways": [
         {
@@ -828,7 +828,7 @@
     },
     "nextSteps": {
       "kicker": "Fortsätt",
-      "headline": "Vart det här leder.",
+      "headline": "Gå vidare",
       "items": [
         {
           "title": "Plocka själv",
@@ -907,7 +907,7 @@
     },
     "season": {
       "kicker": "Säsong",
-      "headline": "Augusti tillhör blåbäret.",
+      "headline": "Så mognar blåbären",
       "lead": "I södra Finland mognar blåbären i juli. I Lappland är augusti bäst.",
       "phases": [
         {
@@ -929,7 +929,7 @@
     },
     "rights": {
       "kicker": "Allemansrätten",
-      "headline": "Vem som helst får plocka. Ja, du också.",
+      "headline": "Vem får plocka blåbär",
       "p1": "I Finland får alla plocka blåbär utan tillstånd, även i någon annans skog. Det kallas <em>jokaisenoikeus</em>, allemansrätten.",
       "p2": "Gå inte in på tomter eller åkrar. Använd bärplockaren försiktigt så att riset inte går av.",
       "ctaPrimary": "Läs reglerna",
@@ -937,7 +937,7 @@
     },
     "versus": {
       "kicker": "Skogsblåbär eller odlat blåbär",
-      "headline": "Inte samma bär.",
+      "headline": "Så skiljer sig skogsblåbär från odlade blåbär",
       "p1": "I Finland kallas båda mustikka. De är släkt, men olika bär. Skogsblåbäret är <em>Vaccinium myrtillus</em> och det odlade blåbäret <em>Vaccinium corymbosum</em>.",
       "p2": "Skogsblåbär är små och mörka även inuti. Odlade blåbär är större och fastare, växer i klasar och är ljusa inuti.",
       "p3": "Därför är finsk blåbärspaj mörkblå. Om du vill baka den hemma utanför Finland, leta efter frysta skogsblåbär i butiken.",
@@ -946,7 +946,7 @@
     },
     "price": {
       "kicker": "Pris",
-      "headline": "Finlands kommersiellt viktigaste vilda bär.",
+      "headline": "Vad blåbär kostar",
       "lead": "År 2025 fick plockarna 2,39 euro per kilo för blåbär.",
       "facts": [
         {
@@ -966,7 +966,7 @@
     },
     "products": {
       "kicker": "Vad man gör av blåbär",
-      "headline": "Så äter Finland sina blåbär.",
+      "headline": "Så äter man blåbär",
       "lead": "I augusti äter man blåbären färska, annars från frysen.",
       "items": [
         {
@@ -987,7 +987,7 @@
     },
     "where": {
       "kicker": "Var du smakar det",
-      "headline": "Så möter du mustikka i Lappland.",
+      "headline": "Var man kan smaka blåbär",
       "lead": "I augusti finns det blåbär i skogen. Andra tider kan du beställa paj eller soppa.",
       "ways": [
         {
@@ -1011,7 +1011,7 @@
     },
     "nextSteps": {
       "kicker": "Fortsätt",
-      "headline": "Vart det här leder.",
+      "headline": "Gå vidare",
       "items": [
         {
           "title": "Plocka själv",
@@ -1083,7 +1083,7 @@
     },
     "season": {
       "kicker": "Säsong",
-      "headline": "Moget när kusten blir grå.",
+      "headline": "Så mognar havtorn",
       "lead": "Vild havtorn mognar i september och oktober.",
       "phases": [
         {
@@ -1105,7 +1105,7 @@
     },
     "rights": {
       "kicker": "Allemansrätten",
-      "headline": "Vilda buskar ja, trädgårdar nej.",
+      "headline": "Vem får plocka havtorn",
       "p1": "Vild havtorn får du plocka på stranden utan tillstånd. På tomter och i odlingar får du inte plocka.",
       "p2": "Bryt inte grenar. Det är förbjudet. Använd tjocka handskar, för taggarna är långa.",
       "ctaPrimary": "Läs reglerna",
@@ -1113,7 +1113,7 @@
     },
     "versus": {
       "kicker": "Plockning",
-      "headline": "Bäret som slår tillbaka.",
+      "headline": "Varför havtorn är svårt att plocka",
       "p1": "Bären sitter hårt fast på grenen och går lätt sönder. Mellan dem finns långa taggar.",
       "p2": "Odlarna klipper av grenarna och fryser dem. Frusna bär lossnar lätt. Därför säljs havtorn oftast som saft, puré och sylt.",
       "p3": "Bara honplantan ger bär. Därför är en del av buskarna på stranden tomma.",
@@ -1122,7 +1122,7 @@
     },
     "price": {
       "kicker": "C-vitamin",
-      "headline": "Därför kallar finländare det sin citrus.",
+      "headline": "Hur mycket C-vitamin havtorn innehåller",
       "lead": "Hundra gram bär innehåller ungefär 100–400 milligram. Mängden varierar mycket.",
       "facts": [
         {
@@ -1142,7 +1142,7 @@
     },
     "products": {
       "kicker": "Vad man gör av havtorn",
-      "headline": "Så använder Finland sitt suraste bär.",
+      "headline": "Så använder man havtorn",
       "lead": "Nästan all havtorn som säljs är odlad.",
       "items": [
         {
@@ -1163,7 +1163,7 @@
     },
     "where": {
       "kicker": "Var du smakar det",
-      "headline": "Så möter du tyrni i Finland.",
+      "headline": "Var man kan smaka havtorn",
       "lead": "Havtorn finns i butiker och på restauranger i hela Finland.",
       "ways": [
         {
@@ -1186,7 +1186,7 @@
     },
     "nextSteps": {
       "kicker": "Fortsätt",
-      "headline": "Vart det här leder.",
+      "headline": "Gå vidare",
       "items": [
         {
           "title": "Plocka själv",
@@ -1241,7 +1241,7 @@
     },
     "context": {
       "kicker": "Bakgrund",
-      "headline": "Varför recepten ser ut som de gör.",
+      "headline": "Så lagade man mat förr",
       "items": [
         {
           "title": "En gryta, en liten eld",
@@ -1400,7 +1400,7 @@
     ],
     "seasons": {
       "kicker": "Det samiska året",
-      "headline": "Åtta årstider, åtta skafferier.",
+      "headline": "Vad man äter under olika årstider",
       "p1": "Samerna delar in året i åtta delar efter vad renarna gör och vad som växer i naturen.",
       "p2": "Namnen är nordsamiska. Tiderna är ungefärliga, för varje år är olika.",
       "items": [
@@ -1456,7 +1456,7 @@
     },
     "revival": {
       "kicker": "Samisk mat i dag",
-      "headline": "Varför recepten kommer tillbaka.",
+      "headline": "Gamla rätter på restaurang",
       "p1": "Samisk mat har alltid lagats i hemmen. På restauranger var den länge svår att hitta.",
       "p2": "På 2000-talet började nordiska kockar använda örter, rökt fisk och fermenterade bär. I Lappland har samma råvaror använts länge.",
       "p3": "I Enare lagar Restaurant Aanaar mat av ren, fisk och örter från trakten. Organisationen Slow Food har tagit två samiska livsmedel under sitt beskydd. De är <em>suovas</em>, rökt renkött, och <em>gurpi</em>, rökt renfärs.",
@@ -1469,7 +1469,7 @@
     },
     "methods": {
       "kicker": "Innan spisen fanns",
-      "headline": "Fyra traditionella tillagningsmetoder.",
+      "headline": "Fyra gamla sätt att laga mat",
       "lead": "De används fortfarande hemma, på turer och på restauranger.",
       "items": [
         {
@@ -1491,14 +1491,14 @@
       ]
     },
     "ctaStrip": {
-      "headline": "Laga den hemma, eller låt någon lära dig på plats.",
+      "headline": "Laga själv eller gå en kurs",
       "tours": "Matturer",
       "ingredients": "Råvaror",
       "modern": "Ny mat från Lappland"
     },
     "faq": {
       "kicker": "Vanliga frågor",
-      "headline": "Tre frågor folk ställer om samisk mat.",
+      "headline": "Vanliga frågor om samisk mat",
       "items": [
         {
           "question": "Vad är samisk mat?",
@@ -1687,7 +1687,7 @@
     },
     "facts": {
       "kicker": "I siffror",
-      "headline": "Siffrorna bakom lohikeitto och älvarna.",
+      "headline": "Lohikeitto och laxälvarna i siffror",
       "lead": "Källan till varje siffra står på kortet.",
       "items": [
         {
@@ -1763,7 +1763,7 @@
     },
     "faq": {
       "kicker": "Vanliga frågor",
-      "headline": "Vanliga frågor om lohikeitto.",
+      "headline": "Vanliga frågor om lohikeitto",
       "items": [
         {
           "question": "Vad innehåller lohikeitto?",
@@ -1793,7 +1793,7 @@
     },
     "nextSteps": {
       "kicker": "Fortsätt",
-      "headline": "Vart det här leder.",
+      "headline": "Gå vidare",
       "items": [
         {
           "title": "Fler recept",
@@ -1881,7 +1881,7 @@
             "Sänk värmen och lägg på lock. Låt puttra tills köttet är mört. Stek blir klar på 10–30 minuter, bog tar längre tid. Tillsätt vatten om pannan blir torr.",
             "Smaka av, peppra om du vill och servera på potatismos med lingon och saltgurka."
           ],
-          "tip": "Renfett ger mer smak än smör. Använd bara lite kryddor. Renskötaren Hannu Lahtela från Salla säger det så här. ”Ren ska smaka ren.”",
+          "tip": "Renfett ger mer smak än smör. Använd bara lite kryddor.",
           "imageAlt": "En tallrik poronkäristys: tunt skivad ren på potatismos med lingon och saltgurka"
         },
         {
@@ -2035,7 +2035,7 @@
     },
     "faq": {
       "kicker": "Vanliga frågor",
-      "headline": "Vanliga frågor om poronkäristys.",
+      "headline": "Vanliga frågor om poronkäristys",
       "items": [
         {
           "question": "Hur länge ska poronkäristys puttra?",
@@ -2065,7 +2065,7 @@
     },
     "nextSteps": {
       "kicker": "Fortsätt",
-      "headline": "Vart det här leder.",
+      "headline": "Gå vidare",
       "items": [
         {
           "title": "Läs om lingon",
@@ -2293,7 +2293,7 @@
     },
     "where": {
       "kicker": "Var du hittar den",
-      "headline": "Så får du tag på leipäjuusto.",
+      "headline": "Var du får tag på leipäjuusto",
       "lead": "Den säljs i mataffärer i hela Finland.",
       "items": [
         {
@@ -2317,7 +2317,7 @@
     },
     "faq": {
       "kicker": "Vanliga frågor",
-      "headline": "Vanliga frågor om leipäjuusto.",
+      "headline": "Vanliga frågor om leipäjuusto",
       "items": [
         {
           "question": "Varför gnisslar leipäjuusto?",
@@ -2347,7 +2347,7 @@
     },
     "nextSteps": {
       "kicker": "Fortsätt",
-      "headline": "Vart det här leder.",
+      "headline": "Gå vidare",
       "items": [
         {
           "title": "Läs om hjortron",
@@ -2401,7 +2401,7 @@
       ]
     },
     "dishesKicker": "Exempel",
-    "dishesHeadline": "Moderna Lappland på tallriken.",
+    "dishesHeadline": "Fyra moderna rätter",
     "dishLabels": {
       "technique": "Metod",
       "from": "Traditionell rätt",
@@ -2465,7 +2465,7 @@
       ]
     },
     "stayNear": {
-      "headline": "Bo nära köken.",
+      "headline": "Bo nära restaurangerna",
       "lead": "Det finns bra restauranger i Rovaniemi, Enare, Levi och Saariselkä. Välj ett hotell på gångavstånd från restaurangerna.",
       "ctaPrimary": "Hotell i Rovaniemi",
       "ctaSecondary": "Se matturerna"
@@ -2597,7 +2597,7 @@
     },
     "calendar": {
       "kicker": "Kalender",
-      "headline": "Månad för månad, vad som finns i skogen.",
+      "headline": "Vad skogen ger varje månad",
       "lead": "I Lappland kan man plocka från maj till oktober. Vädret ändrar tiderna varje år.",
       "items": [
         {
@@ -2659,7 +2659,7 @@
       "closing": "Om du går försiktigt, städar efter dig och håller dig borta från tomter är du välkommen i skogen."
     },
     "guideCta": {
-      "headline": "En eftermiddag med en guide sparar en hel säsong av gissningar.",
+      "headline": "Följ med en guide till skogen",
       "lead": "En guide visar vad som går att äta och vad som inte går att äta. Se pris och program på bokningssidan.",
       "cta": "Se guidade turer"
     }
@@ -2727,7 +2727,7 @@
           "Guidning på engelska"
         ],
         "location": "Rovaniemi",
-        "season": "Se boknings­kalendern",
+        "season": "se datum",
         "duration": "3,5 timmar"
       },
       {
@@ -2844,7 +2844,7 @@
     },
     "lapland": {
       "kicker": "I Lappland",
-      "headline": "Där man äter bäst i Lappland.",
+      "headline": "Tre restauranger i Lappland",
       "lead": "De här restaurangerna har ingen Michelinstjärna. De lagar mat på lokala råvaror. Vi kontrollerade öppettiderna på restaurangernas sajter den 25 december 2026. Betygen kommer från Googles användare.",
       "labels": {
         "rating": "Google-betyg",
@@ -2933,12 +2933,12 @@
       "h1": "Om LaplandFood"
     },
     "why": {
-      "headline": "Varför den här sajten finns.",
+      "headline": "Varför vi gör den här sajten",
       "p1": "Vi skriver kort och tydligt. Vi anger namnen på råvaror och restauranger och visar våra källor.",
       "p3": "<strong>När du har läst några sidor vet du vad du bör smaka i Lappland och var.</strong>"
     },
     "cover": {
-      "headline": "Vad vi tar upp.",
+      "headline": "Vad vi skriver om",
       "lead": "Sex guider. Du kan läsa dem i vilken ordning du vill.",
       "items": [
         {
@@ -3001,7 +3001,7 @@
     },
     "network": {
       "kicker": "Nätverket",
-      "headline": "Var du hittar det som den här sajten inte tar upp.",
+      "headline": "Våra andra sajter",
       "lead": "Här skriver vi om mat. Restauranger, barer och nattklubbar har egna sajter.",
       "diningBody": "Restauranger, öppettider och länkar till bordsbokning.",
       "barsBody": "Barer, bryggerier, isbarer och pubar.",

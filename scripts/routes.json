@@ -4,8 +4,21 @@
     "jsonKey": "home",
     "ogImage": "/og/home.jpg",
     "ogCard": {
-      "hero": "/images/hero-home-porot-suomu-1920.jpg",
-      "line": "What Finland's North eats"
+      "hero": "/images/card-recipes.jpg",
+      "line": "Finnish food from Lapland",
+      "lineFi": "Suomalainen ruoka Lapissa",
+      "lines": {
+        "sv": "Finsk mat från Lappland\nSå äter man i norra Finland",
+        "de": "Finnisches Essen aus Lappland",
+        "fr": "Cuisine finlandaise de Laponie\nPlats typiques du Grand Nord",
+        "it": "Piatti tipici finlandesi\nLa cucina della Lapponia",
+        "nl": "Fins eten uit Lapland",
+        "es": "Comida finlandesa de Laponia\nPlatos típicos del norte",
+        "pt-BR": "Comida finlandesa da Lapônia\nPratos típicos do extremo norte",
+        "ja": "フィンランドの食べ物と料理\nラップランドの食文化",
+        "ko": "핀란드 음식과 전통음식\n라플란드의 식문화",
+        "zh-CN": "芬兰美食与拉普兰传统食物"
+      }
     }
   },
   {
@@ -14,7 +27,20 @@
     "ogImage": "/og/local-ingredients.jpg",
     "ogCard": {
       "hero": "/images/hero-ingredients-sienikeitto-1920.jpg",
-      "line": "Reindeer, berries, fish, wild herbs"
+      "line": "Lapland ingredients",
+      "lineFi": "Lapin raaka-aineet\nPoro, marjat ja kala",
+      "lines": {
+        "sv": "Lapplands råvaror\nRen, bär och fisk",
+        "de": "Lapplands Zutaten\nRentier, Beeren, Fisch",
+        "fr": "Produits de Laponie\nRenne, baies, poisson",
+        "it": "Ingredienti della Lapponia\nRenna, bacche, pesce",
+        "nl": "Ingrediënten van Lapland\nRendier, bessen, vis",
+        "es": "Ingredientes de Laponia\nReno, bayas, pescado",
+        "pt-BR": "Ingredientes da Lapônia\nRena, frutas, peixe",
+        "ja": "ラップランドの食材\nトナカイ・ベリー・魚",
+        "ko": "라플란드 식재료\n순록, 베리, 생선",
+        "zh-CN": "拉普兰食材\n驯鹿、浆果与鱼"
+      }
     }
   },
   {
@@ -37,7 +63,20 @@
     "ogImage": "/og/cloudberry.jpg",
     "ogCard": {
       "hero": "/images/hero-cloudberry-ruukel-1920.jpg",
-      "line": "The amber berry nobody can farm"
+      "line": "Cloudberry, the wild berry nobody can farm",
+      "lineFi": "Hilla eli lakka\nMarja, jota ei voi viljellä",
+      "lines": {
+        "sv": "Hjortron. Bäret som ingen kan odla",
+        "de": "Moltebeeren aus Lappland",
+        "fr": "Plaquebière (mûre arctique)\nLa baie que nul ne cultive",
+        "it": "Camemoro (mora artica)\nLa bacca che nessuno coltiva",
+        "nl": "Kruipbraam\nDe bes die niemand kan kweken",
+        "es": "Mora ártica\nLa baya que nadie puede cultivar",
+        "pt-BR": "Amora ártica\nA fruta que ninguém cultiva",
+        "ja": "クラウドベリーとは\n味、旬、栽培できない北極の実",
+        "ko": "클라우드베리\n아무도 재배하지 못하는 열매",
+        "zh-CN": "云莓，无人能种植的北极浆果"
+      }
     }
   },
   {
@@ -59,8 +98,21 @@
     ],
     "ogImage": "/og/berries.jpg",
     "ogCard": {
-      "hero": "/images/ingredient-berries.jpg",
-      "line": "Four wild berries, one short summer"
+      "hero": "/images/ingredient-cloudberries.jpg",
+      "line": "Finnish berries",
+      "lineFi": "Suomen marjat\nHilla, mustikka, puolukka ja tyrni",
+      "lines": {
+        "sv": "Finska bär\nHjortron, blåbär, lingon och havtorn",
+        "de": "Finnische Beeren\nMoltebeere, Heidelbeere, Preiselbeere",
+        "fr": "Baies finlandaises\nMûre arctique, myrtille et airelle",
+        "it": "Bacche finlandesi\nMora artica, mirtilli e olivello spinoso",
+        "nl": "Finse bessen",
+        "es": "Bayas de Finlandia\nMora ártica, arándanos y espino amarillo",
+        "pt-BR": "Frutas silvestres da Finlândia\nGuia das quatro principais",
+        "ja": "フィンランドのベリー\nクラウドベリー、ビルベリーほか",
+        "ko": "핀란드의 베리\n클라우드베리, 빌베리, 링곤베리, 씨벅톤",
+        "zh-CN": "芬兰浆果，云莓、野生蓝莓、越橘、沙棘"
+      }
     }
   },
   {
@@ -82,8 +134,21 @@
     ],
     "ogImage": "/og/lingonberry.jpg",
     "ogCard": {
-      "hero": "/images/hero-lingonberry-kemijarvi.webp",
-      "line": "The berry that preserves itself"
+      "hero": "/images/hero-lingonberry-kemijarvi.jpg",
+      "line": "Lingonberry\nFinland's Everyday Wild Berry",
+      "lineFi": "Puolukka. Suomen arkinen villimarja",
+      "lines": {
+        "sv": "Lingon. Finlands vilda vardagsbär",
+        "de": "Preiselbeere\nFinnlands Alltagsbeere aus dem Wald",
+        "fr": "Airelle rouge\nLa baie sauvage du quotidien finlandais",
+        "it": "Mirtillo rosso\nLa bacca selvatica quotidiana in Finlandia",
+        "nl": "Vossenbes\nDe alledaagse wilde bes van Finland",
+        "es": "Arándano rojo\nLa baya silvestre cotidiana de Finlandia",
+        "pt-BR": "Lingonberry\nA fruta silvestre do dia a dia na Finlândia",
+        "ja": "リンゴンベリー\nフィンランドで身近な野生のベリー",
+        "ko": "링곤베리, 핀란드의 일상적인 야생 베리",
+        "zh-CN": "越橘，芬兰的日常野生浆果"
+      }
     }
   },
   {
@@ -106,7 +171,20 @@
     "ogImage": "/og/bilberry.jpg",
     "ogCard": {
       "hero": "/images/hero-bilberry-salla-1920.jpg",
-      "line": "Purple all the way through"
+      "line": "Bilberry. Finland's wild blueberry",
+      "lineFi": "Mustikka. Suomen villi metsämarja",
+      "lines": {
+        "sv": "Blåbär. Finlands vilda blåbär",
+        "de": "Heidelbeere\nFinnlands wilde Blaubeere",
+        "fr": "Myrtille sauvage\nLa myrtille des forêts de Finlande",
+        "it": "Mirtillo nero\nIl mirtillo selvatico della Finlandia",
+        "nl": "Blauwe bosbes\nDe wilde blauwe bes van Finland",
+        "es": "Arándano silvestre\nEl arándano de los bosques de Finlandia",
+        "pt-BR": "Mirtilo silvestre\nO mirtilo das florestas da Finlândia",
+        "ja": "ビルベリー\nフィンランドの野生ブルーベリー",
+        "ko": "빌베리, 핀란드의 야생 블루베리",
+        "zh-CN": "野生蓝莓，芬兰森林里的蓝莓"
+      }
     }
   },
   {
@@ -128,8 +206,21 @@
     ],
     "ogImage": "/og/sea-buckthorn.jpg",
     "ogCard": {
-      "hero": "/images/sea-buckthorn-branch.jpg",
-      "line": "Sour orange berries from the coast"
+      "hero": "/images/sea-buckthorn-oulu-1200.jpg",
+      "line": "Sea buckthorn",
+      "lineFi": "Tyrni. Suomen happamin marja",
+      "lines": {
+        "sv": "Havtorn. Finlands suraste bär",
+        "de": "Sanddorn. Finnlands sauerste Beere",
+        "fr": "Argousier\nLa baie la plus acide de Finlande",
+        "it": "Olivello spinoso\nLa bacca più acida della Finlandia",
+        "nl": "Duindoorn\nDe zuurste bes van Finland",
+        "es": "Espino amarillo\nLa baya más ácida de Finlandia",
+        "pt-BR": "Espinheiro-marítimo\nA fruta mais ácida da Finlândia",
+        "ja": "シーバックソーン\nフィンランドで最も酸っぱいベリー",
+        "ko": "씨벅톤, 핀란드에서 가장 신 베리",
+        "zh-CN": "沙棘，芬兰最酸的浆果"
+      }
     }
   },
   {
@@ -138,7 +229,20 @@
     "ogImage": "/og/traditional-recipes.jpg",
     "ogCard": {
       "hero": "/images/recipe-bidos.jpg",
-      "line": "Sámi dishes, written out properly"
+      "line": "Sámi food and traditional Lapland recipes",
+      "lineFi": "Saamelainen ruoka ja Lapin perinnereseptit",
+      "lines": {
+        "sv": "Samisk mat och traditionella Lapplandsrecept",
+        "de": "Samische Küche\nTraditionelle Lappland-Rezepte",
+        "fr": "Cuisine sâme\nRecettes traditionnelles de Laponie",
+        "it": "Cucina sami\nRicette tradizionali della Lapponia",
+        "nl": "Sami-eten\nTraditionele Laplandse recepten",
+        "es": "Comida sami\nRecetas tradicionales de Laponia",
+        "pt-BR": "Comida sámi\nReceitas tradicionais da Lapônia",
+        "ja": "サーミ料理とラップランドの伝統レシピ",
+        "ko": "사미 음식과 라플란드 전통 레시피",
+        "zh-CN": "萨米美食与拉普兰传统食谱"
+      }
     }
   },
   {
@@ -161,7 +265,20 @@
     "ogImage": "/og/lohikeitto.jpg",
     "ogCard": {
       "hero": "/images/hero-lohikeitto-1920.webp",
-      "line": "Salmon soup, the Finnish way"
+      "line": "Lohikeitto (Finnish salmon soup)",
+      "lineFi": "Lohikeitto\nKermainen ohje, kirkas versio ja kalaliemi",
+      "lines": {
+        "sv": "Finsk laxsoppa (lohikeitto)\nRecept och var du äter den",
+        "de": "Finnische Lachssuppe (Lohikeitto)\nRezept und Lokale",
+        "fr": "Soupe de saumon finlandaise (lohikeitto)\nRecette et adresses",
+        "it": "Zuppa di salmone finlandese (lohikeitto)\nRicetta e ristoranti",
+        "nl": "Finse zalmsoep (lohikeitto)\nRecept en adressen in Lapland",
+        "es": "Sopa de salmón finlandesa (lohikeitto)\nReceta y dónde comerla",
+        "pt-BR": "Sopa de salmão finlandesa (lohikeitto)\nReceita e onde comer",
+        "ja": "ロヒケイット\nフィンランドのサーモンスープのレシピと店",
+        "ko": "핀란드 연어 수프 로히케이토\n레시피와 라플란드에서 먹을 곳",
+        "zh-CN": "芬兰三文鱼汤（Lohikeitto）\n做法与拉普兰哪里吃"
+      }
     }
   },
   {
@@ -184,7 +301,20 @@
     "ogImage": "/og/poronkaristys.jpg",
     "ogCard": {
       "hero": "/images/hero-poronkaristys-koti-1920.jpg",
-      "line": "Reindeer, shaved thin, cooked slow"
+      "line": "Poronkäristys (sautéed reindeer)",
+      "lineFi": "Poronkäristys uunissa ja pannulla\nPerinteinen ohje",
+      "lines": {
+        "sv": "Renskav på finskt vis\nRecept på poronkäristys, även i ugn",
+        "de": "Poronkäristys\nRezept für Rentiergeschnetzeltes aus Lappland",
+        "fr": "Poronkäristys\nL'émincé de renne de Laponie. La recette",
+        "it": "Poronkäristys\nCarne di renna della Lapponia. La ricetta",
+        "nl": "Poronkäristys\nRecept voor gebakken rendiervlees uit Lapland",
+        "es": "Poronkäristys\nCarne de reno salteada, receta de Laponia",
+        "pt-BR": "Poronkäristys\nCarne de rena salteada, receita e onde comer",
+        "ja": "ポロンカリストゥス\nトナカイ肉のソテー、レシピと店",
+        "ko": "순록고기 요리 포론캐리스튀스\n레시피와 라플란드에서 먹을 곳",
+        "zh-CN": "芬兰炒驯鹿肉 Poronkäristys\n做法与拉普兰哪里吃"
+      }
     }
   },
   {
@@ -206,8 +336,21 @@
     ],
     "ogImage": "/og/leipajuusto.jpg",
     "ogCard": {
-      "hero": "/images/hero-leipajuusto-ristijarvi-1920.jpg",
-      "line": "The Finnish cheese that squeaks"
+      "hero": "/images/hero-leipajuusto-cloudberry.webp",
+      "line": "Leipäjuusto\nFinnish Squeaky Cheese, How to Eat and Make It",
+      "lineFi": "Leipäjuusto\nUunissa, salaatissa ja itse tehtynä",
+      "lines": {
+        "sv": "Leipäjuusto\nFinsk brödost. Recept och varför den gnisslar",
+        "de": "Leipäjuusto (Brotkäse)\nRezepte und warum er quietscht",
+        "fr": "Leipäjuusto\nLe fromage pain finlandais qui couine",
+        "it": "Leipäjuusto\nIl formaggio finlandese che cigola",
+        "nl": "Leipäjuusto\nDe Finse broodkaas die piept, met recepten",
+        "es": "Leipäjuusto\nEl queso finlandés que chirría. Cuatro recetas",
+        "pt-BR": "Leipäjuusto\nReceitas do queijo finlandês que range",
+        "ja": "レイパユースト\nフィンランドの焼きチーズ、食べ方と作り方",
+        "ko": "레이파유스토\n뽀드득 소리 나는 핀란드 치즈 먹는 법",
+        "zh-CN": "芬兰面包奶酪 Leipäjuusto\n做法、吃法与由来"
+      }
     }
   },
   {
@@ -216,7 +359,20 @@
     "ogImage": "/og/modern-lapland.jpg",
     "ogCard": {
       "hero": "/images/hero-modern-kieppi-1920.jpg",
-      "line": "New Nordic, cooked above the Circle"
+      "line": "Modern Lapland cuisine and New Nordic cooking",
+      "lineFi": "Lapin moderni keittiö ja New Nordic",
+      "lines": {
+        "sv": "Lapplands moderna kök och New Nordic",
+        "de": "Lapplands moderne Küche und New Nordic",
+        "fr": "Cuisine moderne de Laponie et New Nordic",
+        "it": "Cucina moderna della Lapponia e New Nordic",
+        "nl": "Moderne Laplandse keuken en New Nordic",
+        "es": "Cocina moderna de Laponia y New Nordic",
+        "pt-BR": "Cozinha moderna da Lapônia e New Nordic",
+        "ja": "モダン・ラップランド料理とニューノルディック",
+        "ko": "모던 라플란드 요리와 뉴 노르딕",
+        "zh-CN": "现代拉普兰料理与新北欧烹饪"
+      }
     }
   },
   {
@@ -224,8 +380,21 @@
     "jsonKey": "foragingGuide",
     "ogImage": "/og/foraging-guide.jpg",
     "ogCard": {
-      "hero": "/images/card-foraging.jpg",
-      "line": "What to pick, and when it is legal"
+      "hero": "/images/forage-mushrooms.jpg",
+      "line": "Foraging in Finland\nA Lapland Guide to Berries and Mushrooms",
+      "lineFi": "Lapin keräilyopas\nMarjat ja sienet",
+      "lines": {
+        "sv": "Plocka bär och svamp i Lappland",
+        "de": "Beeren und Pilze sammeln in Lappland",
+        "fr": "Cueillette en Laponie\nBaies et champignons",
+        "it": "Raccolta di bacche e funghi in Lapponia",
+        "nl": "Bessen plukken in Finland\nBessen en paddenstoelen in Lapland",
+        "es": "Recolección de bayas y setas en Laponia",
+        "pt-BR": "Colheita de frutas silvestres e cogumelos na Lapônia",
+        "ja": "ラップランド採集ガイド\nベリーとキノコ",
+        "ko": "라플란드 채집 가이드\n베리와 버섯",
+        "zh-CN": "拉普兰采集指南\n浆果与蘑菇"
+      }
     }
   },
   {
@@ -233,8 +402,21 @@
     "jsonKey": "foodTours",
     "ogImage": "/og/food-tours.jpg",
     "ogCard": {
-      "hero": "/images/hero-tours-muikut-1920.jpg",
-      "line": "Food experiences worth booking"
+      "hero": "/images/tour-reindeer-inari.jpg",
+      "line": "Lapland food tours and dining experiences",
+      "lineFi": "Lapin ruokaretket ja ruokaelämykset",
+      "lines": {
+        "sv": "Matupplevelser och matturer i Lappland",
+        "de": "Kulinarische Touren in Lappland",
+        "fr": "Tours gastronomiques en Laponie",
+        "it": "Tour gastronomici in Lapponia",
+        "nl": "Foodtours en eetbelevingen in Lapland",
+        "es": "Tours gastronómicos en Laponia",
+        "pt-BR": "Tours gastronômicos na Lapônia",
+        "ja": "ラップランドのフードツアーと食体験",
+        "ko": "라플란드 푸드 투어와 미식 체험",
+        "zh-CN": "拉普兰美食之旅与烹饪体验"
+      }
     }
   },
   {
@@ -243,7 +425,20 @@
     "ogImage": "/og/michelin-dining.jpg",
     "ogCard": {
       "hero": "/images/hero-michelin-kuusamo-1920.jpg",
-      "line": "Where Lapland eats best"
+      "line": "Michelin star restaurants in Finland",
+      "lineFi": "Michelin-ravintolat Suomessa",
+      "lines": {
+        "sv": "Michelinrestauranger i Finland",
+        "de": "Michelin-Restaurants in Finnland",
+        "fr": "Restaurants Michelin en Finlande",
+        "it": "Ristoranti Michelin in Finlandia",
+        "nl": "Michelinrestaurants in Finland",
+        "es": "Restaurantes Michelin en Finlandia",
+        "pt-BR": "Restaurantes Michelin na Finlândia",
+        "ja": "フィンランドのミシュラン店",
+        "ko": "핀란드 미슐랭 레스토랑",
+        "zh-CN": "芬兰米其林餐厅"
+      }
     }
   },
   {
@@ -252,7 +447,20 @@
     "ogImage": "/og/about.jpg",
     "ogCard": {
       "hero": "/images/hero-about-leivinuuni-1920.jpg",
-      "line": "How this site chooses what to say"
+      "line": "About LaplandFood",
+      "lineFi": "Tietoa LaplandFoodista",
+      "lines": {
+        "sv": "Om LaplandFood",
+        "de": "Über LaplandFood",
+        "fr": "À propos de LaplandFood",
+        "it": "Chi è LaplandFood",
+        "nl": "Over LaplandFood",
+        "es": "Sobre LaplandFood",
+        "pt-BR": "Sobre o LaplandFood",
+        "ja": "LaplandFood について",
+        "ko": "LaplandFood 소개",
+        "zh-CN": "关于 LaplandFood"
+      }
     }
   },
   {
@@ -261,7 +469,25 @@
     "fallbackTitle": "Privacy Policy",
     "harvestFiles": [
       "src/shared/Legal/PrivacyContent.tsx"
-    ]
+    ],
+    "ogImage": "/og/privacy.jpg",
+    "ogCard": {
+      "hero": "/images/lohikeitto-tenojoki-1600.jpg",
+      "line": "Privacy policy",
+      "lineFi": "Tietosuojaseloste",
+      "lines": {
+        "sv": "Integritetspolicy",
+        "de": "Datenschutzerklärung",
+        "fr": "Politique de confidentialité",
+        "it": "Informativa sulla privacy",
+        "nl": "Privacybeleid",
+        "es": "Política de privacidad",
+        "pt-BR": "Política de Privacidade",
+        "ja": "プライバシーポリシー",
+        "ko": "개인정보처리방침",
+        "zh-CN": "隐私政策"
+      }
+    }
   },
   {
     "path": "/terms",
@@ -269,7 +495,25 @@
     "fallbackTitle": "Terms of Use",
     "harvestFiles": [
       "src/shared/Legal/TermsContent.tsx"
-    ]
+    ],
+    "ogImage": "/og/terms.jpg",
+    "ogCard": {
+      "hero": "/images/forage-campfire.jpg",
+      "line": "Terms of use",
+      "lineFi": "Käyttöehdot",
+      "lines": {
+        "sv": "Användarvillkor",
+        "de": "Nutzungsbedingungen",
+        "fr": "Conditions d'utilisation",
+        "it": "Termini di utilizzo",
+        "nl": "Gebruiksvoorwaarden",
+        "es": "Condiciones de uso",
+        "pt-BR": "Termos de Uso",
+        "ja": "利用規約",
+        "ko": "이용 약관",
+        "zh-CN": "使用条款"
+      }
+    }
   },
   {
     "path": "/cookie-policy",
@@ -277,6 +521,24 @@
     "fallbackTitle": "Cookie Policy",
     "harvestFiles": [
       "src/shared/Legal/CookieContent.tsx"
-    ]
+    ],
+    "ogImage": "/og/cookie-policy.jpg",
+    "ogCard": {
+      "hero": "/images/hero-home-porot-suomu-1920.jpg",
+      "line": "Cookie policy",
+      "lineFi": "Evästekäytäntö",
+      "lines": {
+        "sv": "Cookiepolicy",
+        "de": "Cookie-Richtlinie",
+        "fr": "Politique de cookies",
+        "it": "Politica dei cookie",
+        "nl": "Cookiebeleid",
+        "es": "Política de cookies y consentimiento",
+        "pt-BR": "Política de Cookies",
+        "ja": "Cookie ポリシー",
+        "ko": "쿠키 정책",
+        "zh-CN": "Cookie 政策"
+      }
+    }
   }
 ]

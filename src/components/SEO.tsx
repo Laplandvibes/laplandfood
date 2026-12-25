@@ -56,7 +56,7 @@ function localizeUrls(node: unknown, locale: Locale, key = ''): unknown {
   if (typeof node === 'string') {
     const m = INTERNAL_URL.exec(node);
     // Näkymätön tavuviiva kuuluu vain sivun tekstiin, ei hakukoneen tietoihin.
-    if (!m) return node.replace(/\u00ad/g, '');
+    if (!m) return node.replace(/[\u00ad\u2060]/g, '');
     const path = m[1] || '/';
     if (path === '/' && key !== 'item') return `${BASE}/`;
     return `${BASE}${localisedPath(path, locale)}`.replace(/\/?$/, '/');
@@ -84,8 +84,8 @@ export default function SEO({
   const { t } = useTranslation('pages');
   const { locale } = useLocale();
 
-  const resolvedTitle = titleKey ? t(titleKey) : (title ?? '');
-  const resolvedDesc = descriptionKey ? t(descriptionKey) : (description ?? '');
+  const resolvedTitle = titleKey ? t(titleKey, { postProcess: [] }) : (title ?? '');
+  const resolvedDesc = descriptionKey ? t(descriptionKey, { postProcess: [] }) : (description ?? '');
 
   // 🔴 Sanamerkkipääte " | LaplandFood" POISTETTU 22.9.2026. Vesa: *"miksi tämän
   // pitäisi olla siellä otsikossa, mitä se auttaa? minun mielestä turhaa toistoa

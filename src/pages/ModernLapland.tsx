@@ -20,7 +20,8 @@ const ANNOSKUVAT: readonly { kuva: KuvaNimi; alt?: string; teksti?: string }[] =
   { kuva: 'dish-lingonberry-daniel-berlin', alt: 'modernLapland.imageAlts.berries' },
   { kuva: 'dish-reindeer-tromso', alt: 'modernLapland.imageAlts.reindeer' },
 ];
-const TAPOJEN_KUVAT: readonly KuvaNimi[] = ['tech-lacto', 'tech-sous-vide', 'tech-cold-curing', 'tech-foraged-garnish', 'tech-whole-ingredient-saariselka'];
+/** Viimeisessä on keitto, koska teksti kertoo liemestä, joka keitetään luista ja kalan päistä. */
+const TAPOJEN_KUVAT: readonly KuvaNimi[] = ['tech-lacto', 'tech-sous-vide', 'tech-cold-curing', 'tech-foraged-garnish', 'recipe-fish-soup'];
 
 export default function ModernLapland() {
   const { t } = useTranslation('pages');
@@ -73,7 +74,7 @@ export default function ModernLapland() {
           <div className="ev-kortit ev-kortit--3">
             {tavat.map((x, i) => (
               <article key={x.title} id={`technique-${i}`} className="ev-kortti">
-                <div className="ev-kortti-kuva"><Kuva nimi={TAPOJEN_KUVAT[i]} alt={x.title} sizes="(min-width: 1024px) 478px, (min-width: 640px) 48vw, 100vw" /></div>
+                <div className="ev-kortti-kuva"><Kuva nimi={TAPOJEN_KUVAT[i]} alt={i === 4 ? t('lohikeitto.recipes.items.0.imageAlt') : x.title} sizes="(min-width: 1024px) 478px, (min-width: 640px) 48vw, 100vw" /></div>
                 <div className="ev-kortti-sisus"><h3>{x.title}</h3><p>{x.body}</p></div>
               </article>
             ))}

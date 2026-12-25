@@ -434,6 +434,8 @@ main.lv-light .ev-osio[id] { scroll-margin-top: 72px; }
   .fd-resepti-ylos { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
   .fd-resepti-ylos > .fd-resepti-kuva { order: 2; aspect-ratio: auto; min-height: 380px; }
   .fd-resepti-ylos > .fd-resepti-alku { align-self: center; padding: 40px 46px; }
+  .fd-resepti-ylos--teksti { grid-template-columns: minmax(0, 1fr); }
+  .fd-resepti-ylos--teksti .fd-resepti-tiedot { max-width: 640px; }
   .fd-resepti-alku h3 { font-size: 40px; }
   .fd-resepti-alku > p { font-size: 18.5px; }
   .fd-resepti-osat { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 60px; padding: 34px 46px 42px; border-top: 1px solid #DBE6F2; }

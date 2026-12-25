@@ -24,7 +24,7 @@
   },
   "sisters": {
     "kicker": "Read also",
-    "headline": "Eat, drink, stay out late.",
+    "headline": "Restaurants, bars and nightlife",
     "subhead": "These guides list restaurants, bars and nightclubs.",
     "visitLabel": "Visit",
     "items": [
@@ -50,7 +50,7 @@
     "description": "Reindeer, cloudberries, Arctic char and the Sámi table. A field guide to Finnish Lapland’s food culture, from foraging forests to Michelin rooms.",
     "intro": {
       "kicker": "About this site",
-      "headline": "Finnish food, explained.",
+      "headline": "What you will find here",
       "p1": "We explain what people eat in Lapland and why. You find ingredients, recipes, restaurants and advice on picking berries and mushrooms.",
       "p2Prefix": "To",
       "p2Em": "book a table",
@@ -102,7 +102,7 @@
       }
     ],
     "cultureKicker": "Background",
-    "cultureHeadline": "Four things that make Finnish food Finnish.",
+    "cultureHeadline": "Four things to know about Finnish food",
     "cultureLead": "These help you understand why the food is the way it is.",
     "culture": [
       {
@@ -128,13 +128,13 @@
     ],
     "summer": {
       "kicker": "In summer",
-      "headline": "The midnight-sun food window.",
+      "headline": "What to taste in summer",
       "lead": "Early summer brings new herbs and lake fish. Cloudberries ripen from mid-July, followed by bilberries.",
       "cta": "See what is fresh →"
     },
     "faq": {
       "eyebrow": "Good to know",
-      "headline": "The questions everyone asks first.",
+      "headline": "Frequently asked questions",
       "lead": "Short answers and a link to the guide.",
       "stillPrefix": "Did you not find an answer? Write to ",
       "stillSuffix": ".",
@@ -245,7 +245,7 @@
     },
     "reindeerDeep": {
       "kicker": "Reindeer",
-      "headline": "How a reindeer ends up on a Lapland plate.",
+      "headline": "Where reindeer meat comes from",
       "imageAlt": "A collared reindeer resting on gravel near Ylläs, antlers still in velvet, a grassy slope behind",
       "p1": "Finland has about 180,000 reindeer and about 4,200 owners. The reindeer are looked after in 54 herding districts, called <em>paliskunta</em>. They are in Lapland and the northern parts of Ostrobothnia and Kainuu.",
       "p2": "Reindeer roam free in forests and on fells. In winter they dig for lichen under the snow, in summer they eat grass and leaves, and in autumn mushrooms. Calves are marked in summer, and the reindeer are gathered in autumn.",
@@ -265,7 +265,7 @@
     },
     "cloudberryDeep": {
       "kicker": "Cloudberry",
-      "headline": "The berry nobody can farm.",
+      "headline": "Why cloudberries are not farmed",
       "imageAlt": "Tubs of fresh cloudberries for sale at Helsinki market square under a hand-written sign: fresh Lapland cloudberries",
       "p1": "Cloudberry is <em>hilla</em> in Finnish and <em>luomi</em> in Northern Sámi. It grows on bogs in Finland, Sweden, Norway, Russia and North America. The best place is an open, wet bog.",
       "p2": "People have tried to farm cloudberries, but it is hard. Only some plants bear fruit, and frost often kills the flowers. So almost all cloudberries are picked in the wild.",
@@ -279,7 +279,7 @@
     },
     "fishDeep": {
       "kicker": "Lake fish",
-      "headline": "Why ice fishing produces the best fish of the year.",
+      "headline": "Fish from under the ice",
       "imageAlt": "Smoked fish with aioli on a grey stoneware plate on a sunlit pine table on a Kuusamo terrace",
       "p1": "Lapland's lakes hold <strong>whitefish (siika)</strong>, <strong>pike (hauki)</strong>, <strong>perch (ahven)</strong>, <strong>brown trout and Arctic char (taimen, nieriä)</strong>. Ask the restaurant where the fish of the day comes from.",
       "p2": "Fish is good in winter too, when the water is cold. Remember to cook it through. Pike, perch and other lake fish can carry tapeworm larvae. If you eat fish raw or cured, freeze it first at −20 °C for at least 24 hours.",
@@ -303,7 +303,7 @@
     },
     "everymansRight": {
       "kicker": "Everyone's rights",
-      "headline": "The legal framework that makes this all possible.",
+      "headline": "Everyone’s rights in short",
       "p1": "In Finland anyone may walk in the forest and pick berries, mushrooms and flowers. You need no permission. You may fish with a simple rod or through the ice in most lakes. You may also camp for a short time, but not near homes.",
       "p2": "You may not light a fire on someone's land without permission. You may not take moss or lichen or damage trees. You may not pick protected plants.",
       "ctaPrimary": "Read the picking guide",
@@ -311,7 +311,7 @@
     },
     "nextSteps": {
       "kicker": "Next",
-      "headline": "Where this ends up.",
+      "headline": "Where to next",
       "items": [
         {
           "title": "Cook",
@@ -383,7 +383,7 @@
     },
     "season": {
       "kicker": "Season",
-      "headline": "Four weeks of amber.",
+      "headline": "How cloudberries ripen",
       "lead": "The timing depends on the weather. Ask local people how far along the berries are.",
       "phases": [
         {
@@ -405,7 +405,7 @@
     },
     "rights": {
       "kicker": "Everyone's rights",
-      "headline": "Anyone may pick. Yes, you too.",
+      "headline": "Who may pick cloudberries",
       "p1": "In Finland anyone may pick cloudberries without permission, visitors included. This is called <em>jokaisenoikeus</em>, everyone's right. It does not apply in gardens or in some nature reserves.",
       "p2": "Pick only ripe berries. Walk on boardwalks or from tussock to tussock, because you can sink into a wet bog. Take a phone and tell someone where you are going.",
       "ctaPrimary": "Read the rules",
@@ -413,7 +413,7 @@
     },
     "whyWild": {
       "kicker": "Farming",
-      "headline": "Why no one can farm it.",
+      "headline": "Why cloudberries are not farmed",
       "imageAlt": "White cloudberry flowers on an open bog in early June, the frost-fragile stage that decides the harvest",
       "p1": "Cloudberry plants are either male or female. Only the female ones bear berries.",
       "p2": "The plant grows slowly and needs a wet, acid bog. That is hard to create in a field.",
@@ -422,7 +422,7 @@
     },
     "price": {
       "kicker": "Price",
-      "headline": "What a kilo costs.",
+      "headline": "What cloudberries cost",
       "lead": "In October 2026 sellers in Finland asked about €20–25 a kilo. It can cost more at a market.",
       "facts": [
         {
@@ -442,7 +442,7 @@
     },
     "products": {
       "kicker": "What is made from cloudberries",
-      "headline": "How Lapland keeps the season.",
+      "headline": "How cloudberries are preserved",
       "lead": "Most of the berries are frozen or made into jam.",
       "items": [
         {
@@ -459,7 +459,7 @@
     },
     "where": {
       "kicker": "Where to taste it",
-      "headline": "Meeting hilla in Lapland.",
+      "headline": "Where to taste cloudberries",
       "lead": "Three easy ways.",
       "ways": [
         {
@@ -483,7 +483,7 @@
     },
     "nextSteps": {
       "kicker": "Keep going",
-      "headline": "Where this leads.",
+      "headline": "Where to next",
       "items": [
         {
           "title": "Pick your own",
@@ -652,7 +652,7 @@
     },
     "nextSteps": {
       "kicker": "Keep going",
-      "headline": "Where this leads.",
+      "headline": "Where to next",
       "items": [
         {
           "title": "Pick your own",
@@ -724,7 +724,7 @@
     },
     "season": {
       "kicker": "Season",
-      "headline": "The long, forgiving season.",
+      "headline": "How lingonberries ripen",
       "lead": "Lingonberries ripen in late August. You can pick them until October.",
       "phases": [
         {
@@ -746,7 +746,7 @@
     },
     "rights": {
       "kicker": "Everyone's rights",
-      "headline": "Pick as many as you can carry.",
+      "headline": "Who may pick lingonberries",
       "p1": "In Finland anyone may pick lingonberries without permission, even in someone else's forest. This is called <em>jokaisenoikeus</em>, everyone's right.",
       "p2": "Stay out of gardens and fields. You can also use a berry scoop. Pull it gently so the plant does not break.",
       "ctaPrimary": "Read the rules",
@@ -754,7 +754,7 @@
     },
     "versus": {
       "kicker": "Lingonberry vs cranberry",
-      "headline": "The same family, a different bog.",
+      "headline": "How lingonberries differ from cranberries",
       "p1": "The two berries are related. Lingonberries grow in dry pine forests and cranberries on wet bogs.",
       "p2": "A lingonberry is small and firm. The Finnish cranberry, <em>karpalo</em>, is bigger, softer and even sourer. Cranberry juice in shops is often made from American cranberries.",
       "p3": "Cranberries are usually cooked with sugar. You can eat lingonberries raw if you crush them and add a little sugar.",
@@ -762,7 +762,7 @@
     },
     "price": {
       "kicker": "Price",
-      "headline": "Cheap by the kilo, priceless by the jar.",
+      "headline": "What lingonberries cost",
       "lead": "In 2025 pickers were paid €1.90 a kilo for lingonberries and €13.85 for cloudberries. More lingonberries were sold than any other wild berry, 9.5 million kilos.",
       "facts": [
         {
@@ -782,7 +782,7 @@
     },
     "products": {
       "kicker": "What is made from lingonberries",
-      "headline": "How Finland eats its lingonberries.",
+      "headline": "How people eat lingonberries",
       "lead": "Lingonberries are preserved in autumn and eaten in winter.",
       "items": [
         {
@@ -804,7 +804,7 @@
     },
     "where": {
       "kicker": "Where to taste it",
-      "headline": "Meeting puolukka in Lapland.",
+      "headline": "Where to taste lingonberries",
       "lead": "Almost every restaurant serves lingonberries.",
       "ways": [
         {
@@ -828,7 +828,7 @@
     },
     "nextSteps": {
       "kicker": "Keep going",
-      "headline": "Where this leads.",
+      "headline": "Where to next",
       "items": [
         {
           "title": "Pick your own",
@@ -907,7 +907,7 @@
     },
     "season": {
       "kicker": "Season",
-      "headline": "August belongs to the bilberry.",
+      "headline": "How bilberries ripen",
       "lead": "In southern Finland bilberries ripen in July. In Lapland the best time is August.",
       "phases": [
         {
@@ -929,7 +929,7 @@
     },
     "rights": {
       "kicker": "Everyone's rights",
-      "headline": "Anyone may pick. Yes, you too.",
+      "headline": "Who may pick bilberries",
       "p1": "In Finland anyone may pick bilberries without permission, even in someone else's forest. This is called <em>jokaisenoikeus</em>, everyone's right.",
       "p2": "Stay out of gardens and fields. Use a berry scoop gently so the plant does not break.",
       "ctaPrimary": "Read the rules",
@@ -937,7 +937,7 @@
     },
     "versus": {
       "kicker": "Bilberry vs blueberry",
-      "headline": "Not the same berry.",
+      "headline": "How bilberries differ from blueberries",
       "p1": "In Finland both are called mustikka. They are related but different berries. The bilberry is <em>Vaccinium myrtillus</em> and the blueberry <em>Vaccinium corymbosum</em>.",
       "p2": "A bilberry is small and dark inside too. A blueberry is bigger and firmer, grows in clusters and is pale inside.",
       "p3": "That is why Finnish bilberry pie is dark blue. If you want to bake it at home abroad, look for frozen wild bilberries.",
@@ -946,7 +946,7 @@
     },
     "price": {
       "kicker": "Price",
-      "headline": "Finland's most important wild berry, commercially.",
+      "headline": "What bilberries cost",
       "lead": "In 2025 pickers were paid €2.39 a kilo for bilberries.",
       "facts": [
         {
@@ -966,7 +966,7 @@
     },
     "products": {
       "kicker": "What is made from bilberries",
-      "headline": "How Finland eats its bilberries.",
+      "headline": "How people eat bilberries",
       "lead": "In August people eat bilberries fresh, and at other times from the freezer.",
       "items": [
         {
@@ -987,7 +987,7 @@
     },
     "where": {
       "kicker": "Where to taste it",
-      "headline": "Meeting mustikka in Lapland.",
+      "headline": "Where to taste bilberries",
       "lead": "In August there are bilberries in the forest. At other times order pie or soup.",
       "ways": [
         {
@@ -1011,7 +1011,7 @@
     },
     "nextSteps": {
       "kicker": "Keep going",
-      "headline": "Where this leads.",
+      "headline": "Where to next",
       "items": [
         {
           "title": "Pick your own",
@@ -1083,7 +1083,7 @@
     },
     "season": {
       "kicker": "Season",
-      "headline": "Ripe when the coast turns grey.",
+      "headline": "How sea buckthorn ripens",
       "lead": "Wild sea buckthorn ripens in September and October.",
       "phases": [
         {
@@ -1105,7 +1105,7 @@
     },
     "rights": {
       "kicker": "Everyone's rights",
-      "headline": "Wild shrubs yes, gardens no.",
+      "headline": "Who may pick sea buckthorn",
       "p1": "You may pick wild sea buckthorn on the shore without permission. You may not pick in gardens or on farms.",
       "p2": "Do not break branches. It is not allowed. Wear thick gloves, because the thorns are long.",
       "ctaPrimary": "Read the rules",
@@ -1113,7 +1113,7 @@
     },
     "versus": {
       "kicker": "Picking",
-      "headline": "The berry that fights back.",
+      "headline": "Why sea buckthorn is hard to pick",
       "p1": "The berries sit tight on the branch and burst easily. Between them are long thorns.",
       "p2": "Farmers cut the branches and freeze them. Frozen berries come off easily. So sea buckthorn is mostly sold as juice, purée and jam.",
       "p3": "Only female plants bear berries. So some bushes on the shore are empty.",
@@ -1122,7 +1122,7 @@
     },
     "price": {
       "kicker": "Vitamin C",
-      "headline": "Why Finns call it their citrus.",
+      "headline": "How much vitamin C sea buckthorn has",
       "lead": "A hundred grams of berries has about 100–400 milligrams. The amount varies a lot.",
       "facts": [
         {
@@ -1142,7 +1142,7 @@
     },
     "products": {
       "kicker": "What is made from sea buckthorn",
-      "headline": "How Finland uses its sourest berry.",
+      "headline": "How sea buckthorn is used",
       "lead": "Almost all the sea buckthorn on sale is farmed.",
       "items": [
         {
@@ -1163,7 +1163,7 @@
     },
     "where": {
       "kicker": "Where to taste it",
-      "headline": "Meeting tyrni in Finland.",
+      "headline": "Where to taste sea buckthorn",
       "lead": "Shops and restaurants all over Finland sell sea buckthorn.",
       "ways": [
         {
@@ -1186,7 +1186,7 @@
     },
     "nextSteps": {
       "kicker": "Keep going",
-      "headline": "Where this leads.",
+      "headline": "Where to next",
       "items": [
         {
           "title": "Pick your own",
@@ -1241,7 +1241,7 @@
     },
     "context": {
       "kicker": "Background",
-      "headline": "Why the recipes look the way they do.",
+      "headline": "How people used to cook",
       "items": [
         {
           "title": "One pot, a small fire",
@@ -1400,7 +1400,7 @@
     ],
     "seasons": {
       "kicker": "The Sámi year",
-      "headline": "Eight seasons, eight pantries.",
+      "headline": "What people eat in each season",
       "p1": "The Sámi divide the year into eight parts, by what the reindeer do and what grows.",
       "p2": "The names are in Northern Sámi. The dates are rough, because every year is different.",
       "items": [
@@ -1456,7 +1456,7 @@
     },
     "revival": {
       "kicker": "Sámi food today",
-      "headline": "Why the recipes are coming back.",
+      "headline": "Old dishes in restaurants",
       "p1": "Sámi food has always been cooked at home. For a long time it was hard to find in restaurants.",
       "p2": "In the 2000s Nordic chefs started to use herbs, smoked fish and fermented berries. People in Lapland had used the same ingredients for a long time.",
       "p3": "In Inari, Restaurant Aanaar cooks with local reindeer, fish and herbs. The Slow Food organisation protects two Sámi foods. They are <em>suovas</em>, smoked reindeer meat, and <em>gurpi</em>, smoked minced reindeer.",
@@ -1469,7 +1469,7 @@
     },
     "methods": {
       "kicker": "Before stoves",
-      "headline": "Four traditional cooking methods.",
+      "headline": "Four old ways to cook",
       "lead": "They are still used at home, on trips and in restaurants.",
       "items": [
         {
@@ -1491,14 +1491,14 @@
       ]
     },
     "ctaStrip": {
-      "headline": "Cook it at home, or have someone teach you in person.",
+      "headline": "Cook it yourself or take a class",
       "tours": "Food tours",
       "ingredients": "Ingredients",
       "modern": "New food from Lapland"
     },
     "faq": {
       "kicker": "Common questions",
-      "headline": "Three questions people ask about Sámi food.",
+      "headline": "Common questions about Sámi food",
       "items": [
         {
           "question": "What is Sámi food?",
@@ -1687,7 +1687,7 @@
     },
     "facts": {
       "kicker": "In numbers",
-      "headline": "Lohikeitto and its rivers, measured.",
+      "headline": "Lohikeitto and the salmon rivers in numbers",
       "lead": "Each card shows its source.",
       "items": [
         {
@@ -1763,7 +1763,7 @@
     },
     "faq": {
       "kicker": "Common questions",
-      "headline": "What people ask about lohikeitto.",
+      "headline": "Common questions about lohikeitto",
       "items": [
         {
           "question": "What goes into lohikeitto?",
@@ -1793,7 +1793,7 @@
     },
     "nextSteps": {
       "kicker": "Keep going",
-      "headline": "Where this leads.",
+      "headline": "Where to next",
       "items": [
         {
           "title": "More recipes",
@@ -1881,7 +1881,7 @@
             "Lower the heat and cover. Simmer until the meat is tender. Leg meat takes 10–30 minutes, shoulder longer. Add water if the pan gets dry.",
             "Taste, add pepper if you like, and serve on mashed potato with lingonberries and pickled cucumber."
           ],
-          "tip": "Reindeer fat gives more flavour than butter. Go easy on the seasoning. Hannu Lahtela, a reindeer herder in Salla, says it like this. “Reindeer should taste of reindeer.”",
+          "tip": "Reindeer fat gives more flavour than butter. Go easy on the seasoning.",
           "imageAlt": "A plate of poronkäristys: shaved reindeer on mashed potato with lingonberries and pickled cucumber"
         },
         {
@@ -2035,7 +2035,7 @@
     },
     "faq": {
       "kicker": "Common questions",
-      "headline": "What people ask about poronkäristys.",
+      "headline": "Common questions about poronkäristys",
       "items": [
         {
           "question": "How long do you simmer poronkäristys?",
@@ -2065,7 +2065,7 @@
     },
     "nextSteps": {
       "kicker": "Keep going",
-      "headline": "Where this leads.",
+      "headline": "Where to next",
       "items": [
         {
           "title": "Read about lingonberries",
@@ -2293,7 +2293,7 @@
     },
     "where": {
       "kicker": "Where to find it",
-      "headline": "Getting hold of leipäjuusto.",
+      "headline": "Where to get leipäjuusto",
       "lead": "Supermarkets all over Finland sell it.",
       "items": [
         {
@@ -2317,7 +2317,7 @@
     },
     "faq": {
       "kicker": "Common questions",
-      "headline": "What people ask about leipäjuusto.",
+      "headline": "Common questions about leipäjuusto",
       "items": [
         {
           "question": "Why does leipäjuusto squeak?",
@@ -2347,7 +2347,7 @@
     },
     "nextSteps": {
       "kicker": "Keep going",
-      "headline": "Where this leads.",
+      "headline": "Where to next",
       "items": [
         {
           "title": "Read about cloudberries",
@@ -2401,7 +2401,7 @@
       ]
     },
     "dishesKicker": "Examples",
-    "dishesHeadline": "Modern Lapland on the plate.",
+    "dishesHeadline": "Four modern dishes",
     "dishLabels": {
       "technique": "Method",
       "from": "Traditional dish",
@@ -2465,7 +2465,7 @@
       ]
     },
     "stayNear": {
-      "headline": "Stay near the kitchens.",
+      "headline": "Stay near the restaurants",
       "lead": "There are good restaurants in Rovaniemi, Inari, Levi and Saariselkä. Choose a hotel within walking distance.",
       "ctaPrimary": "Hotels in Rovaniemi",
       "ctaSecondary": "See food tours"
@@ -2597,7 +2597,7 @@
     },
     "calendar": {
       "kicker": "Calendar",
-      "headline": "Month by month, what is in the forest.",
+      "headline": "What you find in the forest each month",
       "lead": "In Lapland you can pick from May to October. The weather changes the dates every year.",
       "items": [
         {
@@ -2659,7 +2659,7 @@
       "closing": "If you tread carefully, clean up after yourself and stay out of gardens, you are welcome in the forest."
     },
     "guideCta": {
-      "headline": "One afternoon with a guide saves a season of guessing.",
+      "headline": "Go to the forest with a guide",
       "lead": "A guide shows you what you can eat and what you cannot. See the price and programme on the booking page.",
       "cta": "See guided walks"
     }
@@ -2727,7 +2727,7 @@
           "Guided in English"
         ],
         "location": "Rovaniemi",
-        "season": "See the booking calendar",
+        "season": "see dates",
         "duration": "3.5 hours"
       },
       {
@@ -2844,7 +2844,7 @@
     },
     "lapland": {
       "kicker": "In Lapland",
-      "headline": "Where you eat best in Lapland.",
+      "headline": "Three restaurants in Lapland",
       "lead": "These restaurants have no Michelin star. They cook with local ingredients. We checked the opening hours on the restaurants' own sites on 25 December 2026. The scores are from Google users.",
       "labels": {
         "rating": "Google rating",
@@ -2933,12 +2933,12 @@
       "h1": "About LaplandFood"
     },
     "why": {
-      "headline": "Why this site exists.",
+      "headline": "Why we make this site",
       "p1": "We write briefly and clearly. We name the ingredients and restaurants and show our sources.",
       "p3": "<strong>After a few pages you know what to taste in Lapland and where.</strong>"
     },
     "cover": {
-      "headline": "What we cover.",
+      "headline": "What we write about",
       "lead": "Six guides. Read them in any order.",
       "items": [
         {
@@ -3001,7 +3001,7 @@
     },
     "network": {
       "kicker": "The network",
-      "headline": "Where to find what this site does not cover.",
+      "headline": "Our other sites",
       "lead": "Here we write about food. Restaurants, bars and nightclubs have their own sites.",
       "diningBody": "Restaurants, opening hours and links to book a table.",
       "barsBody": "Bars, breweries, ice bars and pubs.",
