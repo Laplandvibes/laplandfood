@@ -31,6 +31,10 @@ export function useLocale() {
   return {
     locale,
     pathWithoutLocale: stripLocale(location.pathname),
-    to: (path: string, target: Locale = locale) => localisedPath(path, target),
+    /** Linkin osoite sivun kielellä, aina kauttaviiva lopussa: kauttaviivaton osoite ohjautuu palvelimella toiseen kertaan. */
+    to: (path: string, target: Locale = locale) => {
+      const [polku, osio] = path.split('#');
+      return localisedPath(polku || '/', target).replace(/\/?$/, '/') + (osio ? `#${osio}` : '');
+    },
   };
 }

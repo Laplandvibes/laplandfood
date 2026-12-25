@@ -1,30 +1,21 @@
 import BerryPage, { type BerryConfig } from './BerryPage';
 
-/** /sea-buckthorn — tyrni. Hero 18.10.2026: tyrnipensas marjoineen meren rannalla, Billudden,
- *  Ruotsi (CC0; vanha oma kuva Perämeren rannalta näytti pelkkää merta ilman tyrniä).
- *  Oksaosio: Kiikeli, Oulu 9.8.2026 (CC0). 4.10.2026: marja-, oksa-, mehu- ja hillokuva Commonsista (tekijä
- *  kuvan päällä, src/data/photoCredits.ts); jälkiruokakuva oli generoitu, 19.10.2026 tilalla
- *  aito tyrni-valkosuklaa-annos Tanskasta (Flickr CC BY-SA 2.0, vain pienennetty). */
+/**
+ * Tyrni: kasvaa Pohjanlahden rannalla, ei tuntureilla. Siksi sivulla ei ole Luoston marjaretkeä, ja majoitus on Torniossa.
+ * Hillon kuva puuttuu, kunnes löytyy lisensoitu kuva ilman likööripulloja: hillo kerrotaan rivillä korttien alla.
+ */
 const SEA_BUCKTHORN: BerryConfig = {
   key: 'seaBuckthorn',
   path: '/sea-buckthorn',
-  hero: {
-    image: '/images/hero-sea-buckthorn-billudden-1920.webp',
-    srcSet: '/images/hero-sea-buckthorn-billudden-800.webp 800w, /images/hero-sea-buckthorn-billudden-1280.webp 1280w, /images/hero-sea-buckthorn-billudden-1920.webp 1920w, /images/hero-sea-buckthorn-billudden-2560.webp 2560w',
-    position: '50% 60%',
-  },
-  taste: {
-    image: '/images/sea-buckthorn-berries.jpg',
-  },
-  versus: {
-    image: '/images/sea-buckthorn-oulu-1200.jpg',
-  },
-  products: {
-    images: ['/images/sea-buckthorn-juice.jpg', '/images/sea-buckthorn-jam.jpg', '/images/sea-buckthorn-white-chocolate.jpg'],
-  },
-  // Ei GYG-nappia (8.10.2026): ainoa marjaretki on Luoston tuntureilla, ja tyrni
-  // kasvaa rannikolla. Hakulinkki 'Lapland foraging tour' vei Lapin yleissivulle.
+  kortti: 3,
+  hero: { kuva: 'hero-sea-buckthorn-billudden', kohta: '50% 62%' },
+  tieto: { missa: 'seaBuckthorn.where.ways.0.title', miltaNayttaa: 'seaBuckthorn.where.ways.0.body', vara: 'seaBuckthorn.rights.p2', sekoittuu: false },
+  maku: { kuva: 'sea-buckthorn-berries' },
+  vertailu: { avain: 'versus', osio: 'versus', kuva: 'sea-buckthorn-oulu-1200' },
+  tuotteet: ['sea-buckthorn-juice', null, 'sea-buckthorn-white-chocolate'],
   stay: { destination: 'Tornio, Finland', sid: 'seabuckthorn_stay_tornio' },
+  toinenSivu: '/berries',
+  kauppa: 'berries',
   about: 'Sea buckthorn (Hippophae rhamnoides), Finnish wild berries',
   datePublished: '2026-09-14T00:00:00+03:00',
 };

@@ -1,11 +1,10 @@
 import { SuomikauppaLumiKortti } from '../shared/ads/SuomikauppaLumiKortti'
 import type { RailLang } from '../shared/ads/ProductRail'
 import { SUOMIKAUPPA_COPY_BY_LANG } from '../data/suomikauppaAd'
-import { ArrowUpRight, Globe } from 'lucide-react'
+import { Nuoli, Osio, otsikoksi } from './evOsat'
 import { useLocale } from '../i18n/useLocale'
 import type { Locale } from '../i18n/config'
 import { trackAffiliateClick } from '../lib/analytics'
-import AffiliateDisclosure from './AffiliateDisclosure'
 
 /**
  * Suomikauppa.fi-tuotenostot (Daisycon 17977) — kolme tuotetta per opassivu,
@@ -44,7 +43,6 @@ import AffiliateDisclosure from './AffiliateDisclosure'
  * Loppunut tuote (Vesa 23.12.2026, sääntö 115) saa kentän `outOfStockSince` eikä näy: katso visibleProducts.
  */
 
-const FIN_BLUE = '#002F6C'
 
 export type SuomikauppaPicksVariant = 'berries' | 'rye' | 'coffee' | 'reindeer' | 'cloudberry'
 
@@ -459,7 +457,7 @@ const SECTION_COPY: Record<SuomikauppaPicksVariant, Record<Locale, SectionCopy>>
   reindeer: {
     en: {
       eyebrow: 'Reindeer in a jar',
-      headline: 'Reindeer for your own pantry.',
+      headline: 'Reindeer for your home.',
       body: 'Reindeer pâté, smoked reindeer soup and dried reindeer. Suomikauppa ships them from Finland. If you order outside the EU, check first if your country lets you import meat.',
       shipping: 'Ships from Finland',
     },
@@ -657,7 +655,7 @@ const SECTION_COPY: Record<SuomikauppaPicksVariant, Record<Locale, SectionCopy>>
   rye: {
     en: {
       eyebrow: 'Rye bread',
-      headline: 'Gahkku you bake. Rye you can order.',
+      headline: 'You bake gahkku yourself. Rye bread you can order.',
       body: 'In Finland people eat dark rye bread with soup. It keeps for a long time. Suomikauppa ships bread, crispbread and porridge flakes worldwide.',
     },
     fi: {
@@ -719,7 +717,7 @@ const SECTION_COPY: Record<SuomikauppaPicksVariant, Record<Locale, SectionCopy>>
   coffee: {
     en: {
       eyebrow: "Coffee on the fire",
-      headline: 'Out here, coffee is boiled, not brewed.',
+      headline: 'On a trip, coffee is boiled in a pot.',
       body: 'Pot coffee is made from coarse grounds. Suomikauppa sells both the coffee and the pots and ships them worldwide.',
     },
     fi: {
@@ -807,132 +805,59 @@ const CHROME: Record<Locale, ChromeCopy> = {
   sv: { adLabel: 'Annons', worldwide: 'Skickar över hela världen', cta: 'Se produkten', ctaAll: 'Se hela sortimentet', soldBy: 'Säljs av Suomikauppa.fi' },
 }
 
-export default function SuomikauppaPicks({
-  variant,
-  className = '',
-}: {
-  variant: SuomikauppaPicksVariant
-  className?: string
-}) {
+/**
+ * Suomikaupan tuotteet samassa valkoisessa paneelissa kuin sivun muut osiot (uusi ilme 25.12.2026). Marjasivuilla on verkoston
+ * yhteinen mainosrunko. Suomeksi osiota ei ole, koska kauppa lähettää ulkomaille (strategia 20.12.2026).
+ */
+export default function SuomikauppaPicks({ variant }: { variant: SuomikauppaPicksVariant }) {
   const { locale } = useLocale()
-  // Strategia 20.12.2026: Suomikauppa näytetään ulkomaisille, ei suomeksi.
   if (locale === 'fi') return null
-  // Marjasivut (Berries, BerryPage, Cloudberry, ForagingGuide): uusi yhteinen mainosrunko.
   if (variant === 'berries' || variant === 'cloudberry') {
     return (
-      <SuomikauppaLumiKortti
-        lang={locale as RailLang}
-        sid={variant === 'cloudberry' ? 'cloudberry_guide_suomikauppa' : 'food_guide_berries_suomikauppa'}
-        copyByLang={SUOMIKAUPPA_COPY_BY_LANG}
-        logoSrc="/images/partners/suomikauppa.png"
-        unmodifiedTiles
-        onCtaClick={(k, sid) => trackAffiliateClick(sid, k)}
-        className={className}
-      />
+      <Osio luokka="fd-ads">
+        <SuomikauppaLumiKortti
+          lang={locale as RailLang}
+          sid={variant === 'cloudberry' ? 'cloudberry_guide_suomikauppa' : 'food_guide_berries_suomikauppa'}
+          copyByLang={SUOMIKAUPPA_COPY_BY_LANG}
+          logoSrc="/images/partners/suomikauppa.png"
+          unmodifiedTiles
+          onCtaClick={(k, sid) => trackAffiliateClick(sid, k)}
+        />
+      </Osio>
     )
   }
   const c = SECTION_COPY[variant][locale] ?? SECTION_COPY[variant].en
   const chrome = CHROME[locale] ?? CHROME.en
   const products = visibleProducts(variant)
-  // Kaikki rivin tuotteet loppu: mainosta ei näytetä ilman tuotteita.
+  // Kaikki rivin tuotteet loppu: osiota ei näytetä ilman tuotteita.
   if (!products.length) return null
-
+  const kaikki = `${variant}_rail_all`
   return (
-    <section
-      className={`relative overflow-hidden rounded-3xl bg-white p-6 ring-1 ring-slate-900/5 sm:p-8 ${className}`}
-      style={{ borderTop: `3px solid ${FIN_BLUE}` }}
-      aria-label={c.headline}
-    >
-      {/* Kumppanin brandi nakyviin (Vesa 15.9.). Logo on tumma muste
-          lapinakyvalla taustalla, joten valkoisella kortilla se ei tarvitse
-          laattaa — sama polariteettisaanto kuin jaetussa AdUnitissa. */}
-      <div className="mb-5 flex flex-wrap items-center justify-between gap-x-6 gap-y-3">
-        <div className="flex flex-col gap-2">
-          <span
-            className="inline-flex w-fit items-center rounded-full px-2 py-0.5 text-[10px] font-semibold uppercase tracking-[0.16em]"
-            style={{ backgroundColor: 'rgba(0,47,108,0.08)', color: FIN_BLUE }}
-          >
-            {chrome.adLabel}
-          </span>
-          <img
-            src="/images/partners/suomikauppa/logo.png"
-            alt="Suomikauppa.fi"
-            width={381}
-            height={88}
-            loading="lazy"
-            decoding="async"
-            className="h-7 w-auto max-w-[9.5rem] object-contain"
-          />
+    <Osio>
+      <aside className="fd-paneeli fd-kauppa" aria-label={otsikoksi(c.headline)}>
+        <div className="fd-kauppa-alku">
+          <div className="fd-kauppa-merkki">
+            <img src="/images/partners/suomikauppa/logo.png" alt="Suomikauppa.fi" width={381} height={88} loading="lazy" decoding="async" />
+            <span>{chrome.adLabel}</span>
+          </div>
+          <h2>{otsikoksi(c.headline)}</h2>
+          <p>{bodyFor(variant, locale, c.body)}</p>
         </div>
-        <a
-          href={`https://go.laplandvibes.com/go/suomikauppa?sid=${variant}_rail_all`}
-          target="_blank"
-          rel="sponsored nofollow noopener"
-          onClick={() => trackAffiliateClick(`${variant}_rail_all`, 'suomikauppa')}
-          className="group/all inline-flex min-h-11 items-center gap-1.5 rounded-full px-4 text-[13px] font-semibold text-white no-underline transition-transform active:scale-[0.97]"
-          style={{ backgroundColor: FIN_BLUE }}
-        >
-          {chrome.ctaAll}
-          <ArrowUpRight className="h-3.5 w-3.5 transition-transform group-hover/all:translate-x-0.5 group-hover/all:-translate-y-0.5" aria-hidden="true" />
-        </a>
-      </div>
-      <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em]" style={{ color: FIN_BLUE }}>
-        {c.eyebrow}
-      </p>
-
-      <h2 className="mb-3 max-w-2xl text-2xl font-bold leading-tight sm:text-3xl">{c.headline}</h2>
-      <p className="max-w-2xl text-sm leading-relaxed text-slate-600 sm:text-base">{bodyFor(variant, locale, c.body)}</p>
-
-      <div className="mt-6 grid gap-3 sm:grid-cols-3">
-        {products.map((p) => (
-          <a
-            key={p.sid}
-            href={hrefFor(p.sid, p.handle)}
-            target="_blank"
-            rel="sponsored nofollow noopener"
-            onClick={() => trackAffiliateClick(p.sid, 'suomikauppa')}
-            className="group flex flex-col rounded-2xl border border-slate-900/10 bg-white p-5 no-underline transition-all hover:-translate-y-0.5 hover:shadow-[0_10px_28px_rgba(0,47,108,0.12)]"
-            style={{ borderColor: 'rgba(0,47,108,0.14)' }}
-          >
-            {/* Kaupan omat tuotekuvat on kuvattu tummalle taustalle, joten kuva
-                tayttaa laatan reunasta reunaan. Valkoinen laatta + padding teki
-                niista mustia laatikoita valkoisen kehyksen sisalla. */}
-            <div className="mb-4 aspect-square overflow-hidden rounded-xl bg-slate-100 ring-1 ring-slate-900/5">
-              <img
-                src={imageForHandle(p.handle)}
-                alt={p.name}
-                translate="no"
-                loading="lazy"
-                decoding="async"
-                onError={(e) => { e.currentTarget.closest('div')!.style.display = 'none' }}
-                className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]"
-              />
-            </div>
-            <p className="text-[10px] font-semibold uppercase tracking-[0.16em] text-slate-400">{p.brand}</p>
-            <p className="mt-1 font-bold leading-snug" style={{ color: FIN_BLUE }} translate="no">
-              {p.name}
-            </p>
-            <p className="mt-1.5 flex-1 text-sm leading-relaxed text-slate-600">{p.desc[locale] ?? p.desc.en}</p>
-            <span
-              className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold"
-              style={{ color: FIN_BLUE }}
-            >
-              {chrome.cta}
-              <ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden="true" />
-            </span>
-          </a>
-        ))}
-      </div>
-
-      <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2">
-        <span className="flex items-center gap-2 text-sm text-slate-700">
-          <Globe className="h-4 w-4 shrink-0" style={{ color: FIN_BLUE }} aria-hidden="true" />
-          {c.shipping ?? chrome.worldwide}
-        </span>
-        <p className="text-[11px] uppercase tracking-[0.12em] text-slate-400">{chrome.soldBy}</p>
-      </div>
-
-      <AffiliateDisclosure variant="inline" className="mt-6" />
-    </section>
+        <ul className="fd-tuotteet fd-kauppa-tuotteet">
+          {products.map((p) => (
+            <li key={p.sid}>
+              <a href={hrefFor(p.sid, p.handle)} target="_blank" rel="sponsored nofollow noopener" onClick={() => trackAffiliateClick(p.sid, 'suomikauppa')} className="fd-tuote">
+                <div><img src={imageForHandle(p.handle)} alt="" loading="lazy" decoding="async" onError={(e) => { e.currentTarget.style.display = 'none' }} /></div>
+                <span><b translate="no">{p.name}</b><small>{p.desc[locale] ?? p.desc.en}</small></span>
+              </a>
+            </li>
+          ))}
+        </ul>
+        <div className="fd-kauppa-loppu">
+          <a href={`https://go.laplandvibes.com/go/suomikauppa?sid=${kaikki}`} target="_blank" rel="sponsored nofollow noopener" onClick={() => trackAffiliateClick(kaikki, 'suomikauppa')} className="ev-nappi">{chrome.ctaAll}<Nuoli suunta="ulos" /></a>
+          <span>{c.shipping ?? chrome.worldwide}</span>
+        </div>
+      </aside>
+    </Osio>
   )
 }

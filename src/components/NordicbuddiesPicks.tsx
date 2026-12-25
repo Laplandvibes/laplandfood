@@ -1,8 +1,8 @@
-import { ArrowUpRight, Globe } from 'lucide-react'
+import type { CSSProperties } from 'react'
+import { Osio, otsikoksi } from './evOsat'
 import { useLocale } from '../i18n/useLocale'
 import type { Locale } from '../i18n/config'
 import { trackAffiliateClick } from '../lib/analytics'
-import AffiliateDisclosure from './AffiliateDisclosure'
 
 /**
  * Nordicbuddies (Daisycon 20538, 7 %) — the flask and the cup, not the food.
@@ -36,7 +36,6 @@ import AffiliateDisclosure from './AffiliateDisclosure'
  * 2026-08-24; the Worker picks that media from the click's originating site.
  */
 
-const FIN_BLUE = '#002F6C'
 
 const GO = 'https://go.laplandvibes.com/go/nordicbuddies'
 const SHOP = 'https://nordicbuddies.com'
@@ -225,93 +224,34 @@ const COPY: Record<Locale, Copy> = {
   },
 }
 
-export default function NordicbuddiesPicks({ className = '' }: { className?: string }) {
+/** Nordicbuddiesin pullo ja muki samassa paneelissa kuin sivun muut osiot (uusi ilme 25.12.2026). */
+export default function NordicbuddiesPicks() {
   const { locale } = useLocale()
   const c = COPY[locale] ?? COPY.en
   if (!ALL_IN_STOCK) return null
-
   return (
-    <section
-      className={`relative overflow-hidden rounded-3xl bg-white p-6 ring-1 ring-slate-900/5 sm:p-8 ${className}`}
-      style={{ borderTop: `3px solid ${FIN_BLUE}` }}
-      aria-label={c.headline}
-    >
-      {/* Kumppanin merkki. Kaupan etusivulla on VALKOINEN sanamerkki (heidan
-          oma navi on tumma); tama kortti on valkoinen, joten kaytossa on heidan
-          tumma versionsa. Mitattu muste 3/3/3 => ~20:1 valkoista vasten. */}
-      <div className="mb-5 flex flex-col gap-2">
-        <span
-          className="inline-flex w-fit items-center rounded-full px-2 py-0.5 text-[10px] font-semibold uppercase tracking-[0.16em]"
-          style={{ backgroundColor: 'rgba(0,47,108,0.08)', color: FIN_BLUE }}
-        >
-          {c.adLabel}
-        </span>
-        <img
-          src="/images/partners/nordicbuddies/logo.png"
-          alt="Nordicbuddies"
-          width={357}
-          height={128}
-          loading="lazy"
-          decoding="async"
-          className="h-7 w-auto max-w-[10rem] object-contain"
-        />
-      </div>
-      <p className="mb-3 text-xs font-semibold uppercase tracking-[0.2em]" style={{ color: FIN_BLUE }}>
-        {c.eyebrow}
-      </p>
-
-      <h2 className="mb-3 max-w-2xl text-2xl font-bold leading-tight sm:text-3xl">{c.headline}</h2>
-      <p className="max-w-2xl text-sm leading-relaxed text-slate-600 sm:text-base">{c.body}</p>
-
-      <div className="mt-6 grid gap-3 sm:grid-cols-2">
-        {PRODUCTS.map((p) => (
-          <a
-            key={p.sid}
-            href={hrefFor(p.sid, p.handle)}
-            target="_blank"
-            rel="sponsored nofollow noopener"
-            onClick={() => trackAffiliateClick(p.sid, 'nordicbuddies')}
-            className="group flex flex-col rounded-2xl border bg-white p-5 no-underline transition-all hover:-translate-y-0.5 hover:shadow-[0_10px_28px_rgba(0,47,108,0.12)]"
-            style={{ borderColor: 'rgba(0,47,108,0.14)' }}
-          >
-            {/* 🔴 Toisin kuin Suomikaupan kuvat, naman kaupan tuotekuvat ovat
-                valkoisella pohjalla ja ilmavia => object-contain, ei cover:
-                rajaus soisi pullon reunat pois. Lahde: kaupan oma tuotesivu. */}
-            <div className="mb-4 aspect-[4/3] overflow-hidden rounded-xl bg-white ring-1 ring-slate-900/5">
-              <img
-                src={`/images/partners/nordicbuddies/${p.handle}.webp`}
-                alt={p.name}
-                loading="lazy"
-                decoding="async"
-                onError={(e) => { e.currentTarget.closest('div')!.style.display = 'none' }}
-                className="h-full w-full object-contain transition-transform duration-300 group-hover:scale-[1.03]"
-              />
-            </div>
-            <p className="text-[10px] font-semibold uppercase tracking-[0.16em] text-slate-400">Nordicbuddies</p>
-            <p className="mt-1 font-bold leading-snug" style={{ color: FIN_BLUE }}>
-              {p.name}
-            </p>
-            <p className="mt-1.5 flex-1 text-sm leading-relaxed text-slate-600">{p.desc[locale] ?? p.desc.en}</p>
-            <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold" style={{ color: FIN_BLUE }}>
-              {c.cta}
-              <ArrowUpRight
-                className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
-                aria-hidden="true"
-              />
-            </span>
-          </a>
-        ))}
-      </div>
-
-      <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2">
-        <span className="flex items-center gap-2 text-sm text-slate-700">
-          <Globe className="h-4 w-4 shrink-0" style={{ color: FIN_BLUE }} aria-hidden="true" />
-          {c.shipping}
-        </span>
-        <p className="text-[11px] uppercase tracking-[0.12em] text-slate-400">{c.soldBy}</p>
-      </div>
-
-      <AffiliateDisclosure variant="inline" className="mt-6" />
-    </section>
+    <Osio>
+      <aside className="fd-paneeli fd-kauppa" aria-label={otsikoksi(c.headline)}>
+        <div className="fd-kauppa-alku">
+          <div className="fd-kauppa-merkki">
+            <img src="/images/partners/nordicbuddies/logo.png" alt="Nordicbuddies" width={357} height={128} loading="lazy" decoding="async" />
+            <span>{c.adLabel}</span>
+          </div>
+          <h2>{otsikoksi(c.headline)}</h2>
+          <p>{c.body}</p>
+        </div>
+        <ul className="fd-tuotteet fd-kauppa-tuotteet" style={{ '--n': PRODUCTS.length } as CSSProperties}>
+          {PRODUCTS.map((p) => (
+            <li key={p.sid}>
+              <a href={hrefFor(p.sid, p.handle)} target="_blank" rel="sponsored nofollow noopener" onClick={() => trackAffiliateClick(p.sid, 'nordicbuddies')} className="fd-tuote fd-tuote--koko">
+                <div><img src={`/images/partners/nordicbuddies/${p.handle}.webp`} alt="" loading="lazy" decoding="async" onError={(e) => { e.currentTarget.style.display = 'none' }} /></div>
+                <span><b translate="no">{p.name}</b><small>{p.desc[locale] ?? p.desc.en}</small></span>
+              </a>
+            </li>
+          ))}
+        </ul>
+        <p className="fd-kauppa-loppu"><span>{c.shipping}</span></p>
+      </aside>
+    </Osio>
   )
 }

@@ -92,37 +92,29 @@ export default function StarMap({ stars, rooms, legendStars, legendRooms, captio
   const rp = project(rov.lat, rov.lng);
   const mid = { x: (hp.x + rp.x) / 2, y: (hp.y + rp.y) / 2 };
 
+  /** Nasta, jossa on ravintoloiden määrä. Nimi on nastan vieressä. */
   const renderPin = (pin: StarMapPin, color: string) => {
     const c = DEST_COORDS[pin.slug];
     if (!c) return null;
     const { x, y } = project(c.lat, c.lng);
     const side = LABEL_SIDE[pin.slug] ?? { dx: 11, dy: 4, anchor: 'start' as const };
+    const r = pin.count > 1 ? PIN_R * 1.9 : PIN_R * 1.35;
+    const siirto = side.dx === 0 ? 0 : Math.sign(side.dx) * (r - PIN_R);
     return (
       <g key={pin.slug}>
-        <circle cx={x} cy={y} r={PIN_R * 2.2} fill={color} opacity={0.14} />
-        <circle cx={x} cy={y} r={PIN_R} fill={color} stroke="#FFFFFF" strokeWidth={2.5} />
-        <text
-          x={x + side.dx}
-          y={y + side.dy}
-          textAnchor={side.anchor}
-          fill={BLUE}
-          fontSize={LABEL_PX}
-          fontWeight={600}
-          fontFamily="'DM Sans', system-ui, sans-serif"
-        >
-          {pin.label}
-          <tspan fill={color} fontWeight={700}> · {pin.count}</tspan>
-        </text>
+        <circle cx={x} cy={y} r={r} fill={color} stroke="#FFFFFF" strokeWidth={2.5} />
+        {pin.count > 1 && <text x={x} y={y + 6.5} textAnchor="middle" fill="#FFFFFF" fontSize={LABEL_PX * 0.86} fontWeight={800}>{pin.count}</text>}
+        <text x={x + side.dx + siirto} y={y + side.dy} textAnchor={side.anchor} fill={BLUE} fontSize={LABEL_PX} fontWeight={700}>{pin.label}</text>
       </g>
     );
   };
 
   return (
-    <figure className={`m-0 ${className}`}>
-      <div className="flex justify-center">
+    <figure className={`fd-karttakuva ${className}`}>
+      <div>
         <svg
           viewBox={`0 0 ${VB_W} ${VB_H}`}
-          className="w-auto h-80 sm:h-96 lg:h-[460px] max-w-full"
+          className="fd-kartta"
           role="img"
           aria-label={ariaLabel}
           xmlns="http://www.w3.org/2000/svg"
@@ -143,7 +135,6 @@ export default function StarMap({ stars, rooms, legendStars, legendRooms, captio
             fill={BLUE}
             fontSize={LABEL_PX}
             fontWeight={700}
-            fontFamily="'DM Sans', system-ui, sans-serif"
           >
             {distance}
           </text>
@@ -151,17 +142,12 @@ export default function StarMap({ stars, rooms, legendStars, legendRooms, captio
           {stars.map((p) => renderPin(p, PINK))}
         </svg>
       </div>
-      <figcaption className="mt-4">
-        <ul className="flex flex-wrap justify-center gap-x-5 gap-y-1 text-xs font-semibold text-[#002F6C]/80 list-none p-0 m-0">
-          <li className="flex items-center gap-1.5">
-            <span className="inline-block w-2.5 h-2.5 rounded-full bg-vibe-pink" aria-hidden="true" /> {legendStars}
-          </li>
-          <li className="flex items-center gap-1.5">
-            <span className="inline-block w-2.5 h-2.5 rounded-full bg-[#002F6C]" aria-hidden="true" /> {legendRooms}
-          </li>
+      <figcaption className="fd-kartan-selite">
+        <ul>
+          <li><i style={{ background: PINK }} aria-hidden="true" />{legendStars}</li>
+          <li><i style={{ background: BLUE }} aria-hidden="true" />{legendRooms}</li>
         </ul>
-        {/* Selitteet yllä ovat nimilappuja; tämä rivi on virke ⇒ leipätekstiä, 16 px (§33, Vesa 20.9.2026). */}
-        <p className="mt-2 mx-auto w-fit max-w-full text-center max-lg:text-left text-base text-[#002F6C]/75 leading-relaxed">{caption}</p>
+        <p>{caption}</p>
       </figcaption>
     </figure>
   );

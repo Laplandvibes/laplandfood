@@ -6,6 +6,8 @@ import Evastelippu from './shared/evasteet/Evastelippu';
 import { EVASTEET } from './evasteasetukset';
 import NewsletterPopup from './components/NewsletterPopup'
 import ScrollToTop from './components/ScrollToTop'
+import Header from './components/Header'
+import Footer from './components/Footer'
 const Home = lazy(() => import('./pages/Home'))
 const LocalIngredients = lazy(() => import('./pages/LocalIngredients'))
 const Cloudberry = lazy(() => import('./pages/Cloudberry'))
@@ -31,8 +33,19 @@ import LocaleAutoRedirect from './i18n/LocaleAutoRedirect'
 
 function LocaleSync() { useLocale(); return null; }
 
+/** Sama runko joka sivulla: yläpalkki, sivu ja alaosa. Käyttöehtojen yhteisessä tekstissä on oma <main>, joten siellä runko on tavallinen lohko. */
+function Layout({ children, paa = true }: { children: React.ReactNode; paa?: boolean }) {
+  return (
+    <div className="min-h-screen bg-[#F1F6FC] text-[#0F172A]">
+      <Header />
+      {paa ? <main className="lv-light">{children}</main> : <div className="lv-light fd-runko">{children}</div>}
+      <Footer />
+    </div>
+  )
+}
+
 const PREFIXES = ['', '/fi', '/de', '/ja', '/es', '/br', '/cn', '/kr', '/fr', '/it', '/nl', '/sv'];
-const PAGES: { path: string; element: React.ReactNode }[] = [
+const PAGES: { path: string; element: React.ReactNode; paa?: boolean }[] = [
   { path: '/', element: <Home /> },
   { path: '/local-ingredients', element: <LocalIngredients /> },
   { path: '/cloudberry', element: <Cloudberry /> },
@@ -50,7 +63,7 @@ const PAGES: { path: string; element: React.ReactNode }[] = [
   { path: '/michelin-dining', element: <MichelinDining /> },
   { path: '/about', element: <About /> },
   { path: '/privacy', element: <PrivacyPolicy /> },
-  { path: '/terms', element: <Terms /> },
+  { path: '/terms', element: <Terms />, paa: false },
   { path: '/cookie-policy', element: <CookiePolicy /> },
 ];
 
@@ -58,7 +71,7 @@ const ROUTES: { path: string; element: React.ReactNode }[] = [];
 for (const p of PAGES) {
   for (const prefix of PREFIXES) {
     const full = prefix === '' ? p.path : (p.path === '/' ? prefix : `${prefix}${p.path}`);
-    ROUTES.push({ path: full, element: p.element });
+    ROUTES.push({ path: full, element: <Layout paa={p.paa}>{p.element}</Layout> });
   }
 }
 
@@ -74,7 +87,7 @@ export default function App() {
         {ROUTES.map(({ path, element }) => (
           <Route key={path} path={path} element={element} />
         ))}
-        <Route path="*" element={<NotFound />} />
+        <Route path="*" element={<Layout><NotFound /></Layout>} />
       </Routes>
       </Suspense>
       <Evastelippu asetukset={EVASTEET} />

@@ -1,315 +1,142 @@
-import { ArrowUpRight } from 'lucide-react';
+import Kuva from './Kuva';
+import { Nuoli } from './evOsat';
+import type { KuvaNimi } from '../data/kuvat';
 import { CATEGORY_LINKS, gygCategoryHref } from '../shared/gyg/picks';
 import { useLocale } from '../i18n/useLocale';
 
 /**
- * Direct GetYourGuide category links.
- *
- * 🔴 VENDORED 2026-08-10 — this copy has DIVERGED from scripts/gyg-rollout.mjs
- * on purpose; do not regenerate it over the top. The generator emits one
- * network-generic "light" theme (deep-night `#0F172A` text, `#DB2777` pills,
- * `font-bold` headings) which is the HUB's palette. On this site that shipped a
- * section in the wrong typeface and the wrong blue, sitting between two Bebas /
- * Finland-blue sections — Vesa 2026-08-10: "apua. mitä hittoa tämä on?". Type
- * and colour below follow laplandfood's own tokens, same as SisterSiteCTAs.
- *
- * This site gets category links rather than product cards on purpose: the
- * GetYourGuide supply does not honestly match what the site promises, so naming
- * four specific tours would invent relevance. The reasoning is in picks.ts.
- *
- * 🔴 The card blurbs describe the SHAPE of each category, checked against the
- * live listings on 2026-08-10 — food-drinks is overwhelmingly experiences with
- * a meal attached (reindeer farm + lunch, sauna afternoon + lunch, private
- * cabin dining), dinner-packages is evening bookings built around the table
- * (glass igloo, lavvu, wilderness cabin, sauna-and-dinner). No counts are
- * printed: the rollout recorded 312 food-drinks results on 2026-07-30 and the
- * live page showed 298 eleven days later, so a number here would be a stale
- * claim about the partner's inventory — the same reason ratings stay out.
- *
- * Price IS rendered on the product-card sites, but never as ours: it is GetYourGuide's own
- * "from" price on GYG_PRICE_AS_OF, printed with the source and that date beside
- * it. Euros — an earlier note in this codebase claimed USD, which was wrong and
- * came from a JSON-LD field the crawler never stored. No "per person" label:
- * the catalogue does not record the unit and some products are priced per group.
- *
- * Ratings and review counts stay out. We cannot keep them current, and a stale
- * "4.6 (869)" is a claim about other people's experience, not a fact.
+ * GetYourGuiden kaksi ruokaluokkaa Lapissa (picks.ts CATEGORY_LINKS['laplandfood-new']). Kortti kertoo, millaisia retkiä luokassa on
+ * (luettu listauksesta 10.8.2026). Lukumäärää tai hintaa ei näytetä, koska ne vaihtuvat kumppanin sivulla.
  */
-
-const COPY = {
-  "kicker": {
-    "en": "Book now",
-    "fi": "Varaa heti",
-    "de": "Jetzt buchen",
-    "ja": "今すぐ予約",
-    "es": "Reserve ya",
-    "pt-BR": "Reserve agora",
-    "zh-CN": "立即预订",
-    "ko": "지금 예약",
-    "fr": "Réservez",
-    "it": "Prenoti ora",
-    "nl": "Boek nu",
-    "sv": "Boka nu"
-  },
-  "ctaProduct": {
-    "en": "Check availability",
-    "fi": "Katso saatavuus",
-    "de": "Verfügbarkeit prüfen",
-    "ja": "空き状況を見る",
-    "es": "Ver disponibilidad",
-    "pt-BR": "Ver disponibilidade",
-    "zh-CN": "查看可订日期",
-    "ko": "예약 가능 여부 확인",
-    "fr": "Voir les disponibilités",
-    "it": "Verifichi la disponibilità",
-    "nl": "Bekijk beschikbaarheid",
-    "sv": "Se tillgänglighet"
-  },
-  "ctaCategory": {
-    "en": "Browse all",
-    "fi": "Selaa kaikki",
-    "de": "Alle ansehen",
-    "ja": "すべて見る",
-    "es": "Ver todo",
-    "pt-BR": "Ver tudo",
-    "zh-CN": "查看全部",
-    "ko": "전체 보기",
-    "fr": "Voir tout",
-    "it": "Vedi tutto",
-    "nl": "Bekijk alles",
-    "sv": "Se alla"
-  },
-  "via": {
-    "en": "via GetYourGuide",
-    "fi": "GetYourGuiden kautta",
-    "de": "über GetYourGuide",
-    "ja": "GetYourGuide 経由",
-    "es": "con GetYourGuide",
-    "pt-BR": "via GetYourGuide",
-    "zh-CN": "通过 GetYourGuide",
-    "ko": "GetYourGuide 제공",
-    "fr": "via GetYourGuide",
-    "it": "tramite GetYourGuide",
-    "nl": "via GetYourGuide",
-    "sv": "via GetYourGuide"
-  },
-  "priceFrom": {
-    "en": "from",
-    "fi": "alkaen",
-    "de": "ab",
-    "ja": "〜より",
-    "es": "desde",
-    "pt-BR": "a partir de",
-    "zh-CN": "起价",
-    "ko": "부터",
-    "fr": "à partir de",
-    "it": "da",
-    "nl": "vanaf",
-    "sv": "från"
-  },
-  "priceSource": {
-    "en": "Price on GetYourGuide",
-    "fi": "Hinta GetYourGuidessa",
-    "de": "Preis auf GetYourGuide",
-    "ja": "GetYourGuide の価格",
-    "es": "Precio en GetYourGuide",
-    "pt-BR": "Preço no GetYourGuide",
-    "zh-CN": "GetYourGuide 价格",
-    "ko": "GetYourGuide 가격",
-    "fr": "Prix sur GetYourGuide",
-    "it": "Prezzo su GetYourGuide",
-    "nl": "Prijs op GetYourGuide",
-    "sv": "Pris på GetYourGuide"
-  },
-  "headingProduct": {
-    "en": "Bookable today",
-    "fi": "Varattavissa tänään",
-    "de": "Heute buchbar",
-    "ja": "今日予約できる体験",
-    "es": "Reservable hoy",
-    "pt-BR": "Reservável hoje",
-    "zh-CN": "今天即可预订",
-    "ko": "오늘 예약 가능",
-    "fr": "Réservable aujourd’hui",
-    "it": "Prenotabile oggi",
-    "nl": "Vandaag te boeken",
-    "sv": "Bokningsbart i dag"
-  },
-  "ledeProduct": {
-    "en": "Food tours we picked, which you can book on GetYourGuide.",
-    "fi": "Valitsemiamme ruokaretkiä, jotka voit varata GetYourGuidessa.",
-    "de": "Von uns ausgewählte kulinarische Touren, die Sie auf GetYourGuide buchen können.",
-    "ja": "私たちが選んだフードツアーです。GetYourGuideで予約できます。",
-    "es": "Tours gastronómicos que hemos elegido y que puede reservar en GetYourGuide.",
-    "pt-BR": "Tours gastronômicos que escolhemos e que você pode reservar no GetYourGuide.",
-    "zh-CN": "这些是我们挑选的美食之旅，可以在GetYourGuide上预订。",
-    "ko": "저희가 고른 푸드 투어입니다. GetYourGuide에서 예약할 수 있습니다.",
-    "fr": "Des tours gastronomiques que nous avons choisis et que vous pouvez réserver sur GetYourGuide.",
-    "it": "Tour gastronomici scelti da noi, che può prenotare su GetYourGuide.",
-    "nl": "Foodtours die wij hebben uitgekozen en die u op GetYourGuide kunt boeken.",
-    "sv": "Matturer som vi har valt ut och som du kan boka på GetYourGuide."
-  },
-  "headingCategory": {
-    "en": "Bookable food experiences",
-    "fi": "Varattavat ruokaelämykset",
-    "de": "Buchbare kulinarische Erlebnisse",
-    "ja": "予約できる食体験",
-    "es": "Experiencias gastronómicas reservables",
+export const GYG_TEKSTIT = {
+  otsikko: {
+    en: "Bookable food experiences",
+    fi: "Varattavat ruokaelämykset",
+    sv: "Bokningsbara matupplevelser",
+    de: "Buchbare kulinarische Erlebnisse",
+    es: "Experiencias gastronómicas reservables",
+    fr: "Expériences culinaires à réserver",
+    it: "Esperienze gastronomiche prenotabili",
+    nl: "Boekbare culinaire ervaringen",
     "pt-BR": "Experiências gastronômicas para reservar",
+    ja: "予約できる食体験",
+    ko: "예약 가능한 미식 체험",
     "zh-CN": "可预订的美食体验",
-    "ko": "예약 가능한 미식 체험",
-    "fr": "Expériences culinaires à réserver",
-    "it": "Esperienze gastronomiche prenotabili",
-    "nl": "Boekbare culinaire ervaringen",
-    "sv": "Bokningsbara matupplevelser"
   },
-  "ledeCategory": {
-    "en": "Food tours and dinners across Lapland. You book on GetYourGuide.",
-    "fi": "Ruokaretkiä ja illallisia eri puolilla Lappia. Varaat GetYourGuidessa.",
-    "de": "Kulinarische Touren und Abendessen in verschiedenen Teilen Lapplands. Sie buchen auf GetYourGuide.",
-    "ja": "ラップランド各地のフードツアーとディナーです。予約はGetYourGuideで行います。",
-    "es": "Tours gastronómicos y cenas por toda Laponia. La reserva se hace en GetYourGuide.",
+  johdanto: {
+    en: "Food tours and dinners across Lapland. You book on GetYourGuide.",
+    fi: "Ruokaretkiä ja illallisia eri puolilla Lappia. Varaat GetYourGuidessa.",
+    sv: "Matturer och middagar runt om i Lappland. Du bokar på GetYourGuide.",
+    de: "Kulinarische Touren und Abendessen in verschiedenen Teilen Lapplands. Sie buchen auf GetYourGuide.",
+    es: "Tours gastronómicos y cenas por toda Laponia. La reserva se hace en GetYourGuide.",
+    fr: "Des tours gastronomiques et des dîners dans toute la Laponie. Vous réservez sur GetYourGuide.",
+    it: "Tour gastronomici e cene in tutta la Lapponia. Si prenota su GetYourGuide.",
+    nl: "Foodtours en diners in heel Lapland. U boekt op GetYourGuide.",
     "pt-BR": "Tours gastronômicos e jantares por toda a Lapônia. A reserva é feita no GetYourGuide.",
+    ja: "ラップランド各地のフードツアーとディナーです。予約はGetYourGuideで行います。",
+    ko: "라플란드 곳곳의 푸드 투어와 저녁 식사입니다. 예약은 GetYourGuide에서 합니다.",
     "zh-CN": "拉普兰各地的美食之旅和晚餐。请在GetYourGuide上预订。",
-    "ko": "라플란드 곳곳의 푸드 투어와 저녁 식사입니다. 예약은 GetYourGuide에서 합니다.",
-    "fr": "Des tours gastronomiques et des dîners dans toute la Laponie. Vous réservez sur GetYourGuide.",
-    "it": "Tour gastronomici e cene in tutta la Lapponia. Si prenota su GetYourGuide.",
-    "nl": "Foodtours en diners in heel Lapland. U boekt op GetYourGuide.",
-    "sv": "Matturer och middagar runt om i Lappland. Du bokar på GetYourGuide."
-  }
+  },
+  selaa: {
+    en: "Browse all",
+    fi: "Selaa kaikki",
+    sv: "Se alla",
+    de: "Alle ansehen",
+    es: "Ver todo",
+    fr: "Voir tout",
+    it: "Vedi tutto",
+    nl: "Bekijk alles",
+    "pt-BR": "Ver tudo",
+    ja: "すべて見る",
+    ko: "전체 보기",
+    "zh-CN": "查看全部",
+  },
+} as const;
+
+const LUOKAT: Record<string, { kuva: KuvaNimi; nimi: Record<string, string>; teksti: Record<string, string> }> = {
+  'food-drinks-tc103': {
+    kuva: 'gyg-food-drinks',
+    nimi: {
+      en: "Food & drinks",
+      fi: "Ruoka ja juoma",
+      sv: "Mat och dryck",
+      de: "Essen & Trinken",
+      es: "Comida y bebida",
+      fr: "Gastronomie et boissons",
+      it: "Cibo e bevande",
+      nl: "Eten en drinken",
+      "pt-BR": "Comida e bebida",
+      ja: "グルメ・ドリンク",
+      ko: "음식과 음료",
+      "zh-CN": "美食与饮品",
+    },
+    teksti: {
+      en: "Tours with a meal. For example a reindeer farm and lunch, or a sauna and dinner.",
+      fi: "Retkiä, joilla myös syödään. Esimerkiksi porotila ja lounas tai sauna ja illallinen.",
+      sv: "Turer där man också äter. Till exempel rengård och lunch eller bastu och middag.",
+      de: "Touren, bei denen auch gegessen wird. Zum Beispiel Rentierfarm und Mittagessen oder Sauna und Abendessen.",
+      es: "Excursiones en las que también se come. Por ejemplo, una granja de renos con almuerzo o una sauna con cena.",
+      fr: "Des sorties où l’on mange aussi. Par exemple une ferme de rennes et un déjeuner, ou un sauna et un dîner.",
+      it: "Escursioni in cui si mangia anche. Per esempio un allevamento di renne e il pranzo, oppure una sauna e la cena.",
+      nl: "Tours waarbij u ook eet. Bijvoorbeeld een rendierboerderij met lunch of een sauna met diner.",
+      "pt-BR": "Passeios em que também se come. Por exemplo, fazenda de renas com almoço ou sauna com jantar.",
+      ja: "食事の付いたツアーです。たとえば、トナカイ牧場とランチ、サウナとディナーなどがあります。",
+      ko: "식사가 있는 투어입니다. 예를 들면 순록 농장과 점심, 사우나와 저녁 식사입니다.",
+      "zh-CN": "这些行程包含用餐，例如驯鹿农场加午餐，或桑拿加晚餐。",
+    },
+  },
+  'dinner-packages-tc100': {
+    kuva: 'gyg-dinner-packages',
+    nimi: {
+      en: "Dinner packages",
+      fi: "Illalliskokonaisuudet",
+      sv: "Middagspaket",
+      de: "Abendessen-Pakete",
+      es: "Paquetes de cena",
+      fr: "Formules dîner",
+      it: "Pacchetti cena",
+      nl: "Dinerarrangementen",
+      "pt-BR": "Pacotes de jantar",
+      ja: "ディナーパッケージ",
+      ko: "디너 패키지",
+      "zh-CN": "晚餐套餐",
+    },
+    teksti: {
+      en: "Dinners in a kota, a glass igloo or a cabin.",
+      fi: "Illallisia kodassa, lasi-iglussa tai mökissä.",
+      sv: "Middagar i en kåta, en glasiglo eller en stuga.",
+      de: "Abendessen in einer Kota, einem Glasiglu oder einer Hütte.",
+      es: "Cenas en una kota, un iglú de cristal o una cabaña.",
+      fr: "Des dîners dans une kota, un igloo de verre ou un chalet.",
+      it: "Cene in una kota, in un igloo di vetro o in una baita.",
+      nl: "Diners in een kota, een glazen iglo of een hut.",
+      "pt-BR": "Jantares em uma kota, um iglu de vidro ou uma cabana.",
+      ja: "コタ（円錐形の小屋）、ガラスのイグルー、コテージでのディナーです。",
+      ko: "코타(원뿔형 오두막), 유리 이글루, 캐빈에서 먹는 저녁 식사입니다.",
+      "zh-CN": "在锥形小屋（kota）、玻璃冰屋或木屋里吃晚餐。",
+    },
+  },
 };
 
 export default function GygPicks() {
-  const { locale: lang } = useLocale();
-  const t = (m: Record<string, string>): string => m[lang] ?? m.en;
-  const L = COPY;
-  const rows = CATEGORY_LINKS['laplandfood-new'] ?? [];
-
-const CAT_LABEL: Record<string, Record<string, string>> = {
-  'ski-snowboard-tc146':      { en: 'Ski & snowboard', fi: 'Hiihto ja lumilautailu', sv: 'Skidor och snowboard', de: 'Ski & Snowboard', es: 'Esquí y snowboard', fr: 'Ski et snowboard', it: 'Sci e snowboard', nl: 'Skiën en snowboarden', 'pt-BR': 'Esqui e snowboard', ja: 'スキー・スノーボード', ko: '스키와 스노보드', 'zh-CN': '滑雪与单板滑雪' },
-  'snow-winter-sports-tc113': { en: 'Snow & winter sports', fi: 'Talviurheilu', sv: 'Vintersport', de: 'Wintersport', es: 'Deportes de invierno', fr: 'Sports d’hiver', it: 'Sport invernali', nl: 'Wintersport', 'pt-BR': 'Esportes de inverno', ja: 'ウィンタースポーツ', ko: '겨울 스포츠', 'zh-CN': '冬季运动' },
-  'food-drinks-tc103':        { en: 'Food & drinks', fi: 'Ruoka ja juoma', sv: 'Mat och dryck', de: 'Essen & Trinken', es: 'Comida y bebida', fr: 'Gastronomie et boissons', it: 'Cibo e bevande', nl: 'Eten en drinken', 'pt-BR': 'Comida e bebida', ja: 'グルメ・ドリンク', ko: '음식과 음료', 'zh-CN': '美食与饮品' },
-  'dinner-packages-tc100':    { en: 'Dinner packages', fi: 'Illalliskokonaisuudet', sv: 'Middagspaket', de: 'Abendessen-Pakete', es: 'Paquetes de cena', fr: 'Formules dîner', it: 'Pacchetti cena', nl: 'Dinerarrangementen', 'pt-BR': 'Pacotes de jantar', ja: 'ディナーパッケージ', ko: '디너 패키지', 'zh-CN': '晚餐套餐' },
-  'airport-transfers-tc153':  { en: 'Airport transfers', fi: 'Lentokenttäkuljetukset', sv: 'Flygplatstransfer', de: 'Flughafentransfers', es: 'Traslados al aeropuerto', fr: 'Transferts aéroport', it: 'Transfer aeroportuali', nl: 'Luchthaventransfers', 'pt-BR': 'Traslados do aeroporto', ja: '空港送迎', ko: '공항 이동', 'zh-CN': '机场接送' },
-  'transfers-tc152':          { en: 'Transfers', fi: 'Kuljetukset', sv: 'Transfer', de: 'Transfers', es: 'Traslados', fr: 'Transferts', it: 'Transfer', nl: 'Transfers', 'pt-BR': 'Traslados', ja: '送迎', ko: '이동 서비스', 'zh-CN': '接送服务' },
-};
-
-/** What is actually in each category — see the file header for how this was
- *  checked. A title alone gave the reader nothing to decide on. */
-const CAT_BLURB: Record<string, Record<string, string>> = {
-  'food-drinks-tc103': {
-    en: 'Tours with a meal. For example a reindeer farm and lunch, or a sauna and dinner.',
-    fi: 'Retkiä, joilla myös syödään. Esimerkiksi porotila ja lounas tai sauna ja illallinen.',
-    sv: 'Mest utflykter där maten ingår. En renfarm som slutar vid bordet, en bastueftermiddag med lunch, privat middag i en kåta.',
-    de: 'Meist Ausflüge, bei denen das Essen dazugehört. Eine Rentierfarm, die am Tisch endet, ein Sauna-Nachmittag mit Mittagessen, privates Dinner in der Hütte.',
-    fr: 'Surtout des sorties où le repas est compris. Une ferme de rennes qui finit à table, un après-midi sauna avec déjeuner, un dîner privé dans une hutte.',
-    it: 'Soprattutto escursioni con il pasto incluso. Un allevamento di renne che finisce a tavola, un pomeriggio in sauna con pranzo, una cena privata in una capanna.',
-    nl: 'Vooral uitstapjes waar eten bij hoort. Een rendierboerderij die aan tafel eindigt, een saunamiddag met lunch, privédiner in een hut.',
-    es: 'Sobre todo excursiones con la comida incluida. Una granja de renos que acaba en la mesa, una tarde de sauna con almuerzo, una cena privada en una cabaña.',
-    'pt-BR': 'Principalmente passeios com refeição incluída. Uma fazenda de renas que termina à mesa, uma tarde de sauna com almoço, um jantar privativo em uma cabana.',
-    ja: '食事が組み込まれた体験が中心です。食卓で終わるトナカイ牧場、昼食つきのサウナ午後、コタでのプライベートディナー。',
-    ko: '식사가 포함된 체험이 대부분입니다. 식탁에서 마무리되는 순록 농장, 점심이 딸린 사우나 오후, 코타에서의 프라이빗 디너.',
-    'zh-CN': '多数是含餐的体验。以餐桌收尾的驯鹿农场、配午餐的桑拿午后、木屋里的私人晚餐。',
-  },
-  'dinner-packages-tc100': {
-    en: 'Dinners in a kota, a glass igloo or a cabin.',
-    fi: 'Illallisia kodassa, lasi-iglussa tai mökissä.',
-    sv: 'Kvällar där bordet är poängen. Middag i glasiglo eller kåta, en vildmarksstuga, bastu och middag samma kväll.',
-    de: 'Abende, bei denen der Tisch die Hauptsache ist. Dinner im Glasiglu oder in der Kota, eine Wildnishütte, Sauna und Abendessen am selben Abend.',
-    fr: 'Des soirées où la table est le sujet. Dîner en igloo de verre ou en kota, un chalet en pleine nature, sauna et dîner le même soir.',
-    it: 'Serate in cui la tavola è il punto. Cena in un igloo di vetro o in una kota, una capanna nella natura, sauna e cena la stessa sera.',
-    nl: 'Avonden waarop de tafel de hoofdzaak is. Diner in een glazen iglo of kota, een wildernishut, sauna en diner op dezelfde avond.',
-    es: 'Noches en las que la mesa es lo importante. Cena en un iglú de cristal o en una kota, una cabaña en plena naturaleza, sauna y cena la misma noche.',
-    'pt-BR': 'Noites em que a mesa é o ponto. Jantar em um iglu de vidro ou em uma kota, uma cabana na natureza, sauna e jantar na mesma noite.',
-    ja: '食卓が主役の夜。グラスイグルーやコタでのディナー、原野のコテージ、サウナと夕食を同じ晩に。',
-    ko: '식탁이 주인공인 저녁. 글라스 이글루나 코타에서의 디너, 야생 오두막, 사우나와 저녁 식사를 같은 밤에.',
-    'zh-CN': '以餐桌为主角的夜晚。玻璃冰屋或萨米木屋里的晚餐、荒野木屋、桑拿与晚餐同一晚。',
-  },
-};
-
-/** Kuva per kategoria. Kumpikin on generoitu tälle sivustolle ja kuvaa sitä
- *  mitä kategoriassa oikeasti on (ks. tiedoston alku) — ei yksittäistä tuotetta,
- *  koska emme nimeä yhtäkään retkeä. Vesa 2026-08-10: "ei kuvia tässä osiossa?" */
-const CAT_IMAGE: Record<string, string> = {
-  'food-drinks-tc103': '/images/gyg-food-drinks',
-  'dinner-packages-tc100': '/images/gyg-dinner-packages',
-};
-
-const catKey = (path: string): string => path.split('/').pop() ?? '';
-const catName = (path: string, lang: string): string => {
-  const key = catKey(path);
-  const m = CAT_LABEL[key];
-  return m ? (m[lang] ?? m.en) : key.replace(/-tc\d+$/, '').replace(/-/g, ' ');
-};
-const catBlurb = (path: string, lang: string): string | null => {
-  const m = CAT_BLURB[catKey(path)];
-  return m ? (m[lang] ?? m.en) : null;
-};
-
-  if (!rows.length) return null;
-
+  const { locale } = useLocale();
+  const rivit = (CATEGORY_LINKS['laplandfood-new'] ?? []).flatMap((c) => {
+    const l = LUOKAT[c.path.split('/').pop() ?? ''];
+    return l ? [{ c, l }] : [];
+  });
+  if (!rivit.length) return null;
   return (
-    <section className="bg-white py-16 sm:py-20">
-      <div className="max-w-6xl mx-auto px-5 sm:px-6 lg:px-8">
-        <div className="text-center mb-10 sm:mb-12">
-          <p className="text-vibe-pink text-xs sm:text-sm font-semibold tracking-[0.22em] uppercase mb-3">{t(L.kicker)}</p>
-          <h2 className="font-heading tracking-wide text-4xl sm:text-5xl md:text-6xl text-[#002F6C] mb-4">
-            {t(L.headingCategory)}
-          </h2>
-          <p className="text-base sm:text-lg text-[#002F6C]/70 max-w-2xl mx-auto max-lg:w-fit max-lg:text-left">{t(L.ledeCategory)}</p>
-        </div>
-
-        <div className="grid gap-5 sm:grid-cols-2">
-        {rows.map((c) => {
-          const blurb = catBlurb(c.path, lang);
-          const img = CAT_IMAGE[catKey(c.path)];
-          return (
-          <a
-            key={c.path}
-            href={gygCategoryHref(c, lang)}
-            target="_blank"
-            rel="sponsored nofollow noopener"
-            className="group flex flex-col overflow-hidden rounded-2xl bg-white border border-[#002F6C]/10 no-underline transition-all hover:border-vibe-pink/40 hover:shadow-[0_8px_28px_rgba(0,47,108,0.08)]"
-          >
-            {img && (
-              <div className="relative aspect-[16/10] overflow-hidden bg-gradient-to-br from-[#1A4A8A] via-[#002F6C] to-[#001F4A]">
-                <picture>
-                  <source type="image/avif" srcSet={`${img}.avif`} />
-                  <source type="image/webp" srcSet={`${img}.webp`} />
-                  <img
-                    src={`${img}.jpg`}
-                    alt=""
-                    aria-hidden="true"
-                    loading="lazy"
-                    decoding="async"
-                    onError={(e) => { e.currentTarget.style.display = 'none'; }}
-                    className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
-                  />
-                </picture>
-              </div>
-            )}
-
-            <div className="flex flex-1 flex-col p-7">
-              <h3 className="font-heading tracking-wide text-2xl sm:text-3xl leading-tight text-[#002F6C] transition-colors group-hover:text-vibe-pink">
-                {catName(c.path, lang)}
-              </h3>
-
-              {blurb && (
-                <p className="mt-3 flex-1 text-sm text-[#002F6C]/70 leading-relaxed">{blurb}</p>
-              )}
-
-              <span className="mt-6 inline-flex items-center justify-center gap-2 self-start rounded-full bg-[#DB2777] px-6 py-3 text-sm font-semibold text-white transition-colors group-hover:bg-vibe-pink/90">
-                {t(L.ctaCategory)}
-                <ArrowUpRight className="h-3.5 w-3.5" aria-hidden="true" />
-              </span>
-
-              <span className="mt-3 text-[11px] uppercase tracking-[0.12em] text-[#002F6C]/70">{t(L.via)}</span>
-            </div>
-          </a>
-          );
-        })}
-        </div>
-      </div>
-    </section>
+    <div className="ev-kortit ev-kortit--2 ev-kortit--rivit fd-linkki-nakyy fd-luokat">
+      {rivit.map(({ c, l }) => (
+        <a key={c.path} href={gygCategoryHref(c, locale)} target="_blank" rel="sponsored nofollow noopener" className="ev-kortti">
+          <div className="ev-kortti-kuva"><Kuva nimi={l.kuva} alt="" sizes="(min-width: 1024px) 360px, (min-width: 640px) 46vw, 118px" /></div>
+          <div className="ev-kortti-sisus">
+            <h3>{l.nimi[locale] ?? l.nimi.en}</h3>
+            <p>{l.teksti[locale] ?? l.teksti.en}</p>
+            <span className="ev-linkki">{(GYG_TEKSTIT.selaa as Record<string, string>)[locale] ?? GYG_TEKSTIT.selaa.en}<Nuoli suunta="ulos" /></span>
+          </div>
+        </a>
+      ))}
+    </div>
   );
 }
