@@ -397,6 +397,8 @@ main.lv-light .ev-osio[id] { scroll-margin-top: 72px; }
 .fd-retki-palkki a:hover { background: #BE185D; }
 .fd-retki-palkki a::after { content: ""; position: absolute; inset: 0; }
 @media (min-width: 1024px) { .fd-retki-sisus { gap: 14px; padding: 20px 20px 20px; } .fd-retki h3 { font-size: 22px; } }
+/* Puhelimella nappi on omalla rivillään, joten sen teksti ei katkea millään kielellä. */
+@media (max-width: 639.98px) { .fd-retki-palkki { flex-direction: column; align-items: stretch; gap: 10px; padding: 12px; } .fd-retki-palkki > span { display: flex; align-items: baseline; justify-content: space-between; padding-inline: 4px; } }
 @media (max-width: 639.98px) { .fd-retki--lyhyt .fd-retki-sisus > p { display: none; } } /* etusivulla puhelimella tiedot riittävät, kuvaus on retkisivulla */
 
 /* ── Resepti: isot rivit keittiöön. Ainekset kuitataan napauttamalla, vaiheet isoilla numeroilla ── */
@@ -602,6 +604,8 @@ main.lv-light .ev-osio[id] { scroll-margin-top: 72px; }
 
 /* ── Kuvien tekijät sivun lopussa (SAANNOT 121): yksi suljettu rivi ennen uutiskirjekorttia ── */
 .fd-loppu { padding-block: 12px 32px; background: var(--fd-loppu-pohja, #DCE9F7); }
+/* Alasivun pohja vaihtuu loppuosan pohjaan liukuen, ei rajana. */
+.fd-sivu + .fd-loppu { background: linear-gradient(180deg, #E4EDF8, var(--fd-loppu-pohja)); }
 .fd-tekijat { border: 1px solid var(--ev-reunaviiva); border-radius: 16px; background: #fff; font-family: var(--font-body); }
 .fd-tekijat summary { display: flex; align-items: center; justify-content: space-between; gap: 14px; min-height: 52px; padding: 10px 20px; list-style: none; cursor: pointer; font-size: 14.5px; font-weight: 700; color: #002F6C; }
 .fd-tekijat summary::-webkit-details-marker { display: none; }
