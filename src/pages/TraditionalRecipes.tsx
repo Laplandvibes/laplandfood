@@ -180,7 +180,7 @@ export default function TraditionalRecipes() {
           <p>{t(`${k}.revival.p4`)}</p>
           <p>
             {t(`${k}.revival.p5Prefix`)}<Vali /><Link to={to('/modern-lapland')} className="fd-linkki">{t(`${k}.revival.p5ModernLabel`)}</Link>
-            {t(`${k}.revival.p5Mid`)}<Vali /><Link to={`${to('/food-tours')}#tour-0`} className="fd-linkki">{t(`${k}.revival.p5ToursLabel`)}</Link>
+            {t(`${k}.revival.p5Mid`)}<Vali /><Link to={`${to('/food-tours')}#tours`} className="fd-linkki">{t(`${k}.revival.p5ToursLabel`)}</Link>
             {t(`${k}.revival.p5Suffix`)}
           </p>
         </KuvaJaTeksti>

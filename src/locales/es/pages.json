@@ -1463,9 +1463,9 @@
       "p4": "En un restaurante los mismos platos tienen otro aspecto que en casa. Las recetas de esta página son comida casera.",
       "p5Prefix": "De la comida de los restaurantes hablamos en la página",
       "p5ModernLabel": "Nueva cocina de Laponia",
-      "p5Mid": ". Si quiere comer con una familia sami, vea",
-      "p5ToursLabel": "la granja de renos con almuerzo en Inari",
-      "p5Suffix": " en la página de tours gastronómicos."
+      "p5Mid": ". Las cenas y las excursiones que puede reservar están en la página",
+      "p5ToursLabel": "Tours gastronómicos",
+      "p5Suffix": "."
     },
     "methods": {
       "kicker": "Antes de los fogones",
@@ -2666,12 +2666,12 @@
   },
   "foodTours": {
     "title": "Tours gastronómicos en Laponia",
-    "description": "Tres rutas gastronómicas en Laponia. Almuerzo con una familia de criadores de renos en Inari, ruta de restaurantes en Rovaniemi y recogida de bayas en Luosto.",
+    "description": "Tres rutas gastronómicas en Laponia. Cena en plena naturaleza en Saariselkä, ruta de restaurantes en Rovaniemi y recogida de bayas en Luosto.",
     "hero": {
       "eyebrow": "Guía",
       "title": "Tours gastronómicos",
       "titleHighlight": "en Laponia",
-      "subtitle": "Tres excursiones que puede reservar. Almuerzo con una familia de ganaderos de renos en Inari, ruta de restaurantes en Rovaniemi y salida de bayas en Luosto.",
+      "subtitle": "Tres excursiones que puede reservar. Cena en plena naturaleza en Saariselkä, ruta de restaurantes en Rovaniemi y salida de bayas en Luosto.",
       "imageAlt": "Muikku frito (corégono pequeño) sobre puré de patatas con pepinillo encurtido, remolacha en dados y una salsa para mojar, en el Riipisen Riistaravintola de Ruka, octubre de 2026",
       "primaryCta": "Ver todo en GetYourGuide",
       "h1": "Tours gastronómicos en Laponia"
@@ -2682,12 +2682,12 @@
         {
           "n": "01",
           "title": "Grupo pequeño",
-          "body": "En Inari y Rovaniemi el grupo es de 8 personas como máximo. En la salida de bayas de Luosto va solo su grupo."
+          "body": "En Rovaniemi el grupo es de 8 personas como máximo. En la salida de bayas de Luosto va solo su grupo."
         },
         {
           "n": "02",
           "title": "Guía local",
-          "body": "Los guías son una familia sami de ganaderos de renos, un guía gastronómico de Rovaniemi y un guía que conoce los lugares de bayas de Luosto."
+          "body": "En Rovaniemi le acompaña un guía gastronómico local y en Luosto, un guía que conoce los lugares de bayas."
         },
         {
           "n": "03",
@@ -2703,26 +2703,26 @@
     "checkAvailability": "Ver fechas libres",
     "tours": [
       {
-        "name": "Granja de renos sami y almuerzo",
-        "description": "Cuatro horas con una familia sami de ganaderos de renos en Inari. Hará una artesanía, dará de comer a los renos y comerá un almuerzo preparado por la familia.",
+        "name": "Cena en plena naturaleza en Saariselkä",
+        "description": "Una cena de tres platos en un restaurante en plena naturaleza, junto al fuego. Antes de comer se da un paseo corto para ver si hay auroras.",
         "highlights": [
-          "Hará su propio recuerdo con piel, hueso y asta de reno",
-          "Dará de comer a los renos en el cercado",
-          "Le hablarán de la cría de renos y de la vida de los samis",
-          "Almuerzo casero con café o té",
-          "Transporte desde el pueblo de Inari, 8 personas como máximo"
+          "Entrantes, caza, salmón ahumado, puré de patatas y un postre",
+          "La comida se sirve en bufé",
+          "Transporte en coche de ida y vuelta",
+          "Ropa de abrigo para el paseo si la necesita",
+          "No es adecuada si tiene varias alergias alimentarias"
         ],
-        "location": "Inari",
-        "season": "Todo el año",
-        "duration": "4 horas"
+        "location": "Saariselkä",
+        "season": "ver fechas",
+        "duration": "3 horas"
       },
       {
         "name": "Tour gastronómico por Rovaniemi",
-        "description": "Visitará con un guía cinco restaurantes del centro de Rovaniemi. Las degustaciones forman juntas una comida completa.",
+        "description": "Visitará con un guía restaurantes del centro de Rovaniemi. Las degustaciones forman juntas una comida completa.",
         "highlights": [
           "Sopa de salmón, salteado de reno y un postre",
-          "Cinco restaurantes en 3,5 horas, 8 personas como máximo",
-          "Recogida en cuatro alojamientos",
+          "Cuatro degustaciones en 3,5 horas, 8 personas como máximo",
+          "Recogida en tres lugares",
           "Comida vegetariana si la pide con antelación",
           "Guía en inglés"
         ],
@@ -2746,12 +2746,12 @@
       }
     ],
     "imageLabels": {
-      "reindeerInari": "En la foto: un reno, ruta Ivalo–Inari, octubre de 2026",
+      "saariselkaPlate": "En la foto: plato de entrantes de Laponia, Kieppi, Saariselkä, octubre de 2026",
       "fineDining": "En la foto: salvelino marinado, Kappeli, Helsinki",
       "foraging": "En la foto: peine para bayas, Taipalsaari"
     },
     "imageAlts": {
-      "reindeerInari": "En la foto: un reno junto a la carretera entre Ivalo e Inari, octubre de 2026"
+      "saariselkaPlate": "En la foto: plato de entrantes de Laponia, Kieppi, Saariselkä, octubre de 2026"
     }
   },
   "michelinDining": {
@@ -2863,7 +2863,7 @@
           "hours": "Del 30 de noviembre de 2026 al 28 de febrero de 2027, todos los días 12:00–23:00. Del 1 al 21 de marzo, de lunes a sábado 12:00–23:00 y domingos 16:00–23:00. Del 22 de marzo al 3 de abril, todos los días 16:00–23:00.",
           "booking": "Reserve mesa en nili.fi.",
           "rating": "4,5",
-          "ratingCount": "3112 reseñas"
+          "ratingCount": "3244 reseñas"
         },
         {
           "name": "Restaurant Aanaar",
@@ -2874,7 +2874,7 @@
           "hours": "La cocina abre todos los días 17:00–22:00. Pida el menú antes de las 21:00. El bar está abierto hasta la medianoche.",
           "booking": "Reserve mesa en restaurantaanaar.fi. En invierno reserve con tiempo.",
           "rating": "4,8",
-          "ratingCount": "487 reseñas"
+          "ratingCount": "494 reseñas"
         },
         {
           "name": "Rakas Restaurant & Bar",
@@ -2920,7 +2920,7 @@
       "tourPrefix": "¿Quiere comer con un guía?",
       "tourLabel": "Ver tours gastronómicos"
     },
-    "sources": "Fuentes. Guía MICHELIN Países Nórdicos 2026. Sitios web de los restaurantes, 25 de diciembre de 2026. Reseñas de Google, 9 de noviembre de 2026."
+    "sources": "Fuentes. Guía MICHELIN Países Nórdicos 2026. Sitios web de los restaurantes, 25 de diciembre de 2026. Reseñas de Google, 28 de diciembre de 2026, Rakas 9 de noviembre de 2026."
   },
   "about": {
     "title": "Sobre LaplandFood",

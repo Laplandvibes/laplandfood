@@ -41,7 +41,7 @@ export default function FoodTours() {
         </Osio>
         <SuomikauppaPicks variant="coffee" />
       </div>
-      <KuvienTekijat kumppanit kuvat={['hero-tours-muikut', ...RETKET.map((r) => (r.kuva === 'tour-reindeer-inari' ? { kuva: r.kuva, teksti: t(r.kuvateksti) } : r.kuva)), 'gyg-food-drinks', 'gyg-dinner-packages']} />
+      <KuvienTekijat kumppanit kuvat={['hero-tours-muikut', ...RETKET.map((r) => (r.kuva === 'tour-saariselka-lautanen' ? { kuva: r.kuva, teksti: t(r.kuvateksti) } : r.kuva)), 'gyg-food-drinks', 'gyg-dinner-packages']} />
       <NewsletterSection />
     </>
   );

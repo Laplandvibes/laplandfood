@@ -403,7 +403,7 @@
     "jsonKey": "foodTours",
     "ogImage": "/og/food-tours.jpg",
     "ogCard": {
-      "hero": "/images/tour-reindeer-inari.jpg",
+      "hero": "/images/tour-saariselka-lautanen.jpg",
       "line": "Lapland food tours and dining experiences",
       "lineFi": "Lapin ruokaretket ja ruokaelämykset",
       "lines": {
@@ -418,7 +418,7 @@
         "ko": "라플란드 푸드 투어와 미식 체험",
         "zh-CN": "拉普兰美食之旅与烹饪体验"
       },
-      "focus": "50% 6%"
+      "focus": "50% 50%"
     }
   },
   {

@@ -1463,9 +1463,9 @@
       "p4": "In a restaurant the same dishes look different. The recipes on this page are home cooking.",
       "p5Prefix": "We write about restaurant food on the page",
       "p5ModernLabel": "New food from Lapland",
-      "p5Mid": ". To eat with a Sámi family, see the",
-      "p5ToursLabel": "reindeer farm and lunch in Inari",
-      "p5Suffix": " on the tours page."
+      "p5Mid": ". Dinners and food tours you can book are on the page",
+      "p5ToursLabel": "Food tours",
+      "p5Suffix": "."
     },
     "methods": {
       "kicker": "Before stoves",
@@ -2666,12 +2666,12 @@
   },
   "foodTours": {
     "title": "Lapland Food Tours and Dining Experiences",
-    "description": "Three food tours in Lapland. Lunch with a reindeer herding family in Inari, a restaurant tour in Rovaniemi and berry picking in Luosto. Book online.",
+    "description": "Three food tours in Lapland. A wilderness dinner in Saariselkä, a restaurant tour in Rovaniemi and berry picking in Luosto. Book online.",
     "hero": {
       "eyebrow": "Guide",
       "title": "Lapland food tours",
       "titleHighlight": "and dining experiences",
-      "subtitle": "Three tours you can book. Lunch with a reindeer herding family in Inari, a restaurant tour in Rovaniemi and berry picking in Luosto.",
+      "subtitle": "Three tours you can book. A wilderness dinner in Saariselkä, a restaurant tour in Rovaniemi and berry picking in Luosto.",
       "imageAlt": "Fried vendace on mashed potato with pickled cucumber, diced beetroot and a dip at Riipisen Riistaravintola in Ruka, October 2026",
       "primaryCta": "See all on GetYourGuide",
       "h1": "Lapland food tours and dining experiences"
@@ -2682,12 +2682,12 @@
         {
           "n": "01",
           "title": "A small group",
-          "body": "In Inari and Rovaniemi there are at most 8 people in a group. The Luosto berry tour is just for your party."
+          "body": "In Rovaniemi there are at most 8 people in a group. The Luosto berry tour is just for your party."
         },
         {
           "n": "02",
           "title": "A local guide",
-          "body": "Your guides are a Sámi reindeer herding family, a food guide from Rovaniemi and a guide who knows where berries grow in Luosto."
+          "body": "In Rovaniemi a local food guide goes with you, and in Luosto a guide who knows where the berries grow."
         },
         {
           "n": "03",
@@ -2703,26 +2703,26 @@
     "checkAvailability": "See free dates",
     "tours": [
       {
-        "name": "Sámi family reindeer farm and lunch",
-        "description": "Four hours with a Sámi reindeer herding family in Inari. You make a craft, feed the reindeer and eat a lunch cooked by the family.",
+        "name": "Wilderness dinner in Saariselkä",
+        "description": "A three-course dinner in a wilderness restaurant with a live fire. Before the meal you take a short walk to look for the northern lights.",
         "highlights": [
-          "Make your own souvenir from reindeer hide, bone and antler",
-          "Feed the reindeer in their enclosure",
-          "Hear about reindeer herding and Sámi life",
-          "Home-cooked lunch with coffee or tea",
-          "Transport from Inari village, at most 8 people"
+          "Starters, venison, smoked salmon, mashed potatoes and a dessert",
+          "You help yourself from a buffet",
+          "Car transport there and back",
+          "Warm clothes for the walk if you need them",
+          "Not suitable if you have several food allergies"
         ],
-        "location": "Inari",
-        "season": "Year-round",
-        "duration": "4 hours"
+        "location": "Saariselkä",
+        "season": "see dates",
+        "duration": "3 hours"
       },
       {
         "name": "Rovaniemi food tour",
-        "description": "You visit five restaurants in central Rovaniemi with a guide. Together the tastings make a full meal.",
+        "description": "You visit local restaurants in central Rovaniemi with a guide. Together the tastings make a full meal.",
         "highlights": [
           "Salmon soup, sautéed reindeer and a dessert",
-          "Five restaurants in 3.5 hours, at most 8 people",
-          "Pickup at four places to stay",
+          "Four tastings in 3.5 hours, at most 8 people",
+          "Pickup at three places",
           "Vegetarian food if you ask in advance",
           "Guided in English"
         ],
@@ -2746,12 +2746,12 @@
       }
     ],
     "imageLabels": {
-      "reindeerInari": "Pictured: a reindeer on the Ivalo–Inari road, October 2026",
+      "saariselkaPlate": "Pictured: a plate of Lapland starters, Kieppi, Saariselkä, October 2026",
       "fineDining": "Pictured: cured Arctic char, Kappeli, Helsinki",
       "foraging": "Pictured: a berry-picking rake, Taipalsaari"
     },
     "imageAlts": {
-      "reindeerInari": "Pictured: a reindeer by the road between Ivalo and Inari, October 2026"
+      "saariselkaPlate": "Pictured: a plate of Lapland starters, Kieppi, Saariselkä, October 2026"
     }
   },
   "michelinDining": {
@@ -2863,7 +2863,7 @@
           "hours": "30 November 2026 to 28 February 2027 daily 12:00–23:00. 1–21 March Monday to Saturday 12:00–23:00, Sunday 16:00–23:00. 22 March to 3 April daily 16:00–23:00.",
           "booking": "Book a table at nili.fi.",
           "rating": "4.5",
-          "ratingCount": "3,112 reviews"
+          "ratingCount": "3,244 reviews"
         },
         {
           "name": "Restaurant Aanaar",
@@ -2874,7 +2874,7 @@
           "hours": "The kitchen is open daily 17:00–22:00. Order a menu before 21:00. The bar is open until midnight.",
           "booking": "Book a table at restaurantaanaar.fi. In winter book early.",
           "rating": "4.8",
-          "ratingCount": "487 reviews"
+          "ratingCount": "494 reviews"
         },
         {
           "name": "Rakas Restaurant & Bar",
@@ -2920,7 +2920,7 @@
       "tourPrefix": "Would you like to eat with a guide?",
       "tourLabel": "See food tours"
     },
-    "sources": "Sources. MICHELIN Guide Nordic Countries 2026. The restaurants' own sites, 25 December 2026. Google reviews, 9 November 2026."
+    "sources": "Sources. MICHELIN Guide Nordic Countries 2026. The restaurants' own sites, 25 December 2026. Google reviews, 28 December 2026, Rakas 9 November 2026."
   },
   "about": {
     "title": "About LaplandFood",

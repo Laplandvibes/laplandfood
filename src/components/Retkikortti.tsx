@@ -9,12 +9,12 @@ export interface Retki { name: string; description: string; highlights: string[]
 
 /**
  * Kolme varattavaa retkeä. Jokainen kortti vie yhteen GetYourGuiden tuotteeseen, jonka aihe ja paikka ovat samat kuin kortissa.
- * Polut GYG-katalogista (_gyg-catalog/catalog.json, luettu 30.7.2026): Inari t1303463 (4 h), Rovaniemi t1101825 (3,5 h), Luosto t1247324 (3 h).
+ * Varaussivut avattu ja luettu selaimessa 31.12.2026: Saariselkä t834694 (3 h), Rovaniemi t1101825 (3,5 h), Luosto t1247324 (3 h). Inarin porotila t1303463 poistui myynnistä.
  * Kuvat eivät ole retkien omia: niissä on sama asia kuin retkellä, ja sivun lopussa kerrotaan, mitä kuvassa on ja missä.
  * Hintaa ei näytetä, koska sitä ei ole luettu tänään varauskanavasta. Palkissa on siksi varauspaikka.
  */
 export const RETKET: readonly { sid: string; polku: string; kuva: KuvaNimi; kohta?: string; kuvateksti: string }[] = [
-  { sid: 'tour_sami_culture', polku: 'inari-l245909/inari-sami-reindeer-herding-family-workshop-visitlunch-t1303463', kuva: 'tour-reindeer-inari', kuvateksti: 'foodTours.imageLabels.reindeerInari' },
+  { sid: 'tour_wilderness_dinner', polku: 'saariselka-l181615/saariselka-wilderness-dinner-chef-s-special-evening-t834694', kuva: 'tour-saariselka-lautanen', kuvateksti: 'foodTours.imageLabels.saariselkaPlate' },
   { sid: 'tour_arctic_fine_dining', polku: 'rovaniemi-l2653/rovaniemi-insider-guided-food-tour-with-5-tastings-t1101825', kuva: 'tour-fine-dining', kuvateksti: 'foodTours.imageLabels.fineDining' },
   { sid: 'tour_foraging', polku: 'luosto-l209112/luosto-guided-berry-picking-tour-with-local-expert-t1247324', kuva: 'mustikan-poiminta', kuvateksti: 'foodTours.imageLabels.foraging' },
 ];

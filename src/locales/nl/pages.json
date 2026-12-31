@@ -1463,9 +1463,9 @@
       "p4": "In een restaurant zien dezelfde gerechten er anders uit dan thuis. De recepten op deze pagina zijn voor de keuken thuis.",
       "p5Prefix": "Over eten in restaurants schrijven we op de pagina",
       "p5ModernLabel": "Nieuwe Laplandse keuken",
-      "p5Mid": ". Wilt u bij een Samische familie eten, bekijk dan",
-      "p5ToursLabel": "de rendierboerderij met lunch in Inari",
-      "p5Suffix": " op de pagina met foodtours."
+      "p5Mid": ". Diners en tours die u kunt boeken, staan op de pagina",
+      "p5ToursLabel": "Foodtours",
+      "p5Suffix": "."
     },
     "methods": {
       "kicker": "Voordat er fornuizen waren",
@@ -2666,12 +2666,12 @@
   },
   "foodTours": {
     "title": "Foodtours en eetbelevingen in Lapland",
-    "description": "Drie culinaire tochten in Lapland. Lunch bij een rendierhoudersfamilie in Inari, een restauranttour in Rovaniemi en bessen plukken in Luosto.",
+    "description": "Drie culinaire tochten in Lapland. Diner in de wildernis in Saariselkä, een restauranttour in Rovaniemi en bessen plukken in Luosto.",
     "hero": {
       "eyebrow": "Gids",
       "title": "Foodtours en eetbelevingen",
       "titleHighlight": "in Lapland",
-      "subtitle": "Drie tours die u kunt boeken. Lunch bij een rendierhoudersgezin in Inari, een restaurantronde in Rovaniemi en een bessentocht in Luosto.",
+      "subtitle": "Drie tours die u kunt boeken. Een diner in de wildernis in Saariselkä, een restaurantronde in Rovaniemi en een bessentocht in Luosto.",
       "imageAlt": "Gebakken kleine marenen op aardappelpuree met augurk, blokjes rode biet en een dipsaus bij Riipisen Riistaravintola in Ruka, oktober 2026",
       "primaryCta": "Bekijk alles op GetYourGuide",
       "h1": "Foodtours en eetbelevingen in Lapland"
@@ -2682,12 +2682,12 @@
         {
           "n": "01",
           "title": "Een kleine groep",
-          "body": "In Inari en Rovaniemi telt de groep hoogstens 8 mensen. De bessentocht in Luosto is alleen voor uw eigen gezelschap."
+          "body": "In Rovaniemi telt de groep hoogstens 8 mensen. De bessentocht in Luosto is alleen voor uw eigen gezelschap."
         },
         {
           "n": "02",
           "title": "Een lokale gids",
-          "body": "De gidsen zijn een Samisch rendierhoudersgezin, een foodgids uit Rovaniemi en een gids die de bessenplekken van Luosto kent."
+          "body": "In Rovaniemi gaat een lokale foodgids mee en in Luosto een gids die de bessenplekken kent."
         },
         {
           "n": "03",
@@ -2703,26 +2703,26 @@
     "checkAvailability": "Bekijk vrije dagen",
     "tours": [
       {
-        "name": "Samische rendierboerderij en lunch",
-        "description": "Vier uur bij een Samisch rendierhoudersgezin in Inari. U maakt een handwerkje, voert de rendieren en eet een lunch die het gezin heeft gemaakt.",
+        "name": "Diner in de wildernis in Saariselkä",
+        "description": "Een driegangendiner in een restaurant in de wildernis, bij het vuur. Voor het eten maakt u een korte wandeling om te kijken of er noorderlicht is.",
         "highlights": [
-          "U maakt zelf een aandenken van rendierhuid, bot en gewei",
-          "U voert rendieren in een omheining",
-          "U hoort over de rendierhouderij en het leven van de Sami",
-          "Zelfgemaakte lunch met koffie of thee",
-          "Vervoer vanuit het dorp Inari, hoogstens 8 mensen"
+          "Voorgerechten, wild, gerookte zalm, aardappelpuree en een nagerecht",
+          "Het eten is een buffet",
+          "Vervoer met de auto, heen en terug",
+          "Warme kleding voor de wandeling als u die nodig hebt",
+          "Niet geschikt bij meerdere voedselallergieën"
         ],
-        "location": "Inari",
-        "season": "Het hele jaar",
-        "duration": "4 uur"
+        "location": "Saariselkä",
+        "season": "bekijk data",
+        "duration": "3 uur"
       },
       {
         "name": "Foodtour in Rovaniemi",
-        "description": "U gaat met een gids langs vijf restaurants in het centrum van Rovaniemi. De proefhapjes vormen samen een hele maaltijd.",
+        "description": "U gaat met een gids langs restaurants in het centrum van Rovaniemi. De proefhapjes vormen samen een hele maaltijd.",
         "highlights": [
           "Zalmsoep, gebakken rendier en een nagerecht",
-          "Vijf restaurants in 3,5 uur, hoogstens 8 mensen",
-          "Ophalen bij vier accommodaties",
+          "Vier proeverijen in 3,5 uur, hoogstens 8 mensen",
+          "Ophalen op drie plekken",
           "Vegetarisch eten als u er vooraf om vraagt",
           "Begeleiding in het Engels"
         ],
@@ -2746,12 +2746,12 @@
       }
     ],
     "imageLabels": {
-      "reindeerInari": "Op de foto: rendier op de weg Ivalo–Inari, oktober 2026",
+      "saariselkaPlate": "Op de foto: bord met Laplandse voorgerechten, Kieppi, Saariselkä, oktober 2026",
       "fineDining": "Op de foto: gemarineerde riddervis, Kappeli, Helsinki",
       "foraging": "Op de foto: bessenplukker, Taipalsaari"
     },
     "imageAlts": {
-      "reindeerInari": "Op de foto: een rendier langs de weg tussen Ivalo en Inari, oktober 2026"
+      "saariselkaPlate": "Op de foto: bord met Laplandse voorgerechten, Kieppi, Saariselkä, oktober 2026"
     }
   },
   "michelinDining": {
@@ -2863,7 +2863,7 @@
           "hours": "Van 30 november 2026 tot en met 28 februari 2027 elke dag 12.00–23.00. Van 1 tot en met 21 maart op maandag tot en met zaterdag 12.00–23.00 en op zondag 16.00–23.00. Van 22 maart tot en met 3 april elke dag 16.00–23.00.",
           "booking": "Reserveer een tafel op nili.fi.",
           "rating": "4,5",
-          "ratingCount": "3.112 beoordelingen"
+          "ratingCount": "3.244 beoordelingen"
         },
         {
           "name": "Restaurant Aanaar",
@@ -2874,7 +2874,7 @@
           "hours": "De keuken is elke dag open, 17.00–22.00. Bestel een menu vóór 21.00. De bar is open tot middernacht.",
           "booking": "Reserveer een tafel op restaurantaanaar.fi. Reserveer in de winter op tijd.",
           "rating": "4,8",
-          "ratingCount": "487 beoordelingen"
+          "ratingCount": "494 beoordelingen"
         },
         {
           "name": "Rakas Restaurant & Bar",
@@ -2920,7 +2920,7 @@
       "tourPrefix": "Wilt u met een gids eten?",
       "tourLabel": "Bekijk foodtours"
     },
-    "sources": "Bronnen. MICHELIN Gids Noordse landen 2026. Eigen sites van de restaurants op 25 december 2026. Google-beoordelingen op 9 november 2026."
+    "sources": "Bronnen. MICHELIN Gids Noordse landen 2026. Eigen sites van de restaurants op 25 december 2026. Google-beoordelingen op 28 december 2026, Rakas op 9 november 2026."
   },
   "about": {
     "title": "Over LaplandFood",

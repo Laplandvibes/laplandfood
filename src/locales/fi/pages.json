@@ -1464,9 +1464,9 @@
       "p4": "Ravintolassa samat ruoat näyttävät erilaisilta kuin kotona. Tämän sivun reseptit ovat kotiruokaa.",
       "p5Prefix": "Ravintolaruoasta kerromme sivulla",
       "p5ModernLabel": "Uusi lappilainen ruoka",
-      "p5Mid": ". Jos haluat syödä saamelaisperheen luona, katso",
-      "p5ToursLabel": "porotila ja lounas Inarissa",
-      "p5Suffix": " retkisivulta."
+      "p5Mid": ". Varattavat illalliset ja ruokaretket ovat sivulla",
+      "p5ToursLabel": "Ruokaretket",
+      "p5Suffix": "."
     },
     "methods": {
       "kicker": "Ennen hellaa",
@@ -2667,12 +2667,12 @@
   },
   "foodTours": {
     "title": "Lapin ruokaretket ja ruokaelämykset",
-    "description": "Kolme ruokaretkeä Lapissa. Lounas poronhoitajaperheen luona Inarissa, ravintolakierros Rovaniemellä ja marjaretki Luostolla. Varaa verkossa.",
+    "description": "Kolme ruokaretkeä Lapissa. Erämaaillallinen Saariselällä, ravintolakierros Rovaniemellä ja marjaretki Luostolla. Varaa verkossa.",
     "hero": {
       "eyebrow": "Opas",
       "title": "Lapin ruokaretket",
       "titleHighlight": "ja ruokaelämykset",
-      "subtitle": "Kolme retkeä, jotka voit varata. Lounas poronhoitajaperheen luona Inarissa, ravintolakierros Rovaniemellä ja marjaretki Luostolla.",
+      "subtitle": "Kolme retkeä, jotka voit varata. Erämaaillallinen Saariselällä, ravintolakierros Rovaniemellä ja marjaretki Luostolla.",
       "imageAlt": "Paistettuja muikkuja perunamuusin, suolakurkun, punajuurikuutioiden ja dippikastikkeen kanssa Riipisen Riistaravintolassa Rukalla, lokakuu 2026",
       "primaryCta": "Katso kaikki GetYourGuidessa",
       "h1": "Lapin ruokaretket ja ruokaelämykset"
@@ -2683,12 +2683,12 @@
         {
           "n": "01",
           "title": "Pieni ryhmä",
-          "body": "Inarissa ja Rovaniemellä ryhmässä on enintään 8 ihmistä. Luoston marjaretkellä on vain oma porukkasi."
+          "body": "Rovaniemellä ryhmässä on enintään 8 ihmistä. Luoston marjaretkellä on vain oma porukkasi."
         },
         {
           "n": "02",
           "title": "Paikallinen opas",
-          "body": "Oppaina ovat saamelainen poronhoitajaperhe, rovaniemeläinen ruokaopas ja Luoston marjapaikat tunteva opas."
+          "body": "Rovaniemellä mukana on paikallinen ruokaopas ja Luostolla opas, joka tuntee marjapaikat."
         },
         {
           "n": "03",
@@ -2704,26 +2704,26 @@
     "checkAvailability": "Katso vapaat päivät",
     "tours": [
       {
-        "name": "Saamelaisperheen porotila ja lounas",
-        "description": "Neljä tuntia saamelaisen poronhoitajaperheen luona Inarissa. Teet käsityön, ruokit poroja ja syöt perheen tekemän lounaan.",
+        "name": "Erämaaillallinen Saariselällä",
+        "description": "Kolmen ruokalajin illallinen erämaaravintolassa, jossa palaa tuli. Ennen ruokaa kävelet lyhyen matkan ja katsot, näkyykö revontulia.",
         "highlights": [
-          "Teet itse muiston poron nahasta, luusta ja sarvesta",
-          "Ruokit poroja aitauksessa",
-          "Kuulet poronhoidosta ja saamelaisten elämästä",
-          "Kotitekoinen lounas, kahvi tai tee",
-          "Kyyti Inarin kylästä, enintään 8 ihmistä"
+          "Alkuruokia, riistaa, savulohta, perunamuusia ja jälkiruoka",
+          "Ruoka haetaan noutopöydästä",
+          "Autokuljetus sinne ja takaisin",
+          "Lämpimät vaatteet kävelylle, jos tarvitset niitä",
+          "Ei sovi, jos sinulla on monta ruoka-aineallergiaa"
         ],
-        "location": "Inari",
-        "season": "ympäri vuoden",
-        "duration": "4 tuntia"
+        "location": "Saariselkä",
+        "season": "katso päivät",
+        "duration": "3 tuntia"
       },
       {
         "name": "Rovaniemen ruokakierros",
-        "description": "Käyt oppaan kanssa viidessä ravintolassa Rovaniemen keskustassa. Maistiaisista tulee yhdessä kokonainen ateria.",
+        "description": "Käyt oppaan kanssa paikallisissa ravintoloissa Rovaniemen keskustassa. Maistiaisista tulee yhdessä kokonainen ateria.",
         "highlights": [
           "Lohikeittoa, poronkäristystä ja jälkiruoka",
-          "Viisi ravintolaa 3,5 tunnissa, enintään 8 ihmistä",
-          "Nouto neljästä majoituspaikasta",
+          "Neljä maistiaista 3,5 tunnissa, enintään 8 ihmistä",
+          "Nouto kolmesta paikasta",
           "Kasvisruokaa, kun pyydät etukäteen",
           "Opastus englanniksi"
         ],
@@ -2747,12 +2747,12 @@
       }
     ],
     "imageLabels": {
-      "reindeerInari": "Kuvassa: poro Ivalo–Inari-tiellä, lokakuu 2026",
+      "saariselkaPlate": "Kuvassa: lappilainen alkuruokalautanen, Kieppi, Saariselkä, lokakuu 2026",
       "fineDining": "Kuvassa: graavattu nieriä, Kappeli, Helsinki",
       "foraging": "Kuvassa: marjapoimuri, Taipalsaari"
     },
     "imageAlts": {
-      "reindeerInari": "Kuvassa: poro Ivalon ja Inarin välisellä tiellä, lokakuu 2026"
+      "saariselkaPlate": "Kuvassa: lappilainen alkuruokalautanen, Kieppi, Saariselkä, lokakuu 2026"
     }
   },
   "michelinDining": {
@@ -2864,7 +2864,7 @@
           "hours": "30.11.2026–28.2.2027 joka päivä klo 12–23. 1.–21.3. maanantaista lauantaihin klo 12–23, sunnuntaina klo 16–23. 22.3.–3.4. joka päivä klo 16–23.",
           "booking": "Varaa pöytä osoitteessa nili.fi.",
           "rating": "4,5",
-          "ratingCount": "3 112 arvostelua"
+          "ratingCount": "3 244 arvostelua"
         },
         {
           "name": "Restaurant Aanaar",
@@ -2875,7 +2875,7 @@
           "hours": "Keittiö on auki joka päivä klo 17–22. Tilaa menu ennen klo 21. Baari on auki klo 24 asti.",
           "booking": "Varaa pöytä osoitteessa restaurantaanaar.fi. Talvella varaa ajoissa.",
           "rating": "4,8",
-          "ratingCount": "487 arvostelua"
+          "ratingCount": "494 arvostelua"
         },
         {
           "name": "Rakas Restaurant & Bar",
@@ -2921,7 +2921,7 @@
       "tourPrefix": "Haluatko syödä oppaan kanssa?",
       "tourLabel": "Katso ruokaretket"
     },
-    "sources": "Lähteet. Pohjoismaiden Michelin-opas 2026. Ravintoloiden omat sivut 25.12.2026. Googlen arviot 9.11.2026."
+    "sources": "Lähteet. Pohjoismaiden Michelin-opas 2026. Ravintoloiden omat sivut 25.12.2026. Googlen arviot 28.12.2026, Rakas 9.11.2026."
   },
   "about": {
     "title": "Tietoa LaplandFoodista",

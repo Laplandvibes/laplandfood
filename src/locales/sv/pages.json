@@ -1463,9 +1463,9 @@
       "p4": "På restaurang ser samma rätter annorlunda ut än hemma. Recepten på den här sidan är hemlagad mat.",
       "p5Prefix": "Om restaurangmat skriver vi på sidan",
       "p5ModernLabel": "Ny mat från Lappland",
-      "p5Mid": ". Vill du äta hos en samisk familj, se",
-      "p5ToursLabel": "rengården med lunch i Enare",
-      "p5Suffix": " på sidan med matturer."
+      "p5Mid": ". Middagar och matturer som går att boka finns på sidan",
+      "p5ToursLabel": "Matturer",
+      "p5Suffix": "."
     },
     "methods": {
       "kicker": "Innan spisen fanns",
@@ -2666,12 +2666,12 @@
   },
   "foodTours": {
     "title": "Matupplevelser och matturer i Lappland",
-    "description": "Tre matturer i Lappland. Lunch hos en renskötarfamilj i Enare, en restaurangrunda i Rovaniemi och bärplockning i Luosto. Boka på nätet.",
+    "description": "Tre matturer i Lappland. Vildmarksmiddag i Saariselkä, en restaurangrunda i Rovaniemi och bärplockning i Luosto. Boka på nätet.",
     "hero": {
       "eyebrow": "Guide",
       "title": "Matupplevelser och matturer",
       "titleHighlight": "i Lappland",
-      "subtitle": "Tre turer som du kan boka. Lunch hos en renskötarfamilj i Enare, en restaurangrunda i Rovaniemi och en bärtur vid Luosto.",
+      "subtitle": "Tre turer som du kan boka. Vildmarksmiddag i Saariselkä, en restaurangrunda i Rovaniemi och en bärtur vid Luosto.",
       "imageAlt": "Stekt siklöja på potatismos med saltgurka, tärnad rödbeta och en dippsås på Riipisen Riistaravintola i Ruka, oktober 2026",
       "primaryCta": "Se alla på GetYourGuide",
       "h1": "Matupplevelser och matturer i Lappland"
@@ -2682,12 +2682,12 @@
         {
           "n": "01",
           "title": "Liten grupp",
-          "body": "I Enare och Rovaniemi är gruppen högst 8 personer. På bärturen vid Luosto är det bara ditt eget sällskap."
+          "body": "I Rovaniemi är gruppen högst 8 personer. På bärturen vid Luosto är det bara ditt eget sällskap."
         },
         {
           "n": "02",
           "title": "Lokal guide",
-          "body": "Guiderna är en samisk renskötarfamilj, en matguide från Rovaniemi och en guide som känner till bärställena vid Luosto."
+          "body": "I Rovaniemi följer en lokal matguide med, och i Luosto en guide som känner till bärställena."
         },
         {
           "n": "03",
@@ -2703,26 +2703,26 @@
     "checkAvailability": "Se lediga dagar",
     "tours": [
       {
-        "name": "Samisk rengård och lunch",
-        "description": "Fyra timmar hos en samisk renskötarfamilj i Enare. Du gör ett hantverk, matar renar och äter lunch som familjen har lagat.",
+        "name": "Vildmarksmiddag i Saariselkä",
+        "description": "En trerättersmiddag i en vildmarksrestaurang där elden brinner. Före maten går ni en kort promenad och ser om norrskenet syns.",
         "highlights": [
-          "Du gör själv ett minne av renskinn, ben och horn",
-          "Du matar renar i hägnet",
-          "Du får höra om renskötsel och samernas liv",
-          "Hemlagad lunch med kaffe eller te",
-          "Transport från byn Enare, högst 8 personer"
+          "Förrätter, vilt, rökt lax, potatismos och en dessert",
+          "Maten serveras som buffé",
+          "Transport med bil dit och tillbaka",
+          "Varma kläder till promenaden om du behöver",
+          "Passar inte om du har flera matallergier"
         ],
-        "location": "Inari",
-        "season": "Året runt",
-        "duration": "4 timmar"
+        "location": "Saariselkä",
+        "season": "se datum",
+        "duration": "3 timmar"
       },
       {
         "name": "Matvandring i Rovaniemi",
-        "description": "Med en guide besöker du fem restauranger i centrala Rovaniemi. Smakbitarna blir tillsammans en hel måltid.",
+        "description": "Med en guide besöker du lokala restauranger i centrala Rovaniemi. Smakbitarna blir tillsammans en hel måltid.",
         "highlights": [
           "Laxsoppa, renskav och en dessert",
-          "Fem restauranger på 3,5 timmar, högst 8 personer",
-          "Upphämtning vid fyra boenden",
+          "Fyra smakprov på 3,5 timmar, högst 8 personer",
+          "Upphämtning på tre ställen",
           "Vegetarisk mat om du ber om det i förväg",
           "Guidning på engelska"
         ],
@@ -2746,12 +2746,12 @@
       }
     ],
     "imageLabels": {
-      "reindeerInari": "På bilden: en ren på vägen Ivalo–Enare, oktober 2026",
+      "saariselkaPlate": "På bilden: förrättstallrik från Lappland, Kieppi, Saariselkä, oktober 2026",
       "fineDining": "På bilden: gravad röding, Kappeli, Helsingfors",
       "foraging": "På bilden: bärplockare, Taipalsaari"
     },
     "imageAlts": {
-      "reindeerInari": "På bilden: en ren vid vägen mellan Ivalo och Enare, oktober 2026"
+      "saariselkaPlate": "På bilden: förrättstallrik från Lappland, Kieppi, Saariselkä, oktober 2026"
     }
   },
   "michelinDining": {
@@ -2863,7 +2863,7 @@
           "hours": "30 november 2026 till 28 februari 2027 varje dag 12–23. 1–21 mars måndag till lördag 12–23, söndag 16–23. 22 mars till 3 april varje dag 16–23.",
           "booking": "Boka bord på nili.fi.",
           "rating": "4,5",
-          "ratingCount": "3 112 recensioner"
+          "ratingCount": "3 244 recensioner"
         },
         {
           "name": "Restaurant Aanaar",
@@ -2874,7 +2874,7 @@
           "hours": "Köket är öppet varje dag 17–22. Beställ menyn före klockan 21. Baren är öppen till midnatt.",
           "booking": "Boka bord på restaurantaanaar.fi. Boka i god tid på vintern.",
           "rating": "4,8",
-          "ratingCount": "487 recensioner"
+          "ratingCount": "494 recensioner"
         },
         {
           "name": "Rakas Restaurant & Bar",
@@ -2920,7 +2920,7 @@
       "tourPrefix": "Vill du äta med en guide?",
       "tourLabel": "Se matturerna"
     },
-    "sources": "Källor. Michelinguiden Norden 2026. Restaurangernas egna sajter den 25 december 2026. Omdömen på Google den 9 november 2026."
+    "sources": "Källor. Michelinguiden Norden 2026. Restaurangernas egna sajter den 25 december 2026. Omdömen på Google den 28 december 2026, Rakas den 9 november 2026."
   },
   "about": {
     "title": "Om LaplandFood",

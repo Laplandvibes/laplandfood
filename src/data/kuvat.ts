@@ -98,6 +98,6 @@ export const KUVAT = {
   'tech-whole-ingredient-saariselka': { w: [480, 800, 1200], s: [1200, 900] },
   'tour-fine-dining': { w: [480, 800, 1200], s: [1200, 900] },
   'tour-foraging': { w: [480, 800, 1200], s: [1200, 900] },
-  'tour-reindeer-inari': { w: [480, 800, 1200], s: [1200, 900] },
+  'tour-saariselka-lautanen': { w: [480, 800, 1200], s: [1600, 1067] },
 } as const satisfies Record<string, { w: readonly number[]; s: readonly [number, number] }>;
 export type KuvaNimi = keyof typeof KUVAT;
