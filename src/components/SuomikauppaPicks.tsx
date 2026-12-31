@@ -395,7 +395,7 @@ const PRODUCTS: Record<SuomikauppaPicksVariant, Product[]> = {
       sid: 'food_guide_coffee_pot',
       handle: 'muurikka-nuotiokahvipannu-1-5-l',
       brand: 'Muurikka',
-      name: 'Nuotiokahvipannu 1,5 l',
+      name: 'Nuotiokahvipannu 1,5\u00a0l',
       desc: {
         en: 'The campfire coffee pot itself',
         fi: 'Itse nuotiokahvipannu',
