@@ -228,7 +228,7 @@ main.lv-light .ev-osio[id] { scroll-margin-top: 72px; }
 /* Kasvukausi kuukausina: kypsä aika pinkkinä palkkina */
 .fd-kausi { margin-top: 4px; }
 .fd-kausi ol { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 3px; list-style: none; padding: 0; margin: 0; }
-.fd-kausi li { display: grid; gap: 5px; text-align: center; font-size: 12.5px; font-weight: 600; line-height: 1; color: #475569; }
+.fd-kausi li { display: grid; gap: 5px; text-align: center; font-size: 12.5px; font-weight: 600; line-height: 1; color: #334155; }
 .fd-kausi li::before { content: ""; height: 12px; border-radius: 4px; background: #DCE9F7; }
 .fd-kausi li[data-kypsa="1"] { color: #0F172A; font-weight: 750; }
 .fd-kausi li[data-kypsa="1"]::before { background: #DB2777; }
@@ -332,7 +332,7 @@ main.lv-light .ev-osio[id] { scroll-margin-top: 72px; }
 .fd-vuosi { overflow: hidden; padding: 0; }
 .fd-vuosi-valitsin { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1px; background: #C9DAEE; border-bottom: 1px solid #C9DAEE; }
 .fd-vuosi-valitsin button { position: relative; display: grid; align-content: center; gap: 2px; min-height: 58px; padding: 8px 2px; border: 0; background: #F4F8FD; font: 700 13.8px/1.15 var(--font-body); letter-spacing: -.012em; color: #14325C; text-align: center; cursor: pointer; transition: background-color .18s ease, color .18s ease; }
-.fd-vuosi-valitsin button small { font-size: 12.5px; font-weight: 600; line-height: 1.15; color: #475569; }
+.fd-vuosi-valitsin button small { font-size: 12.5px; font-weight: 600; line-height: 1.15; color: #334155; }
 .fd-vuosi-valitsin button:hover { background: #EAF2FB; }
 .fd-vuosi-valitsin button[aria-selected="true"] { background: #002F6C; color: #fff; }
 .fd-vuosi-valitsin button[aria-selected="true"] small { color: #DCE9F7; }
@@ -430,7 +430,7 @@ main.lv-light .ev-osio[id] { scroll-margin-top: 72px; }
 .fd-ainekset label { display: flex; align-items: center; gap: 13px; min-height: 50px; padding: 8px 0; font-size: 17.5px; line-height: 1.38; color: #0F172A; cursor: pointer; }
 .fd-ainekset input { appearance: none; flex: none; width: 26px; height: 26px; margin: 0; border: 2px solid #9DB4D2; border-radius: 8px; background: #fff; cursor: pointer; }
 .fd-ainekset input:checked { border-color: #002F6C; background: #002F6C url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.6 4.6L19 7.5'/%3E%3C/svg%3E") center / 18px no-repeat; }
-.fd-ainekset input:checked + span { color: #475569; text-decoration: line-through; text-decoration-color: #9DB4D2; }
+.fd-ainekset input:checked + span { color: #334155; text-decoration: line-through; text-decoration-color: #9DB4D2; }
 .fd-ohje { counter-reset: v; list-style: none; padding: 0; margin: 0; }
 .fd-ohje li { counter-increment: v; display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 4px; padding: 15px 0; border-top: 1px solid #DBE6F2; font-size: 19px; line-height: 1.48; color: #0F172A; text-wrap: pretty; }
 .fd-ohje li:first-child { border-top: 0; padding-top: 8px; }
@@ -539,8 +539,10 @@ main.lv-light .ev-osio[id] { scroll-margin-top: 72px; }
 .fd-paikka header { display: flex; align-items: flex-start; justify-content: space-between; gap: 14px; }
 .fd-paikka h3 { font-size: 23px; font-weight: 750; line-height: 1.16; letter-spacing: -.02em; color: #0F172A; }
 .fd-paikka header p { margin-top: 3px; font-size: 15.5px; line-height: 1.4; color: #334155; }
-.fd-arvio { flex: none; display: grid; justify-items: end; gap: 1px; font-size: 14px; line-height: 1.25; color: #334155; text-align: right; }
-.fd-arvio b { font-size: 24px; font-weight: 780; line-height: 1; letter-spacing: -.02em; color: #002F6C; }
+.fd-arvio { flex: none; display: grid; justify-items: end; gap: 2px; font-size: 14.5px; font-weight: 600; line-height: 1.25; color: #0F172A; text-align: right; }
+.fd-arvio b { font-size: 24px; font-weight: 780; line-height: 1; letter-spacing: -.02em; color: #0F172A; }
+/* Pinkki tähti kertoo heti, että luku on arvosana (Vesa 31.12.2026). */
+.fd-arvio b::before { content: "★" / ""; margin-right: 5px; font-size: 22px; color: #DB2777; }
 .fd-paikka > p { font-size: 16.5px; line-height: 1.52; }
 .fd-paikka dl > div { display: grid; gap: 2px; padding: 11px 0; border-top: 1px solid #DBE6F2; }
 .fd-paikka dt { font-size: 15px; font-weight: 750; color: #002F6C; }
@@ -568,7 +570,7 @@ main.lv-light .ev-osio[id] { scroll-margin-top: 72px; }
   .fd-luvut--rivit > div:nth-child(3n + 1) { padding-left: 0; border-left: 0; }
   .fd-luvut--rivit > div:nth-child(3n) { padding-right: 0; }
 }
-.fd-luvut .fd-lahde { display: block; margin-top: 3px; font-size: 14.5px; line-height: 1.4; color: #475569; }
+.fd-luvut .fd-lahde { display: block; margin-top: 3px; font-size: 14.5px; line-height: 1.4; color: #334155; }
 
 /* ── Jatka tästä: kolme tekoa samassa paneelissa ── */
 .fd-jatka { display: grid; }
