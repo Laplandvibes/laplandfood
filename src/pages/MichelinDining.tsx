@@ -127,7 +127,7 @@ export default function MichelinDining() {
               <article key={r.name} id={`lapland-room-${i}`} className="fd-paneeli fd-paikka">
                 <header>
                   <div><h3>{r.name}</h3><p>{r.address}</p></div>
-                  {r.rating && <p className="fd-arvio"><b>{r.rating}</b><span>{n('rating')}</span><span>{r.ratingCount}</span></p>}
+                  {r.rating && <p className="fd-arvio"><b><i aria-hidden="true">★</i>{r.rating}</b><span>{n('rating')}</span><span>{r.ratingCount}</span></p>}
                 </header>
                 <p>{r.angle}</p>
                 <dl>

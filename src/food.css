@@ -542,7 +542,7 @@ main.lv-light .ev-osio[id] { scroll-margin-top: 72px; }
 .fd-arvio { flex: none; display: grid; justify-items: end; gap: 2px; font-size: 14.5px; font-weight: 600; line-height: 1.25; color: #0F172A; text-align: right; }
 .fd-arvio b { font-size: 24px; font-weight: 780; line-height: 1; letter-spacing: -.02em; color: #0F172A; }
 /* Pinkki tähti kertoo heti, että luku on arvosana (Vesa 31.12.2026). */
-.fd-arvio b::before { content: "★" / ""; margin-right: 5px; font-size: 22px; color: #DB2777; }
+.fd-arvio i { margin-right: 5px; font-size: 22px; font-style: normal; color: #DB2777; }
 .fd-paikka > p { font-size: 16.5px; line-height: 1.52; }
 .fd-paikka dl > div { display: grid; gap: 2px; padding: 11px 0; border-top: 1px solid #DBE6F2; }
 .fd-paikka dt { font-size: 15px; font-weight: 750; color: #002F6C; }
