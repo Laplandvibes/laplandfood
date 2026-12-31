@@ -1,25 +1,25 @@
 # LaplandFood
 
-> A field guide to Finnish food culture: where the ingredients come from, what the recipes taste like, the Michelin scene and food tours in Lapland.
+> What people eat in Lapland, where the ingredients come from and how to cook the dishes at home. The site covers reindeer, lake fish, wild berries, mushrooms and herbs, seven recipe pages, everyone's rights for berry pickers, mushroom safety, restaurants and three food tours that can be booked. Prices and opening hours show the date they were checked, and figures show their source.
 
 ## Main pages
 
-- [Home](https://laplandfood.com/): How Finland eats: recipes, Michelin and tours
-- [Local Ingredients](https://laplandfood.com/local-ingredients): Where Lapland's ingredients come from
-- [Finnish Berries](https://laplandfood.com/berries): The four wild berries of the Finnish kitchen, with a guide for each
-- [Cloudberry](https://laplandfood.com/cloudberry): The Arctic berry no one can farm
-- [Bilberry](https://laplandfood.com/bilberry): Finland's wild blueberry and how it differs from the farmed one
-- [Lingonberry](https://laplandfood.com/lingonberry): The tart red berry beside every reindeer plate
-- [Sea Buckthorn](https://laplandfood.com/sea-buckthorn): The sour orange berry of the Bothnian coast
-- [Traditional Recipes](https://laplandfood.com/traditional-recipes): Traditional Finnish and Lapland recipes
-- [Lohikeitto, Finnish salmon soup](https://laplandfood.com/lohikeitto): The creamy recipe, a clear butter version, a home-made stock and where to eat it in Lapland
-- [Poronkäristys, sautéed reindeer](https://laplandfood.com/poronkaristys): The reindeer herders' recipe, the oven method, prices and where to eat it in Lapland
-- [Leipäjuusto, Finnish squeaky cheese](https://laplandfood.com/leipajuusto): Warm with cloudberry jam, in coffee or in a salad, and how to make it from milk
-- [Modern Lapland](https://laplandfood.com/modern-lapland): Modern Lapland food scene
-- [Foraging Guide](https://laplandfood.com/foraging-guide): Foraging berries, mushrooms and wild food
-- [Food Tours](https://laplandfood.com/food-tours): Food tours in Lapland
-- [Michelin Dining](https://laplandfood.com/michelin-dining): The Michelin scene in Finland and Lapland
-- [About](https://laplandfood.com/about): About the site
+- [Home](https://laplandfood.com/): Six guides, eight Sámi seasons and what is eaten in each, berries and bookable tours
+- [Ingredients](https://laplandfood.com/local-ingredients/): Reindeer, cloudberry, forest berries, fish, mushrooms and herbs, with seasons and uses. Lake fish must be cooked or frozen before eating
+- [Finnish berries](https://laplandfood.com/berries/): When cloudberry, bilberry, lingonberry and sea buckthorn ripen, and six other berries
+- [Cloudberry](https://laplandfood.com/cloudberry/): Where it grows, when to pick, taste, price per kilo in October 2026 and why it is not farmed
+- [Bilberry](https://laplandfood.com/bilberry/): How it differs from the farmed blueberry, its season, and herb paris, the poisonous plant it can be confused with
+- [Lingonberry](https://laplandfood.com/lingonberry/): Season, how it differs from cranberry, and lily of the valley, the poisonous plant it can be confused with
+- [Sea buckthorn](https://laplandfood.com/sea-buckthorn/): Grows on the coast of the Gulf of Bothnia, not in the forests of Lapland. Season, picking and uses
+- [Sámi food and traditional recipes](https://laplandfood.com/traditional-recipes/): Bidos, gahkku bread, lake fish soup and berry kissel, and where the Sámi live
+- [Lohikeitto, Finnish salmon soup](https://laplandfood.com/lohikeitto/): Creamy recipe, clear butter version, fish stock, and prices in six Lapland restaurants
+- [Poronkäristys, sautéed reindeer](https://laplandfood.com/poronkaristys/): Recipe for the pan and the oven, side dishes and restaurants
+- [Leipäjuusto, Finnish squeaky cheese](https://laplandfood.com/leipajuusto/): Four recipes, one of them for making the cheese at home
+- [Modern Lapland food](https://laplandfood.com/modern-lapland/): Four modern dishes and five words found on menus
+- [Foraging guide](https://laplandfood.com/foraging-guide/): Safety first. Five deadly mushrooms, the Finnish Poison Information Centre (0800 147 111, open 24 hours), five species, a month by month calendar and what everyone's rights allow
+- [Michelin restaurants in Finland](https://laplandfood.com/michelin-dining/): The eight starred restaurants of the 2026 guide, all in southern Finland, and three restaurants in Lapland with opening hours
+- [Food tours](https://laplandfood.com/food-tours/): A reindeer herding family and lunch in Inari, a restaurant tour in Rovaniemi and berry picking in Luosto, with duration, place and booking link
+- [About](https://laplandfood.com/about/): How topics are chosen, where figures come from and how the site is funded
 
 ## Languages
 
@@ -27,6 +27,6 @@ English (default, no prefix), Finnish (/fi/), Swedish (/sv/), German (/de/), Fre
 
 ## Network
 
-- [LaplandVibes hub](https://laplandvibes.com/): This site is part of the LaplandVibes network
-- [Sitemap](https://laplandfood.com/sitemap.xml)
+- Hub: https://laplandvibes.com/
+- Sitemap: https://laplandfood.com/sitemap.xml
 - Contact: info@laplandvibes.com

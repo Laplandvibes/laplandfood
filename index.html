@@ -5,7 +5,7 @@
     <script>
       (function () {
         try {
-          var T = {"en":"LaplandFood, How Finland Eats: Ingredients, Recipes, Michelin & Food Tours","fi":"LaplandFood, Suomen ruoka: raaka-aineet, reseptit, Michelin ja ruokakierroksia","de":"LaplandFood, Wie Finnland isst: Zutaten, Rezepte, Michelin & Foodtouren","ja":"LaplandFood、フィンランドの食：食材、レシピ、ミシュランとフードツアー","es":"LaplandFood, la comida en Finlandia: ingredientes, recetas, Michelin y tours gastronómicos","pt-br":"LaplandFood, como a Finlândia come: ingredientes, receitas, Michelin e tours gastronômicos","zh-cn":"LaplandFood，芬兰美食：食材、食谱、米其林与美食之旅","kr":"LaplandFood, 핀란드의 음식: 재료, 레시피, 미슐랭과 푸드 투어","fr":"LaplandFood, comment la Finlande mange : ingrédients, recettes, Michelin et tours gastronomiques","it":"LaplandFood, come mangia la Finlandia: ingredienti, ricette, Michelin e tour gastronomici","nl":"LaplandFood, hoe Finland eet: ingrediënten, recepten, Michelin en culinaire tours","sv":"LaplandFood, så äter Finland: råvaror, recept, Michelin och matturer"};
+          var T = {"en":"Finnish Food and Lapland Food, What the North Really Eats","fi":"Suomalainen ruoka ja ruokakulttuuri, mitä Lapissa syödään","de":"Finnisches Essen, Spezialitäten und Küche aus Lappland","ja":"フィンランドの食べ物と料理、ラップランドの食文化","es":"Comida finlandesa de Laponia, platos típicos del norte","pt-br":"Comida finlandesa da Lapônia, pratos típicos do extremo norte","zh-cn":"芬兰美食，拉普兰传统食物与饮食文化","kr":"핀란드 음식과 전통음식, 라플란드의 식문화","fr":"Cuisine finlandaise de Laponie, plats typiques du Grand Nord","it":"Piatti tipici finlandesi, la cucina della Lapponia","nl":"Fins eten, typische gerechten uit Lapland","sv":"Finsk mat från Lappland, så äter man i norra Finland"};
           var path = location.pathname || '/';
           var map = { fi: 'fi', de: 'de', ja: 'ja', es: 'es', br: 'pt-br', cn: 'zh-cn', kr: 'kr', fr: 'fr', it: 'it', nl: 'nl', sv: 'sv' };
           var loc = 'en';
@@ -16,7 +16,7 @@
           // reitti kantaa yha kuoren EN-oletusta (= esirenderoimaton reitti). Vertailu tehdaan
           // readyState 'interactive' -hetkella, kun title-elementti on jasennetty.
           // Lahde: scripts/lib/otsikkovartija.mjs, ala muokkaa kasin.
-          var oletus = "LaplandFood: How Finland’s North Eats";
+          var oletus = "Finnish Food and Lapland Food, What the North Really Eats";
           var aseta = function () {
             try {
               var nyt = (document.title || '').trim();
@@ -86,20 +86,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <meta name="author" content="LaplandVibes editorial team" />
-    <meta name="description" content="A field guide to Finnish food culture: where the ingredients come from, what the recipes taste like, the Michelin scene and food tours in Lapland." />
-    <title>LaplandFood: How Finland’s North Eats</title>
+    <meta name="description" content="Reindeer, cloudberries, Arctic char and the Sámi table. A field guide to Finnish Lapland’s food culture, from foraging forests to Michelin rooms." />
+    <title>Finnish Food and Lapland Food, What the North Really Eats</title>
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="LaplandFood" />
-    <meta property="og:title" content="LaplandFood: How Finland Eats" />
-    <meta property="og:description" content="Finnish food culture, traditional Sami recipes, Lapland’s Michelin scene, and food tours worth booking. Written from the inside." />
+    <meta property="og:title" content="Finnish Food and Lapland Food, What the North Really Eats" />
+    <meta property="og:description" content="Reindeer, cloudberries, Arctic char and the Sámi table. A field guide to Finnish Lapland’s food culture, from foraging forests to Michelin rooms." />
     <meta property="og:url" content="https://laplandfood.com/" />
     <meta property="og:locale" content="en_US" />
     <!-- Twitter Card -->
     <meta name="twitter:site" content="@laplandvibes" />
-    <meta name="twitter:title" content="LaplandFood: How Finland Eats" />
-    <meta name="twitter:description" content="Finnish food culture, traditional Sami recipes, Lapland’s Michelin scene, and food tours worth booking." />
+    <meta name="twitter:title" content="Finnish Food and Lapland Food, What the North Really Eats" />
+    <meta name="twitter:description" content="Reindeer, cloudberries, Arctic char and the Sámi table. A field guide to Finnish Lapland’s food culture, from foraging forests to Michelin rooms." />
     <!-- canonical: rendered per-route via React 19 native head tags -->
     <!-- Schema.org JSON-LD -->
     <script type="application/ld+json">
@@ -113,7 +113,7 @@
           "alternateName": "Lapland Food",
           "url": "https://laplandfood.com/",
           "logo": "https://laplandfood.com/favicon.svg",
-          "description": "Editorial guide to Finnish food culture, traditional and modern Lapland cuisine, foraging, and dining.",
+          "description": "Guide to the food of Finnish Lapland: ingredients, recipes, berry and mushroom picking, restaurants and food tours.",
           "areaServed": {
             "@type": "Place",
             "name": "Lapland",
@@ -137,7 +137,7 @@
           "@id": "https://laplandfood.com/#website",
           "url": "https://laplandfood.com/",
           "name": "LaplandFood",
-          "description": "How Finland eats: ingredients, recipes, Michelin & food tours.",
+          "description": "What people eat in Lapland, where the ingredients come from and how to cook the dishes at home.",
           "inLanguage": "en",
           "publisher": { "@id": "https://laplandfood.com/#organization" }
         }
@@ -158,11 +158,11 @@
     <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Birch logs burning in a wood-fired masonry oven at a cabin in Kemijärvi, Finnish Lapland. #LAPLANDFOOD" />
+    <meta property="og:image:alt" content="Sautéed reindeer with mashed potato, lingonberries and pickles on a blue-rimmed plate. #LAPLANDFOOD" />
     <!-- Twitter card -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content="https://laplandfood.com/og.jpg?v=242a6aec" />
-    <meta name="twitter:image:alt" content="Birch logs burning in a wood-fired masonry oven at a cabin in Kemijärvi, Finnish Lapland. #LAPLANDFOOD" />
+    <meta name="twitter:image:alt" content="Sautéed reindeer with mashed potato, lingonberries and pickles on a blue-rimmed plate. #LAPLANDFOOD" />
       <!-- Favicon stack (LV ecosystem unified design) -->
     <link rel="icon" href="/favicon.svg?v=20261114" type="image/svg+xml" />
     <link rel="alternate icon" href="/favicon.ico?v=20261114" sizes="32x32" type="image/png" />
