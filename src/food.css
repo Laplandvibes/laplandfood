@@ -142,7 +142,7 @@ main.lv-light .ev-osio[id] { scroll-margin-top: 72px; }
 @media (min-width: 640px) { .fd-sivu { --ev-vali: 52px; } }
 @media (min-width: 1024px) { .fd-sivu { --ev-vali: 64px; } }
 /* Pitkän otsikon viimeiselle riville ei jää yksinäistä sanaa leveällä näytöllä. */
-@media (min-width: 1024px) { main .ev-ots h2 { text-wrap: pretty; } }
+@media (min-width: 1024px) { main .ev-ots h2 { text-wrap: balance; } }
 .fd-sivu .ev-ots { margin-bottom: 22px; }
 .fd-sivu .ev-ots h2, .fd-sivu .ev-h2 { font-size: clamp(27px, 20px + 1.6vw, 46px); }
 
